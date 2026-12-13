@@ -104,6 +104,16 @@ const RadarCarouselCard: React.FC<RadarCarouselCardProps> = ({
           <p className="truncate">
             {event.venue} · {ZONE_LABELS[event.zone]}
           </p>
+          {event.creditHandle && (
+            <a
+              href={event.creditUrl || `https://www.instagram.com/${event.creditHandle.replace(/^@/, '')}/`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block truncate text-[10.5px] font-medium text-[#52504A] hover:text-[#1738B5] underline underline-offset-2"
+            >
+              Vía {event.creditHandle}
+            </a>
+          )}
         </div>
 
         <div className="mt-auto pt-3 flex items-center justify-between gap-1.5 border-t border-[#161614]/10 mt-3">

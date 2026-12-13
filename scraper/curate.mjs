@@ -366,6 +366,7 @@ export async function curateEvents(rawEvents) {
       isFutureRadar: scoring.isFutureRadar,
       isSoldOut: Boolean(ev.isSoldOut),
       isLastTickets: Boolean(ev.isLastTickets),
+      ...(ev.creditHandle ? { creditHandle: ev.creditHandle, creditUrl: ev.creditUrl } : {}),
     };
   });
 

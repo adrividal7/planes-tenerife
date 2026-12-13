@@ -174,6 +174,22 @@ export const EventModal: React.FC<EventModalProps> = ({
               <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6B6961]">Entradas</dt>
               <dd className="mt-1 font-bold text-[#161614]">{event.priceText}</dd>
             </div>
+            {event.creditHandle && (
+              <div>
+                <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6B6961]">Créditos</dt>
+                <dd className="mt-1">
+                  <a
+                    href={event.creditUrl || `https://www.instagram.com/${event.creditHandle.replace(/^@/, '')}/`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-semibold text-[#1738B5] hover:underline underline-offset-4"
+                  >
+                    Vía {event.creditHandle}
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                </dd>
+              </div>
+            )}
           </dl>
 
           {event.sessions && event.sessions.length > 0 && (

@@ -147,7 +147,18 @@ export const EventCard: React.FC<EventCardProps> = ({
               <span className="shrink-0 text-[11px] text-[#52504A]">{ZONE_LABELS[event.zone]}</span>
             </div>
             <div className="flex items-baseline justify-between gap-2 text-xs">
-              <span className="text-[11px] text-[#6B6961]">Entradas</span>
+              {event.creditHandle ? (
+                <a
+                  href={event.creditUrl || `https://www.instagram.com/${event.creditHandle.replace(/^@/, '')}/`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="truncate text-[11px] font-medium text-[#52504A] hover:text-[#1738B5] underline underline-offset-2"
+                >
+                  Vía {event.creditHandle}
+                </a>
+              ) : (
+                <span className="text-[11px] text-[#6B6961]">Entradas</span>
+              )}
               <span
                 className={`shrink-0 font-bold ${
                   event.isFree ? 'text-[#1738B5]' : 'text-[#161614]'

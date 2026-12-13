@@ -55,6 +55,8 @@ export interface TenerifeEvent {
   priceDropFrom?: number;
   hasNewDate?: boolean;
   alerts?: string[];
+  creditHandle?: string;
+  creditUrl?: string;
 }
 
 export interface EditorialPick {
