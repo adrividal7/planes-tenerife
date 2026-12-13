@@ -1,0 +1,44 @@
+name: Actualizar eventos de Tenerife
+
+on:
+  schedule:
+    # Todos los días a las 07:00 UTC (hora canaria en invierno / 08:00 en verano)
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Ejecutar scraper multi-fuente de Tenerife
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+        run: npm run scrape
+
+      - name: Guardar cambios si hay eventos nuevos
+        run: |
+          git config user.name "planes-tenerife-bot"
+          git config user.email "bot@planes-tenerife.local"
+          git add public/data/events.json scraper/ai-cache.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios en events.json"
+          else
+            git commit -m "chore: actualizar agenda de Tenerife ($(date +'%Y-%m-%d'))"
+            git push
+          fi

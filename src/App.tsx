@@ -1,0 +1,653 @@
+import React, { useEffect, useMemo, useState } from 'react';
+import {
+  Heart,
+  RotateCcw,
+  Search,
+} from 'lucide-react';
+import { EventCategory, EventsPayload, TenerifeEvent, TenerifeZone } from './types';
+import { CATEGORY_META, getDaysFromToday, isThisWeekend, isToday } from './utils/format';
+import { useFavorites } from './hooks/useFavorites';
+import { EventCard } from './components/EventCard';
+import { FutureRadarSection } from './components/FutureRadarSection';
+import { EventModal } from './components/EventModal';
+import { FavoritesDrawer } from './components/FavoritesDrawer';
+
+type TimeFilter = 'all' | 'today' | 'weekend' | 'week' | 'month' | 'future';
+type SortMode = 'hype' | 'date' | 'price';
+
+const ALL_CATEGORIES: EventCategory[] = [
+  'comedia',
+  'musica',
+  'teatro',
+  'festivales',
+  'cine-cultura',
+  'experiencias',
+  'familia',
+];
+
+const TIME_OPTIONS: { id: TimeFilter; label: string }[] = [
+  { id: 'all', label: 'Todas las fechas' },
+  { id: 'today', label: 'Hoy' },
+  { id: 'weekend', label: 'Este finde' },
+  { id: 'week', label: 'Próximos 7 días' },
+  { id: 'month', label: 'Este mes' },
+  { id: 'future', label: 'Futuro (+14 días)' },
+];
+
+const ZONE_OPTIONS: { id: 'all' | TenerifeZone; label: string }[] = [
+  { id: 'all', label: 'Toda Tenerife' },
+  { id: 'area-metro', label: 'SC · La Laguna' },
+  { id: 'norte', label: 'Norte' },
+  { id: 'sur', label: 'Sur' },
+];
+
+const PAGE_SIZE = 24;
+
+export function App() {
+  const [payload, setPayload] = useState<EventsPayload | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  // Filtros
+  const [search, setSearch] = useState('');
+  const [category, setCategory] = useState<'all' | EventCategory>('all');
+  const [zone, setZone] = useState<'all' | TenerifeZone>('all');
+  const [timeFilter, setTimeFilter] = useState<TimeFilter>('all');
+  const [onlyRadar, setOnlyRadar] = useState(false);
+  const [onlyFree, setOnlyFree] = useState(false);
+  const [sortBy, setSortBy] = useState<SortMode>('hype');
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+
+  // Modales / Feedback
+  const [selectedEvent, setSelectedEvent] = useState<TenerifeEvent | null>(null);
+  const [favoritesOpen, setFavoritesOpen] = useState(false);
+  const [toast, setToast] = useState<string | null>(null);
+
+  const { favoriteIds, toggleFavorite, clearFavorites, isFavorite } = useFavorites();
+
+  useEffect(() => {
+    fetch('/data/events.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`No se pudo cargar /data/events.json (${res.status})`);
+        return res.json();
+      })
+      .then((data: EventsPayload) => {
+        setPayload(data);
+        setLoading(false);
+      })
+      .catch((err) => {
+        setError(err.message);
+        setLoading(false);
+      });
+  }, []);
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [search, category, zone, timeFilter, onlyRadar, onlyFree, sortBy]);
+
+  const handleTimeFilterChange = (next: TimeFilter) => {
+    setTimeFilter(next);
+    if (next === 'today' || next === 'weekend' || next === 'week') {
+      setSortBy('date');
+    }
+  };
+
+  const handleToggleFavorite = (id: string) => {
+    const already = isFavorite(id);
+    toggleFavorite(id);
+    setToast(already ? 'Eliminado de Mis planes.' : 'Guardado en Mis planes.');
+    window.setTimeout(() => setToast(null), 2400);
+  };
+
+  // Auto-ocultar en el navegador cualquier plan cuya fecha ya haya pasado (incluso antes del cron diario)
+  const allEvents = useMemo(() => {
+    const raw = payload?.events || [];
+    return raw.filter((ev) => {
+      const effectiveEnd = ev.endDate && ev.endDate >= ev.startDate ? ev.endDate : ev.startDate;
+      return getDaysFromToday(effectiveEnd) >= 0;
+    });
+  }, [payload]);
+
+  const futureRadarEvents = useMemo(
+    () =>
+      allEvents
+        .filter((e) => e.isFutureRadar)
+        .sort((a, b) => b.hypeScore - a.hypeScore || a.startDate.localeCompare(b.startDate)),
+    [allEvents]
+  );
+
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: allEvents.length };
+    for (const c of ALL_CATEGORIES) counts[c] = 0;
+    for (const ev of allEvents) {
+      counts[ev.category] = (counts[ev.category] || 0) + 1;
+    }
+    return counts;
+  }, [allEvents]);
+
+  const freeCount = useMemo(() => allEvents.filter((e) => e.isFree).length, [allEvents]);
+
+  const filteredEvents = useMemo(() => {
+    const q = search
+      .trim()
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+
+    const list = allEvents.filter((ev) => {
+      if (category !== 'all' && ev.category !== category) return false;
+      if (zone !== 'all' && ev.zone !== zone) return false;
+      if (onlyRadar && !ev.isFutureRadar) return false;
+      if (onlyFree && !ev.isFree) return false;
+
+      if (timeFilter !== 'all') {
+        const diff = getDaysFromToday(ev.startDate);
+        if (timeFilter === 'today' && !isToday(ev.startDate)) return false;
+        if (timeFilter === 'weekend' && !isThisWeekend(ev.startDate)) return false;
+        if (timeFilter === 'week' && (diff < 0 || diff > 7)) return false;
+        if (timeFilter === 'month' && (diff < 0 || diff > 31)) return false;
+        if (timeFilter === 'future' && diff < 14) return false;
+      }
+
+      if (q) {
+        const hay = `${ev.title} ${ev.summary} ${ev.venue} ${ev.city} ${ev.tags.join(' ')} ${ev.highlights.join(' ')}`
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '');
+        if (!hay.includes(q)) return false;
+      }
+
+      return true;
+    });
+
+    list.sort((a, b) => {
+      if (sortBy === 'date') {
+        const byDay = a.startDate.localeCompare(b.startDate);
+        if (byDay !== 0) return byDay;
+        const ta = a.timeText || '99:99';
+        const tb = b.timeText || '99:99';
+        const byTime = ta.localeCompare(tb);
+        if (byTime !== 0) return byTime;
+        return b.hypeScore - a.hypeScore;
+      }
+      if (sortBy === 'price') {
+        const pa = a.priceMin === null ? 99999 : a.priceMin;
+        const pb = b.priceMin === null ? 99999 : b.priceMin;
+        return pa - pb || a.startDate.localeCompare(b.startDate);
+      }
+      return b.hypeScore - a.hypeScore || a.startDate.localeCompare(b.startDate);
+    });
+
+    return list;
+  }, [allEvents, search, category, zone, timeFilter, onlyRadar, onlyFree, sortBy]);
+
+  const favoriteEvents = useMemo(
+    () => allEvents.filter((ev) => favoriteIds.includes(ev.id)),
+    [allEvents, favoriteIds]
+  );
+
+  const hasActiveFilters =
+    search.trim() !== '' ||
+    category !== 'all' ||
+    zone !== 'all' ||
+    timeFilter !== 'all' ||
+    onlyRadar ||
+    onlyFree;
+
+  const resetFilters = () => {
+    setSearch('');
+    setCategory('all');
+    setZone('all');
+    setTimeFilter('all');
+    setOnlyRadar(false);
+    setOnlyFree(false);
+    setSortBy('hype');
+  };
+
+  const lastSyncShort = payload?.generatedAt
+    ? new Date(payload.generatedAt).toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' })
+    : '';
+
+  return (
+    <div className="min-h-screen bg-[#F5F2EA] text-[#161614]">
+      {/* Navegación superior limpia */}
+      <header className="sticky top-0 z-40 border-b border-[#161614]/15 bg-[#F5F2EA]/95 backdrop-blur-sm">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 sm:px-8 lg:px-10 h-16">
+          <a
+            href="#inicio"
+            onClick={(e) => {
+              e.preventDefault();
+              resetFilters();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            className="inline-flex items-center gap-2.5 font-display text-base sm:text-lg font-extrabold tracking-tight text-[#161614]"
+          >
+            <span className="h-2.5 w-2.5 rounded-full bg-[#C6F806] ring-1 ring-[#161614]" aria-hidden="true" />
+            Planes Tenerife
+          </a>
+
+          <nav aria-label="Navegación principal" className="hidden md:flex items-center gap-7 text-sm font-medium text-[#161614]">
+            <a href="#radar-futuro" className="hover:text-[#1738B5] transition-colors">
+              Próximos destacados
+            </a>
+            <a href="#agenda-completa" className="hover:text-[#1738B5] transition-colors">
+              Agenda
+            </a>
+          </nav>
+
+          <div className="flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => setFavoritesOpen(true)}
+              className="inline-flex items-center gap-2 border border-[#161614] bg-[#FAF8F3] px-3.5 py-1.5 text-xs font-semibold text-[#161614] hover:bg-[#C6F806] transition-colors"
+            >
+              <Heart
+                className={`h-3.5 w-3.5 ${
+                  favoriteEvents.length > 0 ? 'fill-[#161614] text-[#161614]' : ''
+                }`}
+              />
+              <span>Mis planes</span>
+              {favoriteEvents.length > 0 && (
+                <span className="bg-[#161614] px-1.5 py-0.5 text-[10px] font-bold text-[#F5F2EA]">
+                  {favoriteEvents.length}
+                </span>
+              )}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main id="inicio">
+        {/* Cabecera directa y compacta */}
+        <section className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 pt-8 pb-6 border-b border-[#161614]/15">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-5">
+            <div>
+              <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-[#161614] leading-[1.04] tracking-[-0.035em]">
+                Qué hacer en Tenerife
+              </h1>
+              <p className="mt-2 text-sm text-[#4A4944]">
+                Conciertos, comedia, teatro, cine y festivales en la isla
+                {lastSyncShort ? ` · Actualizado el ${lastSyncShort}` : ''}.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  resetFilters();
+                  setOnlyRadar(true);
+                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="bg-[#161614] px-3.5 py-2 text-xs font-semibold text-[#F5F2EA] hover:bg-[#1738B5] transition-colors"
+              >
+                Antes de que se agoten
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  resetFilters();
+                  handleTimeFilterChange('today');
+                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="border border-[#161614]/25 px-3.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#161614] transition-colors"
+              >
+                Hoy
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  resetFilters();
+                  handleTimeFilterChange('weekend');
+                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="border border-[#161614]/25 px-3.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#161614] transition-colors"
+              >
+                Este finde
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  resetFilters();
+                  setCategory('comedia');
+                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="border border-[#161614]/25 px-3.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#161614] transition-colors"
+              >
+                Comedia
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  resetFilters();
+                  setCategory('musica');
+                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="border border-[#161614]/25 px-3.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#161614] transition-colors"
+              >
+                Música
+              </button>
+            </div>
+          </div>
+        </section>
+
+        {/* Estados de carga y error */}
+        {loading && (
+          <section className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 py-20" aria-busy="true">
+            <p className="font-display text-xl font-bold text-[#161614]">Cargando agenda de Tenerife…</p>
+          </section>
+        )}
+
+        {error && (
+          <section className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 py-16">
+            <div role="alert" className="border border-[#161614] bg-[#FAF8F3] p-6 max-w-xl">
+              <h2 className="font-display text-lg font-bold text-[#161614]">
+                No se pudo cargar la cartelera
+              </h2>
+              <p className="mt-1 text-sm text-[#52504A]">{error}</p>
+            </div>
+          </section>
+        )}
+
+        {!loading && !error && payload && (
+          <>
+            {/* Destacados de esta semana */}
+            {!hasActiveFilters && payload.editorial && payload.editorial.picks.length > 0 && (
+              <section
+                aria-label="Destacados de esta semana"
+                className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 pt-6"
+              >
+                <div className="border border-[#161614]/15 bg-[#FAF8F3] p-5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <div>
+                      <p className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#52504A]">
+                        <span className="bg-[#C6F806] px-1.5 py-0.5 text-[#161614]">Esta semana</span>
+                      </p>
+                      <h2 className="mt-1.5 font-display text-lg sm:text-xl font-bold text-[#161614]">
+                        {payload.editorial.headline}
+                      </h2>
+                    </div>
+                  </div>
+                  <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4 border-t border-[#161614]/10 pt-4">
+                    {payload.editorial.picks.map((pick) => {
+                      const ev = allEvents.find((x) => x.id === pick.id);
+                      if (!ev) return null;
+                      return (
+                        <button
+                          key={pick.id}
+                          type="button"
+                          onClick={() => setSelectedEvent(ev)}
+                          className="text-left group border-l-2 border-[#161614]/30 pl-3 hover:border-[#1738B5] transition-colors"
+                        >
+                          <p className="text-[11px] font-semibold text-[#52504A]">
+                            {ev.startDate} · {ev.venue}
+                          </p>
+                          <p className="mt-0.5 font-display text-sm font-bold text-[#161614] group-hover:text-[#1738B5]">
+                            {ev.title}
+                          </p>
+                          <p className="mt-1 text-xs text-[#4A4944]">{pick.note}</p>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              </section>
+            )}
+
+            {/* Carrusel compacto superior de Top Planes a futuro */}
+            {!hasActiveFilters && (
+              <FutureRadarSection
+                events={futureRadarEvents}
+                isFavorite={isFavorite}
+                onToggleFavorite={handleToggleFavorite}
+                onOpenDetail={setSelectedEvent}
+                onShowAllRadar={() => {
+                  resetFilters();
+                  setOnlyRadar(true);
+                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              />
+            )}
+
+            {/* Agenda completa y filtros */}
+            <section
+              id="agenda-completa"
+              aria-labelledby="agenda-heading"
+              className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 pt-10 pb-20"
+            >
+              <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-6">
+                <div>
+                  <h2 id="agenda-heading" className="font-display text-2xl sm:text-3xl font-bold text-[#161614]">
+                    {onlyRadar ? 'Antes de que se agoten' : 'Todos los planes'}
+                  </h2>
+                </div>
+
+                {/* Buscador */}
+                <div className="relative w-full md:w-80">
+                  <label htmlFor="event-search" className="sr-only">
+                    Buscar por artista, recinto, municipio o categoría
+                  </label>
+                  <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6B6961]" />
+                  <input
+                    id="event-search"
+                    type="search"
+                    value={search}
+                    onChange={(e) => setSearch(e.target.value)}
+                    placeholder="Buscar artista, Teatro Leal, Adeje…"
+                    className="w-full border border-[#161614]/25 bg-[#FAF8F3] py-2 pl-9 pr-3 text-sm text-[#161614] placeholder-[#6B6961] focus:border-[#161614]"
+                  />
+                </div>
+              </div>
+
+              {/* Categorías */}
+              <div role="group" aria-label="Filtrar por categoría" className="flex flex-wrap items-center gap-2 pb-4 border-b border-[#161614]/15">
+                <button
+                  type="button"
+                  aria-pressed={category === 'all'}
+                  onClick={() => setCategory('all')}
+                  className={`px-3.5 py-1.5 text-xs font-semibold border transition-colors ${
+                    category === 'all'
+                      ? 'border-[#161614] bg-[#161614] text-[#F5F2EA]'
+                      : 'border-[#161614]/20 bg-transparent text-[#161614] hover:border-[#161614]'
+                  }`}
+                >
+                  Todos ({categoryCounts.all})
+                </button>
+
+                {ALL_CATEGORIES.map((catId) => {
+                  const meta = CATEGORY_META[catId];
+                  const active = category === catId;
+                  return (
+                    <button
+                      key={catId}
+                      type="button"
+                      aria-pressed={active}
+                      onClick={() => setCategory(active ? 'all' : catId)}
+                      className={`px-3.5 py-1.5 text-xs font-semibold border transition-colors ${
+                        active
+                          ? 'border-[#161614] bg-[#C6F806] text-[#161614]'
+                          : 'border-[#161614]/20 bg-transparent text-[#161614] hover:border-[#161614]'
+                      }`}
+                    >
+                      {meta.shortLabel} ({categoryCounts[catId] || 0})
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Controles secundarios */}
+              <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <select
+                    value={timeFilter}
+                    onChange={(e) => handleTimeFilterChange(e.target.value as TimeFilter)}
+                    aria-label="Filtrar por fecha"
+                    className="border border-[#161614]/25 bg-[#FAF8F3] px-3 py-2 text-xs font-semibold text-[#161614]"
+                  >
+                    {TIME_OPTIONS.map((t) => (
+                      <option key={t.id} value={t.id}>
+                        {t.label}
+                      </option>
+                    ))}
+                  </select>
+
+                  <select
+                    value={zone}
+                    onChange={(e) => setZone(e.target.value as 'all' | TenerifeZone)}
+                    aria-label="Filtrar por zona de Tenerife"
+                    className="border border-[#161614]/25 bg-[#FAF8F3] px-3 py-2 text-xs font-semibold text-[#161614]"
+                  >
+                    {ZONE_OPTIONS.map((z) => (
+                      <option key={z.id} value={z.id}>
+                        {z.label}
+                      </option>
+                    ))}
+                  </select>
+
+                  <button
+                    type="button"
+                    aria-pressed={onlyRadar}
+                    onClick={() => setOnlyRadar((v) => !v)}
+                    className={`border px-3 py-2 text-xs font-semibold transition-colors ${
+                      onlyRadar
+                        ? 'border-[#161614] bg-[#C6F806] text-[#161614]'
+                        : 'border-[#161614]/25 bg-[#FAF8F3] text-[#161614] hover:border-[#161614]'
+                    }`}
+                  >
+                    Antes de que se agoten
+                  </button>
+
+                  <button
+                    type="button"
+                    aria-pressed={onlyFree}
+                    onClick={() => setOnlyFree((v) => !v)}
+                    className={`border px-3 py-2 text-xs font-semibold transition-colors ${
+                      onlyFree
+                        ? 'border-[#161614] bg-[#1738B5] text-[#F5F2EA]'
+                        : 'border-[#161614]/25 bg-[#FAF8F3] text-[#161614] hover:border-[#161614]'
+                    }`}
+                  >
+                    Entrada libre ({freeCount})
+                  </button>
+
+                  {hasActiveFilters && (
+                    <button
+                      type="button"
+                      onClick={resetFilters}
+                      className="inline-flex items-center gap-1 px-2 py-2 text-xs font-semibold text-[#52504A] hover:text-[#161614] underline underline-offset-4"
+                    >
+                      <RotateCcw className="h-3.5 w-3.5" />
+                      Limpiar filtros
+                    </button>
+                  )}
+                </div>
+
+                <div className="flex items-center gap-3 ml-auto">
+                  <span className="text-xs text-[#52504A]" aria-live="polite">
+                    <strong className="text-[#161614]">{filteredEvents.length}</strong> planes
+                  </span>
+                  <select
+                    value={sortBy}
+                    onChange={(e) => setSortBy(e.target.value as SortMode)}
+                    aria-label="Ordenar eventos"
+                    className="border border-[#161614]/25 bg-[#FAF8F3] px-3 py-2 text-xs font-semibold text-[#161614]"
+                  >
+                    <option value="hype">Orden: Destacados primero</option>
+                    <option value="date">Orden: Próximos primero</option>
+                    <option value="price">Orden: Precio más bajo</option>
+                  </select>
+                </div>
+              </div>
+
+              {/* Resultados */}
+              {filteredEvents.length === 0 ? (
+                <div className="mt-10 border border-[#161614]/15 bg-[#FAF8F3] p-10 text-left">
+                  <h3 className="font-display text-xl font-bold text-[#161614]">
+                    Ningún plan coincide con estos filtros.
+                  </h3>
+                  <p className="mt-1.5 text-sm text-[#52504A]">
+                    Prueba a cambiar la zona, ampliar el rango de fechas o limpiar la búsqueda.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={resetFilters}
+                    className="mt-5 inline-flex items-center gap-1.5 bg-[#161614] px-4 py-2.5 text-xs font-semibold text-[#F5F2EA] hover:bg-[#1738B5]"
+                  >
+                    Mostrar todos los planes
+                  </button>
+                </div>
+              ) : (
+                <>
+                  <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
+                    {filteredEvents.slice(0, visibleCount).map((ev) => (
+                      <EventCard
+                        key={ev.id}
+                        event={ev}
+                        isFavorite={isFavorite(ev.id)}
+                        onToggleFavorite={handleToggleFavorite}
+                        onOpenDetail={setSelectedEvent}
+                      />
+                    ))}
+                  </div>
+
+                  {visibleCount < filteredEvents.length && (
+                    <div className="mt-12 flex justify-center">
+                      <button
+                        type="button"
+                        onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+                        className="border border-[#161614] bg-[#FAF8F3] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#161614] hover:bg-[#161614] hover:text-[#F5F2EA] transition-colors"
+                      >
+                        Cargar más planes ({filteredEvents.length - visibleCount} restantes)
+                      </button>
+                    </div>
+                  )}
+                </>
+              )}
+            </section>
+          </>
+        )}
+      </main>
+
+      {/* Pie limpio */}
+      <footer className="border-t border-[#161614]/15 bg-[#EAE5D9]/60 py-8">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#52504A]">
+          <div>
+            <p className="font-display text-base font-extrabold text-[#161614]">Planes Tenerife</p>
+            <p className="mt-0.5">Agenda de conciertos, comedia, teatro y ocio en Tenerife.</p>
+          </div>
+          <p>Horarios en hora canaria · Actualización diaria.</p>
+        </div>
+      </footer>
+
+      {/* Aviso discreto de guardado */}
+      {toast && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="fixed bottom-5 right-5 z-50 border border-[#161614] bg-[#C6F806] px-4 py-2.5 text-xs font-bold text-[#161614] shadow-lg"
+        >
+          {toast}
+        </div>
+      )}
+
+      {/* Modales y panel lateral */}
+      <EventModal
+        event={selectedEvent}
+        isFavorite={selectedEvent ? isFavorite(selectedEvent.id) : false}
+        onToggleFavorite={handleToggleFavorite}
+        onClose={() => setSelectedEvent(null)}
+      />
+
+      <FavoritesDrawer
+        open={favoritesOpen}
+        events={favoriteEvents}
+        onClose={() => setFavoritesOpen(false)}
+        onRemove={handleToggleFavorite}
+        onClearAll={clearFavorites}
+        onOpenDetail={setSelectedEvent}
+      />
+    </div>
+  );
+}
+
+export default App;
