@@ -289,6 +289,13 @@ export async function curateEvents(rawEvents) {
         existing.priceText = ev.priceText || 'Gratis';
         existing.isFree = true;
       }
+      // Mejorar rango de fechas (conservar la fecha fin más amplia si es el mismo espectáculo)
+      if (ev.endDate && (!existing.endDate || ev.endDate > existing.endDate)) {
+        existing.endDate = ev.endDate;
+      }
+      if (Array.isArray(ev.sessions) && ev.sessions.length > (existing.sessions?.length || 0)) {
+        existing.sessions = ev.sessions;
+      }
       // Mejorar hora
       if (!existing.timeText && ev.timeText) {
         existing.timeText = ev.timeText;
@@ -343,6 +350,7 @@ export async function curateEvents(rawEvents) {
       startDate: ev.startDate,
       endDate: ev.endDate || undefined,
       timeText: ev.timeText || undefined,
+      sessions: Array.isArray(ev.sessions) && ev.sessions.length > 0 ? ev.sessions : undefined,
       venue: ev.venue || 'Tenerife',
       city: ev.city || 'Tenerife',
       zone: ev.zone || 'isla',

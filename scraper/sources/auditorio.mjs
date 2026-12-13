@@ -32,36 +32,76 @@ function extractBgOrImg($, root) {
 }
 
 /**
- * Parsea las fechas de un mismo espectáculo manteniendo coherencia de año
- * (evita que un fin de semana de dic/ene quede partido en +365 días por error).
+ * Extrae las fechas EXACTAS con año real (26 / 27), sesiones con hora y precio
+ * desde la ficha oficial de un espectáculo del Auditorio de Tenerife.
  */
-function parseAuditorioDateList(rawDates) {
+function extractAuditorioDetail(html) {
+  const $ = cheerio.load(html);
   const today = todayIso();
-  const parsed = rawDates
-    .map((r) => parseSpanishDate(r))
-    .filter(Boolean)
-    .sort();
 
-  if (parsed.length === 0) return null;
+  // 1. Todas las fechas oficiales CON AÑO EXPLÍCITO de .adt-item-show-dates .adt-item-dates-date
+  //    Ej: "sábado 26 dic 26", "domingo 03 ene 27", "sábado 05 sep 26"
+  const rawDatesWithYear = [];
+  $('.adt-item-show-dates .adt-item-dates-date').each((_, el) => {
+    const t = cleanText($(el).text());
+    if (t) rawDatesWithYear.push(t);
+  });
 
-  // Filtrar fechas pasadas y corregir saltos anómalos (> 300 días entre funciones del mismo espectáculo)
-  const upcoming = parsed.filter((d) => d >= today);
-  if (upcoming.length === 0) return null;
+  const parsedAllDates = [];
+  for (const raw of rawDatesWithYear) {
+    // Asegurarnos de leer el año explícito de 2 o 4 dígitos al final ("26" -> 2026, "27" -> 2027)
+    const yearMatch = raw.match(/\b(\d{2}|\d{4})\s*$/);
+    const explicitYear = yearMatch
+      ? parseInt(yearMatch[1], 10) < 100
+        ? 2000 + parseInt(yearMatch[1], 10)
+        : parseInt(yearMatch[1], 10)
+      : null;
+    const iso = parseSpanishDate(raw, explicitYear);
+    if (iso) parsedAllDates.push(iso);
+  }
 
-  const startDate = upcoming[0];
-  let endDate = upcoming.length > 1 ? upcoming[upcoming.length - 1] : undefined;
-  if (endDate) {
-    const diffDays = (new Date(endDate) - new Date(startDate)) / 86400000;
-    if (diffDays > 120) {
-      // Salto anómalo de año: quedarse solo con la próxima función válida
-      endDate = undefined;
+  // 2. Extraer sesiones exactas (fecha + hora) desde las filas de entradas (.adt-item-dates-date.col)
+  //    Aparecen emparejadas: ["sábado 26 dic", "Hora 20:30", "domingo 27 dic", "Hora 16:30", ...]
+  const colItems = $('.adt-item-dates-date.col')
+    .map((_, el) => cleanText($(el).text()))
+    .get()
+    .filter(Boolean);
+
+  const sessions = [];
+  const distinctTimes = new Set();
+  for (let i = 0; i < colItems.length; i++) {
+    const item = colItems[i];
+    if (/^hora\s+/i.test(item)) continue;
+    const next = colItems[i + 1] || '';
+    const hourMatch = next.match(/hora\s+([01]?\d|2[0-3]):([0-5]\d)/i);
+    if (hourMatch) {
+      const hhmm = `${hourMatch[1].padStart(2, '0')}:${hourMatch[2]}`;
+      distinctTimes.add(hhmm);
+      sessions.push(`${item} · ${hhmm}`);
+      i++;
     }
   }
-  return { startDate, endDate };
-}
 
-function extractAuditorioPriceAndTime(html) {
-  const $ = cheerio.load(html);
+  // Si hay fechas explícitas en la ficha oficial, esa es la fuente de verdad absoluta
+  let hasOfficialDates = parsedAllDates.length > 0;
+  let isExpired = false;
+  let startDate = null;
+  let endDate = undefined;
+
+  if (hasOfficialDates) {
+    const uniqueSorted = [...new Set(parsedAllDates)].sort();
+    const upcoming = uniqueSorted.filter((d) => d >= today);
+    if (upcoming.length === 0) {
+      // Todas las funciones reales ya pasaron (p. ej. sept 2026 o dic 6 2026) -> expirado!
+      isExpired = true;
+    } else {
+      startDate = upcoming[0];
+      const last = upcoming[upcoming.length - 1];
+      endDate = last !== startDate ? last : undefined;
+    }
+  }
+
+  // 3. Precio real
   const text = cleanText($('main, .entry-content, .elementor, body').text());
   const matches = [...text.matchAll(/\b(\d{1,3}(?:[.,]\d{1,2})?)\s*€/g)];
   const prices = [];
@@ -80,32 +120,49 @@ function extractAuditorioPriceAndTime(html) {
     priceText = prices.length > 1 ? `Desde ${formatted}` : formatted;
   }
 
-  // Extraer hora REAL de función (evitando horarios de taquilla o teléfono "de 10:00 a 14:00")
-  const cleanedForTime = text
-    .replace(/de lunes a [a-záéíóú]+\s+de\s+\d{1,2}:\d{2}\s+a\s+\d{1,2}:\d{2}/gi, '')
-    .replace(/taquilla[^.]{0,80}\d{1,2}:\d{2}[^.]{0,40}/gi, '')
-    .replace(/tel[eé]fono[^.]{0,80}\d{1,2}:\d{2}[^.]{0,40}/gi, '');
-
-  // Prioridad 1: patrón exacto del Auditorio "<día> <mes> HH:MM" (ej. "13 dic 12:00", "26 dic 20:30")
+  // 4. Hora real: priorizar sesiones oficiales de entradas
   let timeText = undefined;
-  const exactShowMatch = cleanedForTime.match(
-    /\b\d{1,2}\s+(?:ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)[a-z.]*\s+(?:de\s+\d{4}\s+)?([01]?\d|2[0-3]):([0-5]\d)\b/i
-  );
-  if (exactShowMatch) {
-    timeText = `${exactShowMatch[1].padStart(2, '0')}:${exactShowMatch[2]}`;
+  if (distinctTimes.size === 1) {
+    timeText = [...distinctTimes][0];
+  } else if (distinctTimes.size > 1) {
+    timeText = 'Varias horas';
   } else {
-    // Prioridad 2: hora acompañada explícitamente de "h" o "horas" en horario habitual de espectáculo (11:00–23:30)
-    const fallbackMatch = cleanedForTime.match(/\b(1[1-9]|2[0-3]):([0-5]\d)\s*(?:h\b|horas\b)/i);
-    if (fallbackMatch) {
-      timeText = `${fallbackMatch[1]}:${fallbackMatch[2]}`;
+    const cleanedForTime = text
+      .replace(/de lunes a [a-záéíóú]+\s+de\s+\d{1,2}:\d{2}\s+a\s+\d{1,2}:\d{2}/gi, '')
+      .replace(/taquilla[^.]{0,80}\d{1,2}:\d{2}[^.]{0,40}/gi, '')
+      .replace(/tel[eé]fono[^.]{0,80}\d{1,2}:\d{2}[^.]{0,40}/gi, '');
+
+    const exactShowMatch = cleanedForTime.match(
+      /\b\d{1,2}\s+(?:ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)[a-z.]*\s+(?:de\s+\d{4}\s+)?([01]?\d|2[0-3]):([0-5]\d)\b/i
+    );
+    if (exactShowMatch) {
+      timeText = `${exactShowMatch[1].padStart(2, '0')}:${exactShowMatch[2]}`;
+    } else {
+      const fallbackMatch = cleanedForTime.match(/\b(1[1-9]|2[0-3]):([0-5]\d)\s*(?:h\b|horas\b)/i);
+      if (fallbackMatch) {
+        timeText = `${fallbackMatch[1]}:${fallbackMatch[2]}`;
+      }
     }
   }
 
-  return { priceMin, priceText, timeText };
+  // 5. Foto og:image de alta resolución si la card no tenía
+  const ogImage = $('meta[property="og:image"]').attr('content') || null;
+
+  return {
+    hasOfficialDates,
+    isExpired,
+    startDate,
+    endDate,
+    priceMin,
+    priceText,
+    timeText,
+    sessions: sessions.slice(0, 24),
+    ogImage,
+  };
 }
 
 export async function scrapeAuditorio() {
-  const events = [];
+  const candidates = [];
   const seenUrls = new Set();
 
   const results = await Promise.allSettled(PAGES.map((p) => fetchHtml(p.url, 15000)));
@@ -129,29 +186,30 @@ export async function scrapeAuditorio() {
       if (!ticketLink) return;
 
       const canonicalUrl = ticketLink.replace(/#tickets$/, '');
-      if (seenUrls.has(canonicalUrl)) return;
-
-      const rawDates = [];
-      card.find('.adt-item-dates-date').each((__, dEl) => {
-        rawDates.push($(dEl).text().replace(/([a-zA-Z]+)(\d+)([a-zA-Z]+)/, '$1 $2 $3'));
-      });
-      const dateRange = parseAuditorioDateList(rawDates);
-      if (!dateRange) return;
-
-      seenUrls.add(canonicalUrl);
       const fullCanonical = canonicalUrl.startsWith('http')
         ? canonicalUrl
         : `https://www.auditoriodetenerife.com${canonicalUrl}`;
+      if (seenUrls.has(fullCanonical)) return;
+
+      const fallbackDates = [];
+      card.find('.adt-item-dates-date').each((__, dEl) => {
+        const raw = $(dEl).text().replace(/([a-zA-Z]+)(\d+)([a-zA-Z]+)/, '$1 $2 $3');
+        const iso = parseSpanishDate(raw);
+        if (iso) fallbackDates.push(iso);
+      });
+      fallbackDates.sort();
+
+      seenUrls.add(fullCanonical);
       const fullTicketUrl = ticketLink.startsWith('http')
         ? ticketLink
         : `https://www.auditoriodetenerife.com${ticketLink}`;
 
-      events.push({
+      candidates.push({
         title,
         description: 'Espectáculo destacado de la temporada oficial del Auditorio de Tenerife Adán Martín.',
         category: detectCategory(title, sectionHint, sectionHint, 'Auditorio de Tenerife'),
-        startDate: dateRange.startDate,
-        endDate: dateRange.endDate,
+        startDate: fallbackDates[0] || null,
+        endDate: fallbackDates.length > 1 ? fallbackDates[fallbackDates.length - 1] : undefined,
         venue: 'Auditorio de Tenerife Adán Martín',
         city: 'Santa Cruz de Tenerife',
         zone: 'area-metro',
@@ -174,35 +232,35 @@ export async function scrapeAuditorio() {
       if (!title || !href) return;
 
       const canonicalUrl = href.replace(/#tickets$/, '');
-      if (seenUrls.has(canonicalUrl)) return;
+      const fullCanonical = canonicalUrl.startsWith('http')
+        ? canonicalUrl
+        : `https://www.auditoriodetenerife.com${canonicalUrl}`;
+      if (seenUrls.has(fullCanonical)) return;
 
       const infoBox = a.closest('.adt-item-title').parent();
       const fullCard = infoBox.parent();
 
-      const rawDates = [];
+      const fallbackDates = [];
       infoBox.find('.adt-item-dates-date').each((__, dEl) => {
-        rawDates.push(cleanText($(dEl).text()));
+        const iso = parseSpanishDate(cleanText($(dEl).text()));
+        if (iso) fallbackDates.push(iso);
       });
-      const dateRange = parseAuditorioDateList(rawDates);
-      if (!dateRange) return;
+      fallbackDates.sort();
 
       const catText = cleanText(infoBox.find('.adt-item-category').text()) || sectionHint;
       const placeText = cleanText(infoBox.find('.adt-item-place').text()) || 'Auditorio de Tenerife Adán Martín';
-      const ticketHref = fullCard.find('a[href*="#tickets"]').attr('href') || `${canonicalUrl}#tickets`;
-      const fullCanonical = canonicalUrl.startsWith('http')
-        ? canonicalUrl
-        : `https://www.auditoriodetenerife.com${canonicalUrl}`;
+      const ticketHref = fullCard.find('a[href*="#tickets"]').attr('href') || `${fullCanonical}#tickets`;
 
-      seenUrls.add(canonicalUrl);
+      seenUrls.add(fullCanonical);
 
-      events.push({
+      candidates.push({
         title,
         description: catText
           ? `Temporada oficial del Auditorio de Tenerife (${catText}).`
           : 'Temporada oficial del Auditorio de Tenerife Adán Martín.',
         category: detectCategory(title, catText, catText, 'Auditorio de Tenerife'),
-        startDate: dateRange.startDate,
-        endDate: dateRange.endDate,
+        startDate: fallbackDates[0] || null,
+        endDate: fallbackDates.length > 1 ? fallbackDates[fallbackDates.length - 1] : undefined,
         venue: placeText,
         city: 'Santa Cruz de Tenerife',
         zone: 'area-metro',
@@ -218,22 +276,41 @@ export async function scrapeAuditorio() {
     });
   }
 
-  // Enriquecer precio y hora reales de los próximos 60 espectáculos del Auditorio en paralelo
-  const sortedByDate = [...events].sort((a, b) => a.startDate.localeCompare(b.startDate));
-  const toEnrich = sortedByDate.slice(0, 60);
+  // Consultar la ficha oficial de CADA espectáculo en paralelo para obtener:
+  // 1) Años reales explícitos (descartando shows ya pasados de 2026 que no deben pasar a 2027)
+  // 2) Rango completo de fechas (p. ej. El fantasma de la ópera: 26 dic 2026 – 3 ene 2027)
+  // 3) Sesiones/horarios exactos y precio real
+  const verified = await mapWithConcurrency(candidates, 12, async (ev) => {
+    try {
+      const html = await fetchHtml(ev.detailUrl, 12000);
+      const info = extractAuditorioDetail(html);
 
-  await mapWithConcurrency(toEnrich, 10, async (ev) => {
-    if (!ev.detailUrl) return;
-    const html = await fetchHtml(ev.detailUrl, 10000);
-    const info = extractAuditorioPriceAndTime(html);
-    if (info.priceMin !== null) {
-      ev.priceMin = info.priceMin;
-      ev.priceText = info.priceText;
-    }
-    if (info.timeText) {
-      ev.timeText = info.timeText;
+      if (info.isExpired) return null;
+
+      if (info.hasOfficialDates && info.startDate) {
+        ev.startDate = info.startDate;
+        ev.endDate = info.endDate;
+      }
+      if (!ev.startDate) return null;
+
+      if (info.priceMin !== null) {
+        ev.priceMin = info.priceMin;
+        ev.priceText = info.priceText;
+      }
+      if (info.timeText) {
+        ev.timeText = info.timeText;
+      }
+      if (info.sessions.length > 0) {
+        ev.sessions = info.sessions;
+      }
+      if (!ev.image && info.ogImage) {
+        ev.image = info.ogImage;
+      }
+      return ev;
+    } catch {
+      return ev.startDate ? ev : null;
     }
   });
 
-  return events;
+  return verified.filter(Boolean);
 }

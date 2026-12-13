@@ -116,7 +116,11 @@ export const EventCard: React.FC<EventCardProps> = ({
             <span className="font-medium text-[#161614]">
               {dateObj.day} {dateObj.month}
               {endObj ? ` – ${endObj.day} ${endObj.month}` : ''}
-              {event.timeText ? ` · ${event.timeText}` : ''}
+              {event.sessions && event.sessions.length > 1
+                ? ` · ${event.sessions.length} func.`
+                : event.timeText && event.timeText !== 'Varias horas'
+                ? ` · ${event.timeText}`
+                : ''}
             </span>
           </div>
         </div>

@@ -35,6 +35,7 @@ const RadarCarouselCard: React.FC<RadarCarouselCardProps> = ({
 
   const cat = CATEGORY_META[event.category];
   const dateObj = formatCardDate(event.startDate);
+  const endObj = event.endDate && event.endDate !== event.startDate ? formatCardDate(event.endDate) : null;
   const countdown = formatRelativeCountdown(event.startDate);
 
   const handleIcs = () => {
@@ -93,8 +94,10 @@ const RadarCarouselCard: React.FC<RadarCarouselCardProps> = ({
         <div className="mt-2 space-y-0.5 text-[11px] text-[#52504A]">
           <div className="flex items-baseline justify-between gap-2">
             <span className="font-semibold text-[#161614]">
-              {dateObj.day} {dateObj.month} {dateObj.year}
-              {event.timeText ? ` · ${event.timeText}` : ''}
+              {dateObj.day} {dateObj.month}
+              {endObj ? ` – ${endObj.day} ${endObj.month}` : ` ${dateObj.year}`}
+              {!endObj && event.timeText ? ` · ${event.timeText}` : ''}
+              {event.sessions && event.sessions.length > 1 ? ` · ${event.sessions.length} func.` : ''}
             </span>
             <span className="font-bold text-[#161614] shrink-0">{event.priceText}</span>
           </div>

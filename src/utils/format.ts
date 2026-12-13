@@ -92,20 +92,24 @@ export function formatRelativeCountdown(iso: string): string {
 }
 
 export function formatFullDate(iso: string, endIso?: string): string {
+  const startD = parseLocalDate(iso);
   const opts: Intl.DateTimeFormatOptions = {
     weekday: 'long',
     day: 'numeric',
     month: 'long',
     year: 'numeric',
   };
-  const startStr = parseLocalDate(iso).toLocaleDateString('es-ES', opts);
+  const startStr = startD.toLocaleDateString('es-ES', opts);
   const cap = startStr.charAt(0).toUpperCase() + startStr.slice(1);
   if (endIso && endIso !== iso) {
-    const endStr = parseLocalDate(endIso).toLocaleDateString('es-ES', {
+    const endD = parseLocalDate(endIso);
+    const sameYear = startD.getFullYear() === endD.getFullYear();
+    const endStr = endD.toLocaleDateString('es-ES', {
       day: 'numeric',
-      month: 'short',
+      month: 'long',
+      ...(sameYear ? {} : { year: 'numeric' }),
     });
-    return `${cap} – ${endStr}`;
+    return `Del ${cap} al ${endStr}`;
   }
   return cap;
 }

@@ -30,6 +30,7 @@ export interface TenerifeEvent {
   startDate: string; // ISO YYYY-MM-DD or full ISO
   endDate?: string;
   timeText?: string;
+  sessions?: string[];
   venue: string;
   city: string;
   zone: TenerifeZone;

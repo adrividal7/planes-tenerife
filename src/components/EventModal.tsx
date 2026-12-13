@@ -160,7 +160,8 @@ export const EventModal: React.FC<EventModalProps> = ({
               <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6B6961]">Fecha y hora</dt>
               <dd className="mt-1 font-medium text-[#161614]">
                 {formatFullDate(event.startDate, event.endDate)}
-                {event.timeText ? ` · ${event.timeText} h` : ''}
+                {event.timeText && event.timeText !== 'Varias horas' ? ` · ${event.timeText} h` : ''}
+                {event.timeText === 'Varias horas' ? ' · Varios horarios' : ''}
               </dd>
             </div>
             <div>
@@ -174,6 +175,24 @@ export const EventModal: React.FC<EventModalProps> = ({
               <dd className="mt-1 font-bold text-[#161614]">{event.priceText}</dd>
             </div>
           </dl>
+
+          {event.sessions && event.sessions.length > 0 && (
+            <div className="mt-5">
+              <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6B6961] mb-2">
+                Funciones y horarios ({event.sessions.length})
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {event.sessions.map((s) => (
+                  <span
+                    key={s}
+                    className="border border-[#161614]/20 bg-[#EAE5D9]/60 px-2.5 py-1 text-xs font-medium text-[#161614]"
+                  >
+                    {s}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
 
           {event.highlights.length > 0 && (
             <div className="mt-5">

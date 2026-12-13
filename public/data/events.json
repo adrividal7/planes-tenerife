@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T17:06:18.750Z",
-  "totalEvents": 454,
-  "futureRadarCount": 46,
+  "generatedAt": "2026-12-13T17:10:15.363Z",
+  "totalEvents": 381,
+  "futureRadarCount": 41,
   "ai": {
     "enabled": true,
     "model": "gemini-4-hydrogen",
-    "curatedCount": 454
+    "curatedCount": 381
   },
   "editorial": {
     "date": "2026-12-13",
@@ -34,7 +34,7 @@
       "url": "https://www.laorotava.es/es/agenda",
       "ok": true,
       "count": 15,
-      "durationMs": 462
+      "durationMs": 381
     },
     {
       "id": "tea",
@@ -42,7 +42,7 @@
       "url": "https://teatenerife.es/actividades",
       "ok": true,
       "count": 20,
-      "durationMs": 752
+      "durationMs": 746
     },
     {
       "id": "tickety",
@@ -50,15 +50,7 @@
       "url": "https://tickety.es/",
       "ok": true,
       "count": 23,
-      "durationMs": 838
-    },
-    {
-      "id": "arona",
-      "name": "Agenda Arona (Sur)",
-      "url": "https://www.arona.org/Agenda",
-      "ok": true,
-      "count": 10,
-      "durationMs": 1612
+      "durationMs": 844
     },
     {
       "id": "ull",
@@ -66,15 +58,15 @@
       "url": "https://www.ull.es/portal/agenda/",
       "ok": true,
       "count": 27,
-      "durationMs": 1975
+      "durationMs": 851
     },
     {
-      "id": "entrees",
-      "name": "Entrees.es",
-      "url": "https://entrees.es/",
+      "id": "arona",
+      "name": "Agenda Arona (Sur)",
+      "url": "https://www.arona.org/Agenda",
       "ok": true,
-      "count": 11,
-      "durationMs": 2204
+      "count": 10,
+      "durationMs": 975
     },
     {
       "id": "lagenda",
@@ -82,31 +74,7 @@
       "url": "https://lagenda.org/programacion",
       "ok": true,
       "count": 135,
-      "durationMs": 3563
-    },
-    {
-      "id": "fever",
-      "name": "Fever Tenerife",
-      "url": "https://feverup.com/es/tenerife",
-      "ok": true,
-      "count": 2,
-      "durationMs": 3857
-    },
-    {
-      "id": "tenerife-music",
-      "name": "Tenerife LIVE",
-      "url": "https://tenerife.music/events",
-      "ok": true,
-      "count": 92,
-      "durationMs": 3887
-    },
-    {
-      "id": "eventbrite",
-      "name": "Eventbrite Tenerife",
-      "url": "https://www.eventbrite.es/d/spain--santa-cruz-de-tenerife/events/",
-      "ok": true,
-      "count": 20,
-      "durationMs": 3892
+      "durationMs": 1541
     },
     {
       "id": "festivals",
@@ -114,15 +82,47 @@
       "url": "https://cookmusicfest.es/",
       "ok": true,
       "count": 2,
-      "durationMs": 4558
+      "durationMs": 2525
+    },
+    {
+      "id": "tenerife-music",
+      "name": "Tenerife LIVE",
+      "url": "https://tenerife.music/events",
+      "ok": true,
+      "count": 92,
+      "durationMs": 2829
+    },
+    {
+      "id": "eventbrite",
+      "name": "Eventbrite Tenerife",
+      "url": "https://www.eventbrite.es/d/spain--santa-cruz-de-tenerife/events/",
+      "ok": true,
+      "count": 23,
+      "durationMs": 2884
+    },
+    {
+      "id": "fever",
+      "name": "Fever Tenerife",
+      "url": "https://feverup.com/es/tenerife",
+      "ok": true,
+      "count": 2,
+      "durationMs": 4575
+    },
+    {
+      "id": "entrees",
+      "name": "Entrees.es",
+      "url": "https://entrees.es/",
+      "ok": true,
+      "count": 11,
+      "durationMs": 7912
     },
     {
       "id": "auditorio",
       "name": "Auditorio de Tenerife",
       "url": "https://www.auditoriodetenerife.com/es/",
       "ok": true,
-      "count": 128,
-      "durationMs": 5756
+      "count": 51,
+      "durationMs": 10625
     },
     {
       "id": "webtenerife",
@@ -130,7 +130,7 @@
       "url": "https://www.webtenerife.com/agenda/",
       "ok": true,
       "count": 41,
-      "durationMs": 13017
+      "durationMs": 11106
     }
   ],
   "events": [
@@ -184,6 +184,10 @@
         "Anticipada"
       ],
       "startDate": "2027-01-30",
+      "timeText": "19:30",
+      "sessions": [
+        "sábado 30 ene · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -265,6 +269,10 @@
         "Anticipada"
       ],
       "startDate": "2027-01-24",
+      "timeText": "19:00",
+      "sessions": [
+        "domingo 24 ene · 19:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -304,6 +312,10 @@
         "Anticipada"
       ],
       "startDate": "2027-02-03",
+      "timeText": "19:30",
+      "sessions": [
+        "miércoles 03 feb · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -342,8 +354,22 @@
         "Artes escénicas"
       ],
       "startDate": "2026-12-26",
-      "endDate": "2026-12-30",
-      "timeText": "20:30",
+      "endDate": "2027-01-03",
+      "timeText": "Varias horas",
+      "sessions": [
+        "sábado 26 dic · 20:30",
+        "domingo 27 dic · 16:30",
+        "domingo 27 dic · 20:30",
+        "martes 29 dic · 16:00",
+        "martes 29 dic · 20:00",
+        "miércoles 30 dic · 16:00",
+        "miércoles 30 dic · 20:00",
+        "viernes 01 ene · 17:00",
+        "viernes 01 ene · 21:00",
+        "sábado 02 ene · 17:00",
+        "sábado 02 ene · 21:00",
+        "domingo 03 ene · 17:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -433,6 +459,9 @@
       ],
       "startDate": "2027-01-12",
       "timeText": "19:30",
+      "sessions": [
+        "martes 12 ene · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -477,6 +506,10 @@
         "Anticipada"
       ],
       "startDate": "2027-02-01",
+      "timeText": "19:30",
+      "sessions": [
+        "lunes 01 feb · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -553,6 +586,10 @@
         "Anticipada"
       ],
       "startDate": "2027-01-10",
+      "timeText": "19:00",
+      "sessions": [
+        "domingo 10 ene · 19:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -592,6 +629,10 @@
         "Anticipada"
       ],
       "startDate": "2027-04-20",
+      "timeText": "19:30",
+      "sessions": [
+        "martes 20 abr · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -632,7 +673,12 @@
       ],
       "startDate": "2027-05-01",
       "endDate": "2027-05-02",
-      "timeText": "12:00",
+      "timeText": "Varias horas",
+      "sessions": [
+        "sábado 01 may · 12:00",
+        "sábado 01 may · 19:00",
+        "domingo 02 may · 11:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -674,6 +720,10 @@
         "Anticipada"
       ],
       "startDate": "2027-05-02",
+      "timeText": "18:30",
+      "sessions": [
+        "domingo 02 may · 18:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -714,6 +764,9 @@
       ],
       "startDate": "2026-12-17",
       "timeText": "19:30",
+      "sessions": [
+        "jueves 17 dic · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -887,6 +940,9 @@
       ],
       "startDate": "2026-12-15",
       "timeText": "20:00",
+      "sessions": [
+        "martes 15 dic · 20:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -940,6 +996,10 @@
         "Música"
       ],
       "startDate": "2026-12-19",
+      "timeText": "21:00",
+      "sessions": [
+        "sábado 19 dic · 21:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -1027,6 +1087,10 @@
         "Anticipada"
       ],
       "startDate": "2027-03-23",
+      "timeText": "19:30",
+      "sessions": [
+        "martes 23 mar · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -1188,6 +1252,10 @@
         "Anticipada"
       ],
       "startDate": "2027-01-27",
+      "timeText": "19:30",
+      "sessions": [
+        "miércoles 27 ene · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -1228,7 +1296,13 @@
       ],
       "startDate": "2027-03-07",
       "endDate": "2027-03-13",
-      "timeText": "18:00",
+      "timeText": "Varias horas",
+      "sessions": [
+        "domingo 07 mar · 18:00",
+        "martes 09 mar · 19:00",
+        "jueves 11 mar · 19:00",
+        "sábado 13 mar · 19:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -1299,37 +1373,40 @@
       "alerts": []
     },
     {
-      "id": "tf-ccdc94336313",
-      "title": "Samantha Hudson",
-      "summary": "El fenómeno irreverente y performativo pisa los escenarios del Auditorio.",
+      "id": "tf-b3f58421f0dd",
+      "title": "Bruce Liu",
+      "summary": "Recital de piano de primer nivel internacional dentro del ciclo especializado.",
       "category": "musica",
       "tags": [
-        "Artes escénicas",
+        "Música",
         "Anticipada"
       ],
-      "startDate": "2027-05-10",
-      "timeText": "18:00",
+      "startDate": "2027-05-11",
+      "timeText": "19:30",
+      "sessions": [
+        "martes 11 may · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
+      "priceMin": 15,
+      "priceText": "Desde 15€",
       "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/04/RRSS-SAMANTHA-HUDSON_WEB-2-1-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/samantha-hudson/#tickets",
+      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/RRSS-pianisimo_26_27_Bruce-Liu_web-2-768x512.jpg",
+      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/bruce-liu/#tickets",
       "sources": [
         {
           "id": "auditorio",
           "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/samantha-hudson/"
+          "url": "https://www.auditoriodetenerife.com/es/evento/bruce-liu/"
         }
       ],
       "hypeScore": 80,
       "urgency": "early-bird",
       "highlights": [
-        "¡Alta demanda!",
+        "Talento mundial de piano",
         "Recinto top · aforo buscado",
-        "Preventa · en 148 días"
+        "Preventa · en 149 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1349,6 +1426,11 @@
       ],
       "startDate": "2027-05-15",
       "endDate": "2027-05-16",
+      "timeText": "Varias horas",
+      "sessions": [
+        "sábado 15 may · 19:00",
+        "domingo 16 may · 18:00"
+      ],
       "venue": "Teatro Leal",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -1375,6 +1457,49 @@
         "Cita lírica única",
         "Recinto top · aforo buscado",
         "En 2 fuentes"
+      ],
+      "isFutureRadar": true,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-e9afad55dee1",
+      "title": "Alexei Volodin",
+      "summary": "Excepcional recital de piano con uno de los intérpretes más destacados del panorama internacional.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Anticipada"
+      ],
+      "startDate": "2027-06-15",
+      "timeText": "19:30",
+      "sessions": [
+        "martes 15 jun · 19:30"
+      ],
+      "venue": "Auditorio de Tenerife",
+      "city": "Santa Cruz de Tenerife",
+      "zone": "area-metro",
+      "priceMin": 15,
+      "priceText": "Desde 15€",
+      "isFree": false,
+      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/RRSS-pianisimo_26_27_Alexei-Volodin_web-2-768x512.jpg",
+      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/alexei-volodin/#tickets",
+      "sources": [
+        {
+          "id": "auditorio",
+          "name": "Auditorio de Tenerife",
+          "url": "https://www.auditoriodetenerife.com/es/evento/alexei-volodin/"
+        }
+      ],
+      "hypeScore": 80,
+      "urgency": "early-bird",
+      "highlights": [
+        "Virtuoso al piano",
+        "Recinto top · aforo buscado",
+        "Preventa · en 184 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1520,6 +1645,10 @@
       "startDate": "2027-04-16",
       "endDate": "2027-04-17",
       "timeText": "19:00",
+      "sessions": [
+        "viernes 16 abr · 19:00",
+        "sábado 17 abr · 19:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -1541,160 +1670,6 @@
         "Ópera de Tenerife",
         "Recinto top · aforo buscado",
         "Preventa · en 124 días"
-      ],
-      "isFutureRadar": true,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-b3f58421f0dd",
-      "title": "Bruce Liu",
-      "summary": "Recital de piano de primer nivel internacional dentro del ciclo especializado.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Anticipada"
-      ],
-      "startDate": "2027-05-11",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/RRSS-pianisimo_26_27_Bruce-Liu_web-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/bruce-liu/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/bruce-liu/"
-        }
-      ],
-      "hypeScore": 79,
-      "urgency": "early-bird",
-      "highlights": [
-        "Talento mundial de piano",
-        "Recinto top · aforo buscado",
-        "Preventa · en 149 días"
-      ],
-      "isFutureRadar": true,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-e9afad55dee1",
-      "title": "Alexei Volodin",
-      "summary": "Excepcional recital de piano con uno de los intérpretes más destacados del panorama internacional.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-15",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/RRSS-pianisimo_26_27_Alexei-Volodin_web-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/alexei-volodin/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/alexei-volodin/"
-        }
-      ],
-      "hypeScore": 79,
-      "urgency": "early-bird",
-      "highlights": [
-        "Virtuoso al piano",
-        "Recinto top · aforo buscado",
-        "Preventa · en 184 días"
-      ],
-      "isFutureRadar": true,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-45cd1b9b7127",
-      "title": "Le nozze di Figaro",
-      "summary": "Una de las óperas más célebres de Mozart llega al Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-11",
-      "endDate": "2027-10-17",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/OperaTF2627_Figaro_WEB1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/le-nozze-di-figaro/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/le-nozze-di-figaro/"
-        }
-      ],
-      "hypeScore": 79,
-      "urgency": "recommended",
-      "highlights": [
-        "Gran producción lírica",
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": true,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-c3238f68a626",
-      "title": "Lohengrin",
-      "summary": "Gran producción operística de la obra maestra de Wagner en el Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-15",
-      "endDate": "2027-11-21",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/OperaTF2627_Lohengrin_WEB1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/lohengrin/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/lohengrin/"
-        }
-      ],
-      "hypeScore": 79,
-      "urgency": "recommended",
-      "highlights": [
-        "Cita operística del año",
-        "Recinto top · aforo buscado"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1800,7 +1775,10 @@
         "Anticipada"
       ],
       "startDate": "2027-03-19",
-      "timeText": "18:30",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 19 mar · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -1868,6 +1846,49 @@
       "alerts": []
     },
     {
+      "id": "tf-fa53f74614a3",
+      "title": "Fazil Say Trío",
+      "summary": "Excepcional concierto de cámara con el prestigioso pianista Fazil Say.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Anticipada"
+      ],
+      "startDate": "2027-03-20",
+      "timeText": "19:30",
+      "sessions": [
+        "sábado 20 mar · 19:30"
+      ],
+      "venue": "Auditorio de Tenerife Adán Martín",
+      "city": "Santa Cruz de Tenerife",
+      "zone": "area-metro",
+      "priceMin": 15,
+      "priceText": "Desde 15€",
+      "isFree": false,
+      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/11/AAFF_FAZIL_SAY_WEB-1200x630.jpg",
+      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/fazil-say-trio/#tickets",
+      "sources": [
+        {
+          "id": "auditorio",
+          "name": "Auditorio de Tenerife",
+          "url": "https://www.auditoriodetenerife.com/es/evento/fazil-say-trio/"
+        }
+      ],
+      "hypeScore": 77,
+      "urgency": "early-bird",
+      "highlights": [
+        "Virtuosismo al piano",
+        "Recinto top · aforo buscado",
+        "Preventa · en 97 días"
+      ],
+      "isFutureRadar": true,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
       "id": "tf-16c5bcddcfb1",
       "title": "Antonia San Juan",
       "summary": "La polifacética actriz regresa a los escenarios del Paraninfo ULL con su inconfundible talento cómico y teatral.",
@@ -1921,7 +1942,10 @@
         "Anticipada"
       ],
       "startDate": "2027-02-05",
-      "timeText": "18:30",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 05 feb · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -1951,45 +1975,6 @@
       "alerts": []
     },
     {
-      "id": "tf-fa53f74614a3",
-      "title": "Fazil Say Trío",
-      "summary": "Excepcional concierto de cámara con el prestigioso pianista Fazil Say.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Anticipada"
-      ],
-      "startDate": "2027-03-20",
-      "venue": "Auditorio de Tenerife Adán Martín",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": 15,
-      "priceText": "Desde 15€",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/fazil-say-trio/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/fazil-say-trio/"
-        }
-      ],
-      "hypeScore": 76,
-      "urgency": "early-bird",
-      "highlights": [
-        "Virtuosismo al piano",
-        "Recinto top · aforo buscado",
-        "Preventa · en 97 días"
-      ],
-      "isFutureRadar": true,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-e0f59719aacb",
       "title": "Lo inextinguible",
       "summary": "Concierto del ciclo sinfónico de la Orquesta Sinfónica de Tenerife.",
@@ -1999,7 +1984,10 @@
         "Anticipada"
       ],
       "startDate": "2027-04-02",
-      "timeText": "18:30",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 02 abr · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -2039,6 +2027,11 @@
       ],
       "startDate": "2027-06-10",
       "endDate": "2027-06-11",
+      "timeText": "19:30",
+      "sessions": [
+        "jueves 10 jun · 19:30",
+        "viernes 11 jun · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -2078,6 +2071,9 @@
       ],
       "startDate": "2026-12-20",
       "timeText": "20:00",
+      "sessions": [
+        "domingo 20 dic · 20:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -2122,45 +2118,6 @@
       "alerts": []
     },
     {
-      "id": "tf-595af6abd198",
-      "title": "La ópera de los tres centavos",
-      "summary": "Versión del célebre musical de Brecht y Weill en el Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-02-01",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/12/OPERA_3_CENTAVOS__foto_Sergio_Parra_652-768x615.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-opera-de-los-tres-centavos/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-opera-de-los-tres-centavos/"
-        }
-      ],
-      "hypeScore": 75,
-      "urgency": "early-bird",
-      "highlights": [
-        "Gran montaje",
-        "Recinto top · aforo buscado",
-        "Preventa · en 50 días"
-      ],
-      "isFutureRadar": true,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-aa2fcb907797",
       "title": "Morirse de Rabia - Míster Jägger",
       "summary": "El show más extravagante y personal de Míster Jägger llega al Paraninfo ULL.",
@@ -2191,46 +2148,6 @@
         "Aforo limitado",
         "Recinto top · aforo buscado",
         "Preventa · en 97 días"
-      ],
-      "isFutureRadar": true,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-587345173ef9",
-      "title": "Afanador",
-      "summary": "Espectáculo de danza contemporánea de gran formato y gran potencia visual.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-05",
-      "endDate": "2027-09-06",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/RRSS-BALLET-NACIONAL-DE-ESPANA-AFANADOR_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/afanador/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/afanador/"
-        }
-      ],
-      "hypeScore": 75,
-      "urgency": "early-bird",
-      "highlights": [
-        "Danza de primer nivel",
-        "Recinto top · aforo buscado",
-        "Preventa · en 266 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -2362,7 +2279,10 @@
         "Anticipada"
       ],
       "startDate": "2027-02-18",
-      "timeText": "18:30",
+      "timeText": "19:30",
+      "sessions": [
+        "jueves 18 feb · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -2383,6 +2303,49 @@
       "highlights": [
         "Recinto top · aforo buscado",
         "Preventa · en 67 días"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-34fbe2f21dce",
+      "title": "Ars Nova Copenhagen",
+      "summary": "Concierto coral de prestigio internacional en el Auditorio de Tenerife.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Anticipada"
+      ],
+      "startDate": "2027-03-18",
+      "timeText": "19:30",
+      "sessions": [
+        "jueves 18 mar · 19:30"
+      ],
+      "venue": "Auditorio de Tenerife Adán Martín",
+      "city": "Santa Cruz de Tenerife",
+      "zone": "area-metro",
+      "priceMin": 15,
+      "priceText": "Desde 15€",
+      "isFree": false,
+      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/11/ARS_NOVA_COPENHAGEN_WEB-1200x630.jpg",
+      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/ars-nova-copenhagen/#tickets",
+      "sources": [
+        {
+          "id": "auditorio",
+          "name": "Auditorio de Tenerife",
+          "url": "https://www.auditoriodetenerife.com/es/evento/ars-nova-copenhagen/"
+        }
+      ],
+      "hypeScore": 74,
+      "urgency": "early-bird",
+      "highlights": [
+        "Encuentro coral internacional",
+        "Recinto top · aforo buscado",
+        "Preventa · en 95 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2447,13 +2410,17 @@
       "startDate": "2027-01-21",
       "endDate": "2027-01-23",
       "timeText": "19:00",
+      "sessions": [
+        "jueves 21 ene · 19:00",
+        "sábado 23 ene · 19:00"
+      ],
       "venue": "Auditorio de Tenerife Adán Martín",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
       "priceMin": null,
       "priceText": "Ver entradas",
       "isFree": false,
-      "image": "https://www.webtenerife.com/-/media/files/que-hacer/rutas/rutas-en-mountain-bike-y-a-caballo/bc-5-pinares-vilaflor/bc-5-pinares-vilaflor-tenerife.jpg?cx=0.5&cy=0.5&cw=365&ch=410&hash=83B0284E8EA055FD6A9998F6B38BF257",
+      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/OperaTF2627_Orlando_WEB2133x933px-1200x630.jpg",
       "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/orlando/#tickets",
       "sources": [
         {
@@ -2526,7 +2493,10 @@
         "Anticipada"
       ],
       "startDate": "2027-04-23",
-      "timeText": "18:30",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 23 abr · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -2565,6 +2535,10 @@
         "Anticipada"
       ],
       "startDate": "2027-05-15",
+      "timeText": "12:00",
+      "sessions": [
+        "sábado 15 may · 12:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -2718,6 +2692,10 @@
         "Anticipada"
       ],
       "startDate": "2027-02-13",
+      "timeText": "19:30",
+      "sessions": [
+        "sábado 13 feb · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -2748,36 +2726,39 @@
       "alerts": []
     },
     {
-      "id": "tf-34fbe2f21dce",
-      "title": "Ars Nova Copenhagen",
-      "summary": "Concierto coral de prestigio internacional en el Auditorio de Tenerife.",
+      "id": "tf-794eaaebebb3",
+      "title": "Las cuatro estaciones",
+      "summary": "Interpretación de la clásica obra dentro de la programación musical del Auditorio.",
       "category": "musica",
       "tags": [
         "Música",
         "Anticipada"
       ],
-      "startDate": "2027-03-18",
+      "startDate": "2027-04-29",
+      "timeText": "19:30",
+      "sessions": [
+        "jueves 29 abr · 19:30"
+      ],
       "venue": "Auditorio de Tenerife Adán Martín",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
       "priceMin": 15,
       "priceText": "Desde 15€",
       "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/ars-nova-copenhagen/#tickets",
+      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/11/DANIEL-HOPE_WEB-1200x630.jpg",
+      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/las-cuatro-estaciones/#tickets",
       "sources": [
         {
           "id": "auditorio",
           "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/ars-nova-copenhagen/"
+          "url": "https://www.auditoriodetenerife.com/es/evento/las-cuatro-estaciones/"
         }
       ],
       "hypeScore": 72,
       "urgency": "early-bird",
       "highlights": [
-        "Encuentro coral internacional",
         "Recinto top · aforo buscado",
-        "Preventa · en 95 días"
+        "Preventa · en 137 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2797,6 +2778,12 @@
       ],
       "startDate": "2027-06-25",
       "endDate": "2027-06-27",
+      "timeText": "Varias horas",
+      "sessions": [
+        "viernes 25 jun · 19:00",
+        "sábado 26 jun · 19:00",
+        "domingo 27 jun · 18:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -2855,44 +2842,6 @@
       "highlights": [
         "En el Auditorio",
         "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-794eaaebebb3",
-      "title": "Las cuatro estaciones",
-      "summary": "Interpretación de la clásica obra dentro de la programación musical del Auditorio.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Anticipada"
-      ],
-      "startDate": "2027-04-29",
-      "venue": "Auditorio de Tenerife Adán Martín",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": 15,
-      "priceText": "Desde 15€",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/las-cuatro-estaciones/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/las-cuatro-estaciones/"
-        }
-      ],
-      "hypeScore": 71,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 137 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3063,38 +3012,42 @@
       "alerts": []
     },
     {
-      "id": "tf-c9156ae107fc",
-      "title": "Misterio del Cristo de los Gascones",
-      "summary": "Teatro de títeres y actores de gran valor patrimonial y artesanal.",
+      "id": "tf-c9fa75c31cd4",
+      "title": "Niebla",
+      "summary": "Espectáculo destacado dentro de la temporada oficial del Auditorio de Tenerife.",
       "category": "teatro",
       "tags": [
-        "Artes escénicas",
+        "Música",
         "Anticipada"
       ],
-      "startDate": "2027-01-23",
-      "endDate": "2027-01-25",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "timeText": "Varias horas",
+      "sessions": [
+        "viernes 08 ene · 19:30",
+        "sábado 09 ene · 19:30",
+        "domingo 10 ene · 12:00"
+      ],
+      "venue": "Auditorio de Tenerife Adán Martín",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
       "priceMin": 8,
       "priceText": "Desde 8€",
       "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/12/RRSS-MISTERIO-DEL-CRISTO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/misterio-del-cristo-de-los-gascones/#tickets",
+      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/12/NIEBLA-8-9-10-ENE-04_WEB-1200x630.jpg",
+      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/niebla/#tickets",
       "sources": [
         {
           "id": "auditorio",
           "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/misterio-del-cristo-de-los-gascones/"
+          "url": "https://www.auditoriodetenerife.com/es/evento/niebla/"
         }
       ],
       "hypeScore": 70,
       "urgency": "early-bird",
       "highlights": [
-        "Joyas de títeres",
         "Recinto top · aforo buscado",
-        "Preventa · en 41 días"
+        "Preventa · en 26 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3152,6 +3105,10 @@
         "Anticipada"
       ],
       "startDate": "2027-05-21",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 21 may · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -3190,11 +3147,15 @@
         "Anticipada"
       ],
       "startDate": "2027-05-29",
+      "timeText": "19:30",
+      "sessions": [
+        "sábado 29 may · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
+      "priceMin": 15,
+      "priceText": "Desde 15€",
       "isFree": false,
       "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/12/MOMI-MAIGA_WEB-2.jpg",
       "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/momi-maiga/#tickets",
@@ -3229,6 +3190,10 @@
         "Anticipada"
       ],
       "startDate": "2027-06-04",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 04 jun · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -3367,46 +3332,6 @@
       "alerts": []
     },
     {
-      "id": "tf-c9fa75c31cd4",
-      "title": "Niebla",
-      "summary": "Espectáculo destacado dentro de la temporada oficial del Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Música",
-        "Anticipada"
-      ],
-      "startDate": "2027-01-08",
-      "endDate": "2027-01-10",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife Adán Martín",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": 8,
-      "priceText": "Desde 8€",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/niebla/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/niebla/"
-        }
-      ],
-      "hypeScore": 69,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 26 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-528b611ddbd6",
       "title": "Candlelight: Tributo a Michael Jackson",
       "summary": "Un emotivo homenaje al rey del pop interpretado en directo bajo la luz de las velas.",
@@ -3444,125 +3369,6 @@
       "alerts": [
         "Últimas entradas"
       ]
-    },
-    {
-      "id": "tf-b51039882a4d",
-      "title": "Les Ballets Espagnols de La Argentina",
-      "summary": "Exquisito programa de danza y música de raíz española.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-04",
-      "endDate": "2027-06-06",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/03/argentina-e1780657727938-768x369.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/les-ballets-espagnols-de-la-argentina/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/les-ballets-espagnols-de-la-argentina/"
-        }
-      ],
-      "hypeScore": 69,
-      "urgency": "early-bird",
-      "highlights": [
-        "Cita con la danza",
-        "Recinto top · aforo buscado",
-        "Preventa · en 173 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-ebabf3167539",
-      "title": "Ramón Gener y la temporada 2026-2027",
-      "summary": "Presentación divulgativa de la nueva temporada de Ópera de Tenerife con Ramón Gener.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-17",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/OperaTF2627_RamonGener_WEB1187x792px_B-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/ramon-gener-y-la-temporada-2026-2027/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/ramon-gener-y-la-temporada-2026-2027/"
-        }
-      ],
-      "hypeScore": 69,
-      "urgency": "early-bird",
-      "highlights": [
-        "Con Ramón Gener",
-        "Recinto top · aforo buscado",
-        "Preventa · en 186 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-1f5584382b81",
-      "title": "Maña",
-      "summary": "Espectáculo de circo contemporáneo y movimiento para todos los públicos.",
-      "category": "familia",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-20",
-      "endDate": "2027-09-21",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/07/MANA_6339v2_©JordiCalvet-768x638.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/mana/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/mana/"
-        }
-      ],
-      "hypeScore": 69,
-      "urgency": "early-bird",
-      "highlights": [
-        "Circo de gran nivel",
-        "Recinto top · aforo buscado",
-        "Preventa · en 281 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
     },
     {
       "id": "tf-4e315f81445b",
@@ -3633,45 +3439,6 @@
       "highlights": [
         "Plaza de España",
         "Gran festival en la isla"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-cec142124f40",
-      "title": "Ópera en minúscula",
-      "summary": "Producción lírica de formato reducido dentro de la temporada de Ópera de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-12",
-      "endDate": "2027-10-03",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/OperaTF2627_Minuscula_generica_Color_WEB_1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/opera-en-minuscula-26/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/opera-en-minuscula-26/"
-        }
-      ],
-      "hypeScore": 68,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 273 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3951,7 +3718,11 @@
       ],
       "startDate": "2027-01-23",
       "endDate": "2027-01-24",
-      "timeText": "18:00",
+      "timeText": "Varias horas",
+      "sessions": [
+        "sábado 23 ene · 18:00",
+        "domingo 24 ene · 12:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -4022,47 +3793,6 @@
       "alerts": []
     },
     {
-      "id": "tf-cdbfa577e6e3",
-      "title": "El enterrador",
-      "summary": "Monólogo teatral de profundo contenido histórico y humano.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-04-17",
-      "endDate": "2027-04-19",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/AAFF-RRSS-EL-ENTERRADOR_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/el-enterrador/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/el-enterrador/"
-        }
-      ],
-      "hypeScore": 66,
-      "urgency": "early-bird",
-      "highlights": [
-        "Altamente valorado",
-        "Recinto top · aforo buscado",
-        "Preventa · en 125 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-a27a3b5b8708",
       "title": "Esperanza en el infierno",
       "summary": "Concierto de música sinfónica incluido en la temporada oficial del Auditorio de Tenerife.",
@@ -4072,7 +3802,10 @@
         "Anticipada"
       ],
       "startDate": "2027-04-30",
-      "timeText": "18:30",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 30 abr · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -4112,7 +3845,10 @@
         "Anticipada"
       ],
       "startDate": "2027-05-07",
-      "timeText": "18:30",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 07 may · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -4189,6 +3925,10 @@
         "Anticipada"
       ],
       "startDate": "2027-05-28",
+      "timeText": "19:30",
+      "sessions": [
+        "viernes 28 may · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -4209,199 +3949,6 @@
       "highlights": [
         "Recinto top · aforo buscado",
         "Preventa · en 166 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-3df124565cb4",
-      "title": "Hamlet, Prince of Denmark",
-      "summary": "Versión dancística del clásico de Shakespeare en el Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-07-04",
-      "endDate": "2027-07-05",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/12/RRSS-HAMLET_WEB-2-1-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/hamlet-prince-of-denmark/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/hamlet-prince-of-denmark/"
-        }
-      ],
-      "hypeScore": 66,
-      "urgency": "early-bird",
-      "highlights": [
-        "Clásico adaptado a danza",
-        "Recinto top · aforo buscado",
-        "Preventa · en 203 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-b943b4304ea6",
-      "title": "Carmen, nada de nadie",
-      "summary": "Propuesta teatral de calado dramático en el espacio cultural del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-25",
-      "endDate": "2027-09-28",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/07/RRSS-CARMEN_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/carmen-nada-de-nadie/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/carmen-nada-de-nadie/"
-        }
-      ],
-      "hypeScore": 66,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 286 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-0dc492494e93",
-      "title": "The golden dragon",
-      "summary": "Ópera contemporánea en el Teatro Leal de La Laguna.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-25",
-      "endDate": "2027-09-26",
-      "venue": "Teatro Leal",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/OperaTF2627_Dragon_Color_WEB_1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/the-golden-dragon/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/the-golden-dragon/"
-        }
-      ],
-      "hypeScore": 66,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 286 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-1ca60c2214d9",
-      "title": "La clausura del amor",
-      "summary": "Texto teatral intenso dentro de la programación especial del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-10-03",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/OperaTF2627_Clausura_Color_WEB_1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-clausura-del-amor/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-clausura-del-amor/"
-        }
-      ],
-      "hypeScore": 66,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 294 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-ff6eea60c4ff",
-      "title": "Ramón Gener y 'Lohengrin'",
-      "summary": "Conferencia divulgativa previa sobre la ópera Lohengrin de la mano de Ramón Gener.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-27",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/OperaTF2627_RamonGener_Lohengrin_WEB1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/ramon-gener-y-lohengrin/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/ramon-gener-y-lohengrin/"
-        }
-      ],
-      "hypeScore": 66,
-      "urgency": "recommended",
-      "highlights": [
-        "Imprescindible operístico",
-        "Recinto top · aforo buscado"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4721,6 +4268,10 @@
         "Anticipada"
       ],
       "startDate": "2027-05-06",
+      "timeText": "19:30",
+      "sessions": [
+        "jueves 06 may · 19:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -4759,6 +4310,10 @@
         "Este finde / Ya"
       ],
       "startDate": "2026-12-13",
+      "timeText": "12:00",
+      "sessions": [
+        "domingo 13 dic · 12:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -4917,7 +4472,12 @@
       ],
       "startDate": "2027-01-15",
       "endDate": "2027-01-17",
-      "timeText": "19:30",
+      "timeText": "Varias horas",
+      "sessions": [
+        "viernes 15 ene · 19:30",
+        "sábado 16 ene · 19:30",
+        "domingo 17 ene · 12:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -4994,7 +4554,12 @@
         "Este finde / Ya"
       ],
       "startDate": "2026-12-13",
-      "timeText": "19:30",
+      "timeText": "Varias horas",
+      "sessions": [
+        "viernes 11 dic · 19:30",
+        "sábado 12 dic · 19:30",
+        "domingo 13 dic · 12:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -5089,276 +4654,6 @@
       "highlights": [
         "Humor canario de primera",
         "Comedia · suele llenarse rápido"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-0100a4c27d0a",
-      "title": "Terra do fogo",
-      "summary": "Cierre de temporada con teatro contemporáneo de gran calidad.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-13",
-      "endDate": "2027-06-14",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/TERRA-DE-FOGO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/terra-do-fogo/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/terra-do-fogo/"
-        }
-      ],
-      "hypeScore": 62,
-      "urgency": "early-bird",
-      "highlights": [
-        "Fin de temporada",
-        "Recinto top · aforo buscado",
-        "Preventa · en 182 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-9b3d17988187",
-      "title": "Peces borrosos",
-      "summary": "Espectáculo de danza contemporánea dentro del ciclo de artes escénicas.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-06",
-      "endDate": "2027-09-07",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/06/RRSS-CARMEN_FUMERO_WEB_2.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/peces-borrosos/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/peces-borrosos/"
-        }
-      ],
-      "hypeScore": 62,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 267 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-5dd6f1c4527c",
-      "title": "Luciérnaga",
-      "summary": "Representación lírica dentro del ciclo de ópera de cámara en Espacio La Granja.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-12",
-      "venue": "Espacio La Granja",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/OperaTF2627_Luciernaga_Color_WEB_1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/luciernaga/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/luciernaga/"
-        }
-      ],
-      "hypeScore": 62,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 273 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-d09c43524f9f",
-      "title": "Svadba (La boda)",
-      "summary": "Ópera contemporánea de cámara programada en Espacio La Granja.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-19",
-      "venue": "Espacio La Granja",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/07/OperaTF2627_Boda_Color_WEB_1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/svadba-la-boda/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/svadba-la-boda/"
-        }
-      ],
-      "hypeScore": 62,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 280 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-867d03d239ef",
-      "title": "La cantante calva",
-      "summary": "Clásico del absurdo programado dentro del ciclo cultural tinerfeño.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-28",
-      "endDate": "2027-11-29",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/09/RRSS-LA-CANTANTE-CALVA_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-cantante-calva/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-cantante-calva/"
-        }
-      ],
-      "hypeScore": 62,
-      "urgency": "recommended",
-      "highlights": [
-        "Clásico teatral",
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-777830486038",
-      "title": "Tebas Land",
-      "summary": "Texto teatral contemporáneo dentro de la programación de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-12-06",
-      "endDate": "2027-12-08",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/10/RRSS-TEBAS-LAND_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/tebas-land/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/tebas-land/"
-        }
-      ],
-      "hypeScore": 62,
-      "urgency": "recommended",
-      "highlights": [
-        "Texto muy aplaudido",
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-386d8648f843",
-      "title": "Romeo y Julieta de bolsillo",
-      "summary": "Versión dinámica y cercana del clásico shakesperiano.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-14",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/10/RRSS-ROMEO-Y-JULIETA_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/romeo-y-julieta-de-bolsillo/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/romeo-y-julieta-de-bolsillo/"
-        }
-      ],
-      "hypeScore": 61,
-      "urgency": "recommended",
-      "highlights": [
-        "Familiar y ágil",
-        "Recinto top · aforo buscado"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -5488,6 +4783,10 @@
         "Anticipada"
       ],
       "startDate": "2027-03-21",
+      "timeText": "12:00",
+      "sessions": [
+        "domingo 21 mar · 12:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -5517,6 +4816,48 @@
       "alerts": []
     },
     {
+      "id": "tf-ce3aee69fa02",
+      "title": "Lucrezia, retratos de mujer",
+      "summary": "Concierto de cámara de la temporada oficial del Auditorio de Tenerife.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Anticipada"
+      ],
+      "startDate": "2027-05-20",
+      "timeText": "19:30",
+      "sessions": [
+        "jueves 20 may · 19:30"
+      ],
+      "venue": "Auditorio de Tenerife",
+      "city": "Santa Cruz de Tenerife",
+      "zone": "area-metro",
+      "priceMin": 15,
+      "priceText": "Desde 15€",
+      "isFree": false,
+      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/11/Les-Paladins-©-Eric-Larrayadieu-768x362.jpg",
+      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/lucrezia-retratos-de-mujer/#tickets",
+      "sources": [
+        {
+          "id": "auditorio",
+          "name": "Auditorio de Tenerife",
+          "url": "https://www.auditoriodetenerife.com/es/evento/lucrezia-retratos-de-mujer/"
+        }
+      ],
+      "hypeScore": 61,
+      "urgency": "early-bird",
+      "highlights": [
+        "Recinto top · aforo buscado",
+        "Preventa · en 158 días"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
       "id": "tf-a480f74723d8",
       "title": "Federico",
       "summary": "Obra de teatro de formato íntimo en el espacio La Salita.",
@@ -5526,7 +4867,12 @@
       ],
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
-      "timeText": "19:30",
+      "timeText": "Varias horas",
+      "sessions": [
+        "viernes 18 dic · 19:30",
+        "sábado 19 dic · 19:30",
+        "domingo 20 dic · 12:00"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -5665,44 +5011,6 @@
       "alerts": []
     },
     {
-      "id": "tf-ce3aee69fa02",
-      "title": "Lucrezia, retratos de mujer",
-      "summary": "Concierto de cámara de la temporada oficial del Auditorio de Tenerife.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Anticipada"
-      ],
-      "startDate": "2027-05-20",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/11/Les-Paladins-©-Eric-Larrayadieu-768x362.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/lucrezia-retratos-de-mujer/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/lucrezia-retratos-de-mujer/"
-        }
-      ],
-      "hypeScore": 60,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 158 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-2c7daf71d57d",
       "title": "XVIII Encuentro de bandas juveniles",
       "summary": "Muestra musical con las jóvenes promesas de las bandas de la isla.",
@@ -5712,7 +5020,13 @@
         "Este finde / Ya"
       ],
       "startDate": "2026-12-13",
-      "timeText": "18:00",
+      "timeText": "Varias horas",
+      "sessions": [
+        "viernes 11 dic · 18:00",
+        "sábado 12 dic · 11:30",
+        "sábado 12 dic · 18:00",
+        "domingo 13 dic · 11:30"
+      ],
       "venue": "Auditorio de Tenerife",
       "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
@@ -5892,385 +5206,6 @@
       "urgency": "normal",
       "highlights": [
         "Flamenco en el Leal",
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-b21b14917abd",
-      "title": "Vagabundus",
-      "summary": "Espectáculo incluido en las jornadas estatales de inclusión escénica.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-04-22",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/03/RRSS-VAGABUNDUS_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/vagabundus/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/vagabundus/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 130 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-f3b96caf37c1",
-      "title": "Mahmud y no solo Mahmud",
-      "summary": "Pieza teatral de compromiso social programada en el Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-04-23",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/03/RRSS-MAHMUD_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/mahmud-y-no-solo-mahmud/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/mahmud-y-no-solo-mahmud/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 131 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-c4c29fff6547",
-      "title": "La gran cacería",
-      "summary": "Propuesta escénica dentro de la temporada oficial del Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-19",
-      "endDate": "2027-06-20",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/RRSS-LA-GRAN-CACERIA_WEB-2.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-gran-caceria/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-gran-caceria/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 188 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-f33b59afaefc",
-      "title": "La jácara de los cuerpos imposibles",
-      "summary": "Espectáculo de danza contemporánea dentro de la programación del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-26",
-      "endDate": "2027-06-28",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/RRSS-LA-JACARA-DE-LOS-CUERPOS-IMPOSIBLES_WEB-2.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-jacara-de-los-cuerpos-imposibles/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-jacara-de-los-cuerpos-imposibles/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 195 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-4af85362ebd2",
-      "title": "Las niñas zombi",
-      "summary": "Teatro contemporáneo y actual dentro de la programación de La Salita.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-10-04",
-      "endDate": "2027-10-05",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/07/AF_RRSS-LAS-NINAS-ZOMBI_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/las-ninas-zombi/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/las-ninas-zombi/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 295 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-bd9148633a4d",
-      "title": "Ópera de cerca",
-      "summary": "Acercamiento a la lírica con actuaciones en Candelaria e Icod de los Vinos.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-10-07",
-      "endDate": "2027-10-10",
-      "venue": "Candelaria e Icod de los Vinos",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/OperaTF2627_OperaDeCerca_WEB1187x792px_B-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/opera-de-cerca/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/opera-de-cerca/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "recommended",
-      "highlights": [
-        "Preventa · en 298 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-076ffdcdb0f6",
-      "title": "Prélude",
-      "summary": "Espectáculo de danza contemporánea dentro de la temporada del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-26",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/07/AF_RRSS-PRELUDE-CIE-ACCRORAP_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/prelude/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/prelude/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "recommended",
-      "highlights": [
-        "Danza recomendada",
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-d4b6fb37969f",
-      "title": "Helen Keller, ¿la mujer maravilla?",
-      "summary": "Obra teatral de la temporada oficial del Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-21",
-      "endDate": "2027-11-23",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/09/WEB-2-4-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/helen-keller-la-mujer-maravilla/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/helen-keller-la-mujer-maravilla/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "recommended",
-      "highlights": [
-        "Temática sugerente",
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-2ca9d6980c0d",
-      "title": "40 años delirando",
-      "summary": "Espectáculo conmemorativo de artes escénicas en el Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/11/delirium-40-anos-1-768x512.jpeg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/40anosdelirando/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/40anosdelirando/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-00d777ff3f37",
-      "title": "Tránsito",
-      "summary": "Propuesta lírica contemporánea dentro de la temporada del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-12-04",
-      "endDate": "2027-12-05",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/OperaTF2627_Transito_WEB1187x792px-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/transito/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/transito/"
-        }
-      ],
-      "hypeScore": 59,
-      "urgency": "recommended",
-      "highlights": [
         "Recinto top · aforo buscado"
       ],
       "isFutureRadar": false,
@@ -6579,166 +5514,6 @@
       "alerts": []
     },
     {
-      "id": "tf-1945ac125a2b",
-      "title": "Violencia",
-      "summary": "Propuesta escénica contemporánea con entradas a precios populares.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-01-16",
-      "endDate": "2027-01-18",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": 8,
-      "priceText": "Desde 8€",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/12/RRSS-VIOLENCIA_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/violencia/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/violencia/"
-        }
-      ],
-      "hypeScore": 57,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 34 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-5a0a71b1d492",
-      "title": "Take off",
-      "summary": "Espectáculo de artes escénicas con entradas económicas.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-03-06",
-      "endDate": "2027-03-15",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": 8,
-      "priceText": "Desde 8€",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/01/RRSS-TAKE-OFF_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/take-off/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/take-off/"
-        }
-      ],
-      "hypeScore": 57,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 83 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-460ee60da277",
-      "title": "Hoy tengo algo que hacer",
-      "summary": "Cita con el teatro de formato cercano en el Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-03-27",
-      "endDate": "2027-03-29",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": 8,
-      "priceText": "Desde 8€",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/01/RRSS-HOY-TENGO-ALGO-QUE-HACER_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/hoy-tengo-algo-que-hacer/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/hoy-tengo-algo-que-hacer/"
-        }
-      ],
-      "hypeScore": 57,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 104 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-91ba72f91152",
-      "title": "Las pequeñas mudanzas",
-      "summary": "Obra de teatro íntima dentro de la programación de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-05-01",
-      "endDate": "2027-05-03",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": 8,
-      "priceText": "Desde 8€",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/RRSS-LAS-PEQUENAS-MUDANZAS_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/las-pequenas-mudanzas/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/las-pequenas-mudanzas/"
-        }
-      ],
-      "hypeScore": 57,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 139 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-c18670f9602b",
       "title": "Freak & Chic!",
       "summary": "Sesión de tardeo y fiesta con entrada gratuita en uno dejes referentes de ocio nocturno del sur.",
@@ -6886,44 +5661,6 @@
       "alerts": []
     },
     {
-      "id": "tf-d5245ccdb5f1",
-      "title": "Ácido folclórico",
-      "summary": "Proyecto de artes escénicas integrado en las residencias del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-01-14",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/12/RRSS-ACIDO-FOLCLORICO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/acido-folclorico/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/acido-folclorico/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 32 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-6c0184f8c5b1",
       "title": "Recital de piano de Luis López",
       "summary": "Recital dedicado a las obras maestras para piano de Ravel y Debussy.",
@@ -6993,849 +5730,6 @@
       ],
       "hypeScore": 56,
       "urgency": "normal",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-c86a358638a8",
-      "title": "Las apariciones",
-      "summary": "Teatro contemporáneo dentro del ciclo cultural de la temporada.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-08",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/01/RRSS-LAS-APARICIONES_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/las-apariciones/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/las-apariciones/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 55 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-223098eb0768",
-      "title": "Equilibrium",
-      "summary": "Montaje escénico centrado en el movimiento y las artes del cuerpo.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-04-11",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/RRSS-EQUILIBRIUM_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/equilibrium/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/equilibrium/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 119 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-f6715db048ee",
-      "title": "Despiezando el matadero",
-      "summary": "Laboratorio y muestra escénica dentro del programa de residencias.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-04-12",
-      "timeText": "12:00",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/03/RRSS-MARIO-VEGA_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/despiezando-el-matadero/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/despiezando-el-matadero/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 120 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-fdf307108fd5",
-      "title": "Filtro",
-      "summary": "Propuesta de teatro contemporáneo en la agenda insular.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-05-15",
-      "endDate": "2027-05-17",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/RRSS-FILTRO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/filtro/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/filtro/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 153 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-bb5caa609325",
-      "title": "Dysphoria",
-      "summary": "Pieza escénica de creación actual en el Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-05-22",
-      "endDate": "2027-05-24",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/RRSS-DYSPHORIA_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/dysphoria/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/dysphoria/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 160 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-a76ef54d73b6",
-      "title": "La voracidad",
-      "summary": "Muestra escénica resultante de los procesos de residencia del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-05",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/RRSS-ARANZA-COELLO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-voracidad/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-voracidad/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 174 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-1fd924810579",
-      "title": "El teatro frente al pasado",
-      "summary": "Clase magistral y obra teatral enmarcada en la programación del Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-20",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/06/20-copia-768x553.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/el-teatro-frente-al-pasado/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/el-teatro-frente-al-pasado/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 189 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-e32d6f993695",
-      "title": "Bogotá",
-      "summary": "Pieza de danza contemporánea programada en el Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-30",
-      "endDate": "2027-07-01",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/12/RRSS-BOGOTA_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/bogota/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/bogota/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 199 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-274f74773669",
-      "title": "Mover montañas",
-      "summary": "Espectáculo de danza incluido en el ciclo de artes escénicas MAPAS.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-07-01",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/05/RRSS-ALBERTO-VELASCO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/mover-montanas/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/mover-montanas/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 200 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-936dd7ce1015",
-      "title": "LA QUIJÁ",
-      "summary": "Espectáculo de danza contemporánea dentro de la programación insular.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-07-07",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/RRSS-PALOMA-MUNOZ_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-quija/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-quija/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 206 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-d0b0a0653e8a",
-      "title": "HAMMER",
-      "summary": "Propuesta de artes escénicas y danza en el Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-07-11",
-      "endDate": "2027-07-12",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/12/RRSS-HAMMER_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/hammer/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/hammer/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 210 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-60e92d8cb1ae",
-      "title": "Wild Poetry & ima",
-      "summary": "Sesión doble de danza y poesía visual en el Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-07-14",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/RRSS-IMA-WILD-POETRY_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/wild-poetry-ima/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/wild-poetry-ima/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 213 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-5b7b76b1b475",
-      "title": "Bodies of Water",
-      "summary": "Espectáculo de danza contemporánea dentro del circuito MAPAS.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-07-24",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/RRSS-Dancetheatreheidelberg_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/bodies-of-water/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/bodies-of-water/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 223 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-61c7b846b11c",
-      "title": "Deriva Porvenir",
-      "summary": "Propuesta de artes escénicas surgida de las residencias artísticas del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-10",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/2MBPorvenir-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/deriva-porvenir/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/deriva-porvenir/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 271 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-b31afd4558c2",
-      "title": "Anacaona",
-      "summary": "Muestra escénica fruto de los programas de residencias artísticas insulares.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-16",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/09/RRSS-ACERINA-AMADOR_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/anacaona/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/anacaona/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 277 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-b99d71fdf6ab",
-      "title": "La importancia de llamarse Candelaria",
-      "summary": "Obra teatral enmarcada en el programa de residencias y nuevas dramaturgias.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-20",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/ACERINA-AMADOR_Fotografia-Eva-Viera-768x513.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-importancia-de-llamarse-candelaria/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-importancia-de-llamarse-candelaria/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 281 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-5a091359e3ce",
-      "title": "Neva",
-      "summary": "Pieza teatral de pequeño formato dentro del acogedor ciclo de La Salita.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-10-01",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/NEVA_SnPetersburgo1095-768x432.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/neva/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/neva/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 292 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-460d6be73f49",
-      "title": "Cerebro",
-      "summary": "Propuesta de artes escénicas contemporáneas en el Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-10-02",
-      "endDate": "2027-10-03",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/RRSS-CEREBRO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/cerebro/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/cerebro/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 293 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-d7cd46468c2c",
-      "title": "Seré",
-      "summary": "Espectáculo de teatro íntimo programado en el espacio de La Salita.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-10-08",
-      "endDate": "2027-10-11",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/RRSS-SERE_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/sere/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/sere/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 299 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-d0080ea967b4",
-      "title": "Libros cruzados",
-      "summary": "Propuesta teatral dentro de la programación oficial del Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-10",
-      "endDate": "2027-10-19",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/02/RRSS-LIBROS-CRUZADOS_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/libros-cruzados/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/libros-cruzados/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "recommended",
-      "highlights": [
-        "Teatro de proximidad",
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-c8c71786a270",
-      "title": "El brote",
-      "summary": "Cita con el teatro independiente de calidad en formato de proximidad.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-23",
-      "endDate": "2027-10-25",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/RRSS-EL-BROTE_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/el-brote-26/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/el-brote-26/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-0c90d3680bc6",
-      "title": "Sombras, por supuesto",
-      "summary": "Obra de teatro programada en el espacio cultural del Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-24",
-      "endDate": "2027-10-26",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/07/AF_RRSS-SOMBRAS-POR-SUPUESTO_NL-768x461.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/sombras-por-supuesto/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/sombras-por-supuesto/"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "recommended",
       "highlights": [
         "Recinto top · aforo buscado"
       ],
@@ -8095,44 +5989,6 @@
       "urgency": "recommended",
       "highlights": [
         "Comedia · suele llenarse rápido",
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-237ce43cda71",
-      "title": "Sueño",
-      "summary": "Propuesta escénica para disfrutar del teatro de formato íntimo.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "timeText": "19:30",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/10/RRSS-SUENO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/sueno/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/sueno/"
-        }
-      ],
-      "hypeScore": 54,
-      "urgency": "recommended",
-      "highlights": [
         "Recinto top · aforo buscado"
       ],
       "isFutureRadar": false,
@@ -8545,42 +6401,6 @@
       "alerts": []
     },
     {
-      "id": "tf-9a2b56056adf",
-      "title": "Diablas y dominadoras",
-      "summary": "Muestra de residencias artísticas y creación contemporánea.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2026-12-23",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/11/RRSS-DIABLAS-Y-DOMINADORAS_WEB-2-1-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/diablas-y-dominadoras/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/diablas-y-dominadoras/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-f4f5ae0f6b7a",
       "title": "Noche de Reyes",
       "summary": "Celebración tradicional de la víspera de Reyes en La Orotava con ambiente festivo y actividades para disfrutar en familia.",
@@ -8686,44 +6506,6 @@
       "alerts": []
     },
     {
-      "id": "tf-d2eff4685cc1",
-      "title": "Just Pray + X",
-      "summary": "Muestra escénica fruto de las residencias artísticas del espacio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-02-19",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/02/AAFF-RRSS-CLAUDIA-VALENTINA_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/just-pray-x/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/just-pray-x/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 68 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-1fb9237c584b",
       "title": "Recital de piano de Pawel Waleski y Barbara Waleska",
       "summary": "Un recorrido magistral por el Romanticismo pianístico de Chopin y Brahms.",
@@ -8795,378 +6577,6 @@
       "alerts": []
     },
     {
-      "id": "tf-bde61c1bfb29",
-      "title": "Encuentro Internacional de Dramaturgia",
-      "summary": "Encuentro profesional de artes escénicas dentro de las jornadas MAPAS.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-30",
-      "endDate": "2027-07-01",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/06/RRSS-MAPAS_Encuentro-Drama_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/encuentro-internacional-de-dramaturgia/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/encuentro-internacional-de-dramaturgia/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 199 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-cc6182dba601",
-      "title": "Noche",
-      "summary": "Función teatral de proximidad enmarcada en la programación cultural de otoño.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-16",
-      "endDate": "2027-10-18",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/RRSS-NOCHE_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/noche/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/noche/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-bd3728694096",
-      "title": "Deserto",
-      "summary": "Propuesta escénica contemporánea en el ciclo de cámara y proximidad.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-30",
-      "endDate": "2027-11-01",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/RRSS-DESERTO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/deserto/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/deserto/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-abcf2c6077a7",
-      "title": "Memento mori",
-      "summary": "Función teatral incluida en la agenda cultural de la temporada.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-10-31",
-      "endDate": "2027-11-02",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/07/AF_RRSS-MEMENTO-MORI_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/memento-mori/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/memento-mori/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-e714d9be148e",
-      "title": "Cariño malo",
-      "summary": "Obra de teatro de pequeño formato dentro de la agenda de La Salita.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-06",
-      "endDate": "2027-11-08",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/10/RRSS-CARINO-MALO_WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/carino-malo/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/carino-malo/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-6a2ce0ee3975",
-      "title": "Oveja perdida",
-      "summary": "Nueva cita con las artes escénicas en el Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-07",
-      "endDate": "2027-11-09",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/09/WEB-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/oveja-perdida/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/oveja-perdida/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-aff002dcf7dc",
-      "title": "Selfi",
-      "summary": "Nueva pieza de teatro contemporáneo en la programación cultural del Auditorio.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-14",
-      "endDate": "2027-11-15",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/10/RRSS-EA29_WEB_1188X792PX-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/selfi/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/selfi/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-f46b34e363d7",
-      "title": "Marcela",
-      "summary": "Representación teatral dentro del ciclo de la Sala de Cámara o ensayos.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-14",
-      "endDate": "2027-11-16",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2025/09/WEB-2-2-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/marcela/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/marcela/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-df351a561b2d",
-      "title": "Monga",
-      "summary": "Espectáculo escénico de proximidad en el Auditorio de Tenerife.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-11-20",
-      "endDate": "2027-11-22",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/10/RRSS-MONGA_WEB_1188X792PX-768x512.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/monga/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/monga/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-c4603da33b29",
-      "title": "La verdad molesta",
-      "summary": "Función teatral integrada en el ciclo de propuestas escénicas independientes.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2027-12-04",
-      "endDate": "2027-12-06",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/11/RRSS_LA-VERDAD-MOLESTA_WEB_NL_RRSS-LA-VERDAD-MOLESTA_WEB_1188X792PX-768x513.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/la-verdad-molesta/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/la-verdad-molesta/"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-c2759b5b11e9",
       "title": "Mercado de Navidad en Las Medianías",
       "summary": "Pasea por este mercadillo navideño en Arona ideal para encontrar productos locales y ambiente festivo.",
@@ -9218,7 +6628,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198401850%2F3021905313140%2F1%2Foriginal.20261120-164624?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.637&fp-y=0.214&s=79cc6b57306cd094afa3347ee160cd76",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198401850%2F3021905313140%2F1%2Foriginal.20261120-164624?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.637&fp-y=0.214&s=2d901f616cb85c614eb934a6b0957647",
       "ticketUrl": "https://www.eventbrite.com/e/cata-de-vino-wine-tasting-tickets-2005150123998",
       "sources": [
         {
@@ -10269,44 +7679,6 @@
       "alerts": []
     },
     {
-      "id": "tf-bdf597bb9096",
-      "title": "Presentación 'Libros cruzados'",
-      "summary": "Encuentro literario y escénico dentro del ciclo de formato íntimo La Salita.",
-      "category": "cine-cultura",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-09-24",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/09/web-antigona-768x625.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/presentacion-libros-cruzados/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/presentacion-libros-cruzados/"
-        }
-      ],
-      "hypeScore": 49,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 285 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-be13ce34b7eb",
       "title": "Proyectea Rooms",
       "summary": "Instalación de proyecciones y cultura visual contemporánea en el MUNA.",
@@ -11256,44 +8628,6 @@
       "alerts": []
     },
     {
-      "id": "tf-2ec868e38380",
-      "title": "Presentación del libro 'Take off'",
-      "summary": "Acto de presentación literaria vinculado a la obra escénica homónima.",
-      "category": "cine-cultura",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-03-09",
-      "venue": "Auditorio de Tenerife",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Ver entradas",
-      "isFree": false,
-      "image": "https://www.auditoriodetenerife.com/wp-content/uploads/2026/03/TKO_CARTEL-70X100-horizontal-Foto-768x538.jpg",
-      "ticketUrl": "https://www.auditoriodetenerife.com/es/evento/presentacion-del-libro-take-off/#tickets",
-      "sources": [
-        {
-          "id": "auditorio",
-          "name": "Auditorio de Tenerife",
-          "url": "https://www.auditoriodetenerife.com/es/evento/presentacion-del-libro-take-off/"
-        }
-      ],
-      "hypeScore": 46,
-      "urgency": "early-bird",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "Preventa · en 86 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-c39fd489f996",
       "title": "Navidad en La Matanza",
       "summary": "Actividades lúdicas y animación navideña organizadas en La Matanza de Acentejo.",
@@ -11686,7 +9020,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F951163763%2F2256710623213%2F1%2Foriginal.20250203-112751?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0059722218369&fp-y=0.0058859973326&s=bc13c708b00f426b139f5060a83627ff",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F951163763%2F2256710623213%2F1%2Foriginal.20250203-112751?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0059722218369&fp-y=0.0058859973326&s=706be097e3baef5b687ed855904f2441",
       "ticketUrl": "https://www.eventbrite.sg/e/discover-tenerifes-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-2001846021338",
       "sources": [
         {
@@ -11720,7 +9054,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190262067%2F2473591792091%2F1%2Foriginal.20260804-074501?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=97130058bd6f8e053a6acad586e88a39",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190262067%2F2473591792091%2F1%2Foriginal.20260804-074501?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=20223d873e542c324846dcf05166045b",
       "ticketUrl": "https://www.eventbrite.es/e/acroyoga-jam-puerto-de-la-cruz-tickets-1996601027420",
       "sources": [
         {
@@ -13079,7 +10413,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338653%2F917200431613%2F1%2Foriginal.20261105-122522?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=1.0&s=7aff8f9f97b2bb56a8f96ca2269cbd14",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338653%2F917200431613%2F1%2Foriginal.20261105-122522?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=1.0&s=d6aae2e58389f07fdde22fd1ef89c0ac",
       "ticketUrl": "https://www.eventbrite.es/e/board-games-afternoon-in-puerto-de-la-cruz-tickets-2000009423023",
       "sources": [
         {
@@ -14244,7 +11578,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198254047%2F757849156623%2F1%2Foriginal.20261118-164956?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.104&fp-y=0.504&s=3914b5c411e9cb143e2da953e79b4b62",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198254047%2F757849156623%2F1%2Foriginal.20261118-164956?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.104&fp-y=0.504&s=5ea594b64f8b945495ac0b253d3d4389",
       "ticketUrl": "https://www.eventbrite.co.uk/e/freelancing-with-adhd-workshop-tickets-2004943869084",
       "sources": [
         {
@@ -14278,7 +11612,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196256367%2F3018499007751%2F1%2Foriginal.20261021-074458?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=110f71e3ab58d83fcaf2becfa0bd989d",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196256367%2F3018499007751%2F1%2Foriginal.20261021-074458?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=147e1c493302ae1bfb7a4f833c5e9925",
       "ticketUrl": "https://www.eventbrite.es/e/entradas-masaje-ayurvedico-autentico-con-aneesha-en-tenerife-2003698971562",
       "sources": [
         {
@@ -14328,6 +11662,41 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-f935096659a3",
+      "title": "Filzstift-Freunde: Happy Doodles",
+      "summary": "Taller creativo de dibujo con rotuladores pensado para disfrutar en familia, dirigido a niños a partir de 6 años junto a sus padres.",
+      "category": "familia",
+      "tags": [],
+      "startDate": "2027-01-23",
+      "venue": "Tenerife",
+      "city": "Tenerife",
+      "zone": "isla",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198530025%2F449004513310%2F1%2Foriginal.20261123-133113?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a4a440f2e54b15f192eb50ea47b2d0b5",
+      "ticketUrl": "https://www.eventbrite.de/e/filzstift-freunde-happy-doodles-registrierung-2005254265488",
+      "sources": [
+        {
+          "id": "eventbrite",
+          "name": "Eventbrite Tenerife",
+          "url": "https://www.eventbrite.de/e/filzstift-freunde-happy-doodles-registrierung-2005254265488"
+        }
+      ],
+      "hypeScore": 40,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-5bb52ebb46fe",
@@ -15317,7 +12686,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196766618%2F42042213748%2F1%2Foriginal.20261028-132812?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=766f3566515b40064e7fcde9fdd8e6d0",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196766618%2F42042213748%2F1%2Foriginal.20261028-132812?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c23bc80aa772f0d7b4b78a76c4b98ba6",
       "ticketUrl": "https://www.eventbrite.es/e/entradas-made-of-canarias-vol-1-2004012762118",
       "sources": [
         {
@@ -15646,7 +13015,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189782753%2F58818355423%2F1%2Foriginal.20260728-124333?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d692941679597861ccf7447583453e36",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189782753%2F58818355423%2F1%2Foriginal.20260728-124333?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=260d29827273db38a47d75705b285a55",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-tractate-middoth-by-m-r-james-tickets-1995677597416",
       "sources": [
         {
@@ -15952,7 +13321,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193422808%2F1941367747473%2F1%2Foriginal.20260914-083035?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b57a31e7796ca824a3b505e16871c24b",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193422808%2F1941367747473%2F1%2Foriginal.20260914-083035?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5e5f7cdc6829db29e89ffe10c6fdde47",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-history-folklore-of-cats-online-tickets-1999694704692",
       "sources": [
         {
@@ -16593,6 +13962,43 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-9124ec265630",
+      "title": "Karl May Total (Nr. 46): Weihnachtsfeier online con Inés Cihal",
+      "summary": "Celebración navideña online temática del Salvaje Oeste dedicada a Karl May, con la participación especial de Inés Cihal desde Bad Segeberg.",
+      "category": "cine-cultura",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Tenerife",
+      "city": "Tenerife",
+      "zone": "isla",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198643952%2F492548030127%2F1%2Foriginal.20261124-220505?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.486&fp-y=0.475&s=8140dbd595a159dbbca681d8e7c23674",
+      "ticketUrl": "https://www.eventbrite.de/e/karl-may-total-nr46-online-weihnachtsfeier-mit-ines-cihal-tickets-2004360626590",
+      "sources": [
+        {
+          "id": "eventbrite",
+          "name": "Eventbrite Tenerife",
+          "url": "https://www.eventbrite.de/e/karl-may-total-nr46-online-weihnachtsfeier-mit-ines-cihal-tickets-2004360626590"
+        }
+      ],
+      "hypeScore": 32,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-d25890f9527e",
