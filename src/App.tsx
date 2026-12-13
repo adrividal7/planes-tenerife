@@ -386,77 +386,15 @@ export function App() {
       </header>
 
       <main id="inicio">
-        {/* Cabecera directa y compacta */}
+        {/* Cabecera limpia y directa */}
         <section className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 pt-8 pb-6 border-b border-[#161614]/15">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-5">
-            <div>
-              <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-[#161614] leading-[1.04] tracking-[-0.035em]">
-                Qué hacer en Tenerife
-              </h1>
-              <p className="mt-2 text-sm text-[#4A4944]">
-                Conciertos, comedia, teatro, cine y festivales en la isla
-                {lastSyncShort ? ` · Actualizado el ${lastSyncShort}` : ''}.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  resetFilters();
-                  setOnlyRadar(true);
-                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
-                }}
-                className="bg-[#161614] px-3.5 py-2 text-xs font-semibold text-[#F5F2EA] hover:bg-[#1738B5] transition-colors"
-              >
-                Antes de que se agoten
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  resetFilters();
-                  handleTimeFilterChange('today');
-                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
-                }}
-                className="border border-[#161614]/25 px-3.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#161614] transition-colors"
-              >
-                Hoy
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  resetFilters();
-                  handleTimeFilterChange('weekend');
-                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
-                }}
-                className="border border-[#161614]/25 px-3.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#161614] transition-colors"
-              >
-                Este finde
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  resetFilters();
-                  setCategory('comedia');
-                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
-                }}
-                className="border border-[#161614]/25 px-3.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#161614] transition-colors"
-              >
-                Comedia
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  resetFilters();
-                  setCategory('musica');
-                  document.getElementById('agenda-completa')?.scrollIntoView({ behavior: 'smooth' });
-                }}
-                className="border border-[#161614]/25 px-3.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#161614] transition-colors"
-              >
-                Música
-              </button>
-            </div>
-          </div>
+          <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-[#161614] leading-[1.04] tracking-[-0.035em]">
+            Qué hacer en Tenerife
+          </h1>
+          <p className="mt-2 text-sm text-[#4A4944]">
+            Conciertos, comedia, teatro, cine y festivales en la isla
+            {lastSyncShort ? ` · Actualizado el ${lastSyncShort}` : ''}.
+          </p>
         </section>
 
         {/* Estados de carga y error */}

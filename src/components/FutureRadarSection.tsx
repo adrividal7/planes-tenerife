@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, CalendarPlus, Check, ChevronLeft, ChevronRight, Heart } from 'lucide-react';
 import { TenerifeEvent } from '../types';
 import {
@@ -45,7 +45,7 @@ const RadarCarouselCard: React.FC<RadarCarouselCardProps> = ({
   };
 
   return (
-    <article className="group flex w-[272px] sm:w-[292px] shrink-0 snap-start flex-col border border-[#161614]/15 bg-[#FAF8F3] transition-colors hover:border-[#161614]/40">
+    <article className="group flex w-[78vw] sm:w-[295px] lg:w-[305px] shrink-0 snap-start flex-col border border-[#161614]/15 bg-[#FAF8F3] transition-all hover:border-[#161614]/45 hover:shadow-md">
       {/* Imagen de tamaño 100% uniforme en todo el carrusel, sin texto superpuesto */}
       <button
         type="button"
@@ -165,23 +165,64 @@ export const FutureRadarSection: React.FC<FutureRadarSectionProps> = ({
   onShowAllRadar,
 }) => {
   const trackRef = useRef<HTMLDivElement>(null);
+  const [canPrev, setCanPrev] = useState(false);
+  const [canNext, setCanNext] = useState(true);
+  const [pageIndex, setPageIndex] = useState(0);
+  const [pageCount, setPageCount] = useState(1);
 
-  if (events.length === 0) return null;
+  const prioritized = events.slice(0, 16);
 
-  const scrollTrack = (delta: number) => {
-    trackRef.current?.scrollBy({ left: delta, behavior: 'smooth' });
+  const syncScrollState = useCallback(() => {
+    const el = trackRef.current;
+    if (!el) return;
+    const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
+    setCanPrev(el.scrollLeft > 8);
+    setCanNext(el.scrollLeft < maxScroll - 8);
+
+    const pages = Math.max(1, Math.ceil(el.scrollWidth / Math.max(1, el.clientWidth)));
+    setPageCount(pages);
+    if (maxScroll === 0) {
+      setPageIndex(0);
+    } else {
+      const ratio = el.scrollLeft / maxScroll;
+      setPageIndex(Math.min(pages - 1, Math.round(ratio * (pages - 1))));
+    }
+  }, []);
+
+  useEffect(() => {
+    syncScrollState();
+    const el = trackRef.current;
+    if (!el) return;
+    const onResize = () => syncScrollState();
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, [syncScrollState, prioritized.length]);
+
+  if (prioritized.length === 0) return null;
+
+  const scrollByPage = (dir: -1 | 1) => {
+    const el = trackRef.current;
+    if (!el) return;
+    const step = Math.max(300, Math.round(el.clientWidth * 0.82));
+    el.scrollBy({ left: dir * step, behavior: 'smooth' });
   };
 
-  // Mezclar ligeramente para que en el carrusel superior haya variedad de disciplinas arriba del todo
-  const prioritized = [...events].slice(0, 16);
+  const jumpToPage = (idx: number) => {
+    const el = trackRef.current;
+    if (!el) return;
+    const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
+    const target = pageCount <= 1 ? 0 : (idx / (pageCount - 1)) * maxScroll;
+    el.scrollTo({ left: target, behavior: 'smooth' });
+  };
 
   return (
     <section
       id="radar-futuro"
       aria-labelledby="radar-heading"
+      aria-roledescription="carousel"
       className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 pt-6 pb-8 border-b border-[#161614]/15"
     >
-      {/* Cabecera compacta en una sola franja */}
+      {/* Cabecera */}
       <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
         <div>
           <p className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#52504A]">
@@ -193,49 +234,129 @@ export const FutureRadarSection: React.FC<FutureRadarSectionProps> = ({
           </h2>
         </div>
 
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={onShowAllRadar}
-            className="inline-flex items-center gap-1 border-b border-[#161614] pb-0.5 text-xs font-semibold text-[#161614] hover:border-[#1738B5] hover:text-[#1738B5] transition-colors mr-1"
-          >
-            Ver los {events.length} destacados
-            <ArrowUpRight className="h-3.5 w-3.5" />
-          </button>
+        <button
+          type="button"
+          onClick={onShowAllRadar}
+          className="inline-flex items-center gap-1 border-b border-[#161614] pb-0.5 text-xs font-semibold text-[#161614] hover:border-[#1738B5] hover:text-[#1738B5] transition-colors"
+        >
+          Ver los {events.length} destacados
+          <ArrowUpRight className="h-3.5 w-3.5" />
+        </button>
+      </div>
 
+      {/* Carrusel interactivo con flechas laterales flotantes y bordes de desplazamiento */}
+      <div className="relative">
+        {/* Degradado borde izquierdo cuando ya se desplazó */}
+        {canPrev && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-y-0 left-0 z-10 hidden sm:block w-12 bg-gradient-to-r from-[#F5F2EA] to-transparent"
+          />
+        )}
+
+        {/* Degradado borde derecho indicando que hay más tarjetas */}
+        {canNext && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-y-0 right-0 z-10 hidden sm:block w-16 bg-gradient-to-l from-[#F5F2EA] via-[#F5F2EA]/75 to-transparent"
+          />
+        )}
+
+        {/* Flecha flotante izquierda */}
+        <button
+          type="button"
+          onClick={() => scrollByPage(-1)}
+          disabled={!canPrev}
+          aria-label="Anterior en el carrusel"
+          className={`hidden sm:flex absolute left-2 top-1/2 -translate-y-1/2 z-20 h-11 w-11 items-center justify-center rounded-full border border-[#161614] bg-[#FAF8F3]/95 text-[#161614] shadow-lg transition-all ${
+            canPrev
+              ? 'opacity-100 hover:bg-[#C6F806] hover:scale-105'
+              : 'opacity-0 pointer-events-none'
+          }`}
+        >
+          <ChevronLeft className="h-5 w-5" />
+        </button>
+
+        {/* Flecha flotante derecha */}
+        <button
+          type="button"
+          onClick={() => scrollByPage(1)}
+          disabled={!canNext}
+          aria-label="Siguiente en el carrusel"
+          className={`hidden sm:flex absolute right-2 top-1/2 -translate-y-1/2 z-20 h-11 w-11 items-center justify-center rounded-full border border-[#161614] bg-[#FAF8F3]/95 text-[#161614] shadow-lg transition-all ${
+            canNext
+              ? 'opacity-100 hover:bg-[#C6F806] hover:scale-105'
+              : 'opacity-0 pointer-events-none'
+          }`}
+        >
+          <ChevronRight className="h-5 w-5" />
+        </button>
+
+        {/* Pista horizontal con scroll-snap y padding derecho para dejar visible la siguiente tarjeta */}
+        <div
+          ref={trackRef}
+          onScroll={syncScrollState}
+          className="flex gap-4 overflow-x-auto pb-2 pr-8 no-scrollbar snap-x snap-mandatory scroll-smooth"
+        >
+          {prioritized.map((ev) => (
+            <RadarCarouselCard
+              key={ev.id}
+              event={ev}
+              isFavorite={isFavorite(ev.id)}
+              onToggleFavorite={onToggleFavorite}
+              onOpenDetail={onOpenDetail}
+            />
+          ))}
+        </div>
+      </div>
+
+      {/* Indicadores de carrusel (puntos clicables + flechas compactas en móvil) */}
+      <div className="mt-4 flex items-center justify-between gap-4">
+        <div className="flex items-center gap-1.5" role="tablist" aria-label="Páginas del carrusel">
+          {Array.from({ length: pageCount }).map((_, idx) => {
+            const active = idx === pageIndex;
+            return (
+              <button
+                key={idx}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                aria-label={`Ir a página ${idx + 1} de ${pageCount}`}
+                onClick={() => jumpToPage(idx)}
+                className={`h-2 transition-all rounded-full ${
+                  active
+                    ? 'w-7 bg-[#161614]'
+                    : 'w-2 bg-[#161614]/25 hover:bg-[#161614]/55'
+                }`}
+              />
+            );
+          })}
+        </div>
+
+        <div className="flex items-center gap-2 sm:hidden">
           <button
             type="button"
-            onClick={() => scrollTrack(-320)}
-            aria-label="Desplazar carrusel a la izquierda"
-            className="flex h-8 w-8 items-center justify-center border border-[#161614]/25 bg-[#FAF8F3] text-[#161614] hover:border-[#161614] transition-colors"
+            onClick={() => scrollByPage(-1)}
+            disabled={!canPrev}
+            aria-label="Anterior"
+            className="flex h-8 w-8 items-center justify-center border border-[#161614]/25 bg-[#FAF8F3] text-[#161614] disabled:opacity-35"
           >
             <ChevronLeft className="h-4 w-4" />
           </button>
           <button
             type="button"
-            onClick={() => scrollTrack(320)}
-            aria-label="Desplazar carrusel a la derecha"
-            className="flex h-8 w-8 items-center justify-center border border-[#161614]/25 bg-[#FAF8F3] text-[#161614] hover:border-[#161614] transition-colors"
+            onClick={() => scrollByPage(1)}
+            disabled={!canNext}
+            aria-label="Siguiente"
+            className="flex h-8 w-8 items-center justify-center border border-[#161614]/25 bg-[#FAF8F3] text-[#161614] disabled:opacity-35"
           >
             <ChevronRight className="h-4 w-4" />
           </button>
         </div>
-      </div>
 
-      {/* Carrusel horizontal compacto */}
-      <div
-        ref={trackRef}
-        className="flex gap-4 overflow-x-auto pb-2 no-scrollbar snap-x snap-mandatory"
-      >
-        {prioritized.map((ev) => (
-          <RadarCarouselCard
-            key={ev.id}
-            event={ev}
-            isFavorite={isFavorite(ev.id)}
-            onToggleFavorite={onToggleFavorite}
-            onOpenDetail={onOpenDetail}
-          />
-        ))}
+        <span className="hidden sm:inline text-[11px] font-medium text-[#6B6961]">
+          Desliza o usa las flechas · {pageIndex + 1} / {pageCount}
+        </span>
       </div>
     </section>
   );
