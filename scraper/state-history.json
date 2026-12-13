@@ -3648,6 +3648,94 @@
       "wasSoldOut": false,
       "wasLastTickets": false,
       "datesCount": 1
+    },
+    "tf-efa2e0c4de52": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-59e00360a29a": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6cc39776c76e": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c9419043da69": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ab33cfbae751": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 3,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-651649229ff0": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a2007278f421": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 16.5,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3dfef56e97e4": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 12,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-abd236d47bb2": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 0,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-24a956d41794": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5abfb510f178": {
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 0,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
     }
   }
 }

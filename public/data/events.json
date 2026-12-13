@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T17:10:15.363Z",
-  "totalEvents": 381,
+  "generatedAt": "2026-12-13T17:29:45.239Z",
+  "totalEvents": 384,
   "futureRadarCount": 41,
   "ai": {
     "enabled": true,
     "model": "gemini-4-hydrogen",
-    "curatedCount": 381
+    "curatedCount": 384
   },
   "editorial": {
     "date": "2026-12-13",
@@ -34,15 +34,7 @@
       "url": "https://www.laorotava.es/es/agenda",
       "ok": true,
       "count": 15,
-      "durationMs": 381
-    },
-    {
-      "id": "tea",
-      "name": "TEA Tenerife",
-      "url": "https://teatenerife.es/actividades",
-      "ok": true,
-      "count": 20,
-      "durationMs": 746
+      "durationMs": 1121
     },
     {
       "id": "tickety",
@@ -50,7 +42,15 @@
       "url": "https://tickety.es/",
       "ok": true,
       "count": 23,
-      "durationMs": 844
+      "durationMs": 1329
+    },
+    {
+      "id": "tea",
+      "name": "TEA Tenerife",
+      "url": "https://teatenerife.es/actividades",
+      "ok": true,
+      "count": 20,
+      "durationMs": 1389
     },
     {
       "id": "ull",
@@ -58,7 +58,7 @@
       "url": "https://www.ull.es/portal/agenda/",
       "ok": true,
       "count": 27,
-      "durationMs": 851
+      "durationMs": 1659
     },
     {
       "id": "arona",
@@ -66,7 +66,15 @@
       "url": "https://www.arona.org/Agenda",
       "ok": true,
       "count": 10,
-      "durationMs": 975
+      "durationMs": 1748
+    },
+    {
+      "id": "entrees",
+      "name": "Entrees.es",
+      "url": "https://entrees.es/",
+      "ok": true,
+      "count": 8,
+      "durationMs": 1838
     },
     {
       "id": "lagenda",
@@ -74,7 +82,7 @@
       "url": "https://lagenda.org/programacion",
       "ok": true,
       "count": 135,
-      "durationMs": 1541
+      "durationMs": 2110
     },
     {
       "id": "festivals",
@@ -82,7 +90,15 @@
       "url": "https://cookmusicfest.es/",
       "ok": true,
       "count": 2,
-      "durationMs": 2525
+      "durationMs": 2418
+    },
+    {
+      "id": "eventbrite",
+      "name": "Eventbrite Tenerife",
+      "url": "https://www.eventbrite.es/d/spain--santa-cruz-de-tenerife/events/",
+      "ok": true,
+      "count": 20,
+      "durationMs": 3794
     },
     {
       "id": "tenerife-music",
@@ -90,15 +106,7 @@
       "url": "https://tenerife.music/events",
       "ok": true,
       "count": 92,
-      "durationMs": 2829
-    },
-    {
-      "id": "eventbrite",
-      "name": "Eventbrite Tenerife",
-      "url": "https://www.eventbrite.es/d/spain--santa-cruz-de-tenerife/events/",
-      "ok": true,
-      "count": 23,
-      "durationMs": 2884
+      "durationMs": 3862
     },
     {
       "id": "fever",
@@ -106,15 +114,7 @@
       "url": "https://feverup.com/es/tenerife",
       "ok": true,
       "count": 2,
-      "durationMs": 4575
-    },
-    {
-      "id": "entrees",
-      "name": "Entrees.es",
-      "url": "https://entrees.es/",
-      "ok": true,
-      "count": 11,
-      "durationMs": 7912
+      "durationMs": 7596
     },
     {
       "id": "auditorio",
@@ -122,7 +122,7 @@
       "url": "https://www.auditoriodetenerife.com/es/",
       "ok": true,
       "count": 51,
-      "durationMs": 10625
+      "durationMs": 14668
     },
     {
       "id": "webtenerife",
@@ -130,7 +130,15 @@
       "url": "https://www.webtenerife.com/agenda/",
       "ok": true,
       "count": 41,
-      "durationMs": 11106
+      "durationMs": 16940
+    },
+    {
+      "id": "instagram-apify",
+      "name": "Instagram (@quehacemoshoytenerife)",
+      "url": "https://www.instagram.com/quehacemoshoytenerife/",
+      "ok": true,
+      "count": 12,
+      "durationMs": 164372
     }
   ],
   "events": [
@@ -572,6 +580,52 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-67cef482b57d",
+      "title": "Dire Straits Legacy",
+      "summary": "Los músicos originales de Dire Straits repasan los grandes éxitos de la mítica banda.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2026-12-19",
+      "timeText": "21:00",
+      "venue": "Pabellón Santiago Martín",
+      "city": "San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-Dg10qqjCuUZ.jpg",
+      "ticketUrl": "https://atlanticoproducciones.com",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg10qqjCuUZ/"
+        },
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/dire-straits-legacy-20261219"
+        }
+      ],
+      "hypeScore": 83,
+      "urgency": "recommended",
+      "highlights": [
+        "Gira internacional top",
+        "Recinto top · aforo buscado",
+        "En 2 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
       "aiCurated": true,
       "isNew": false,
       "alerts": []
@@ -1038,6 +1092,48 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-efa2e0c4de52",
+      "title": "El Kanka - Gira de La Calma",
+      "summary": "El cantautor malagueño El Kanka recala en el Auditorio de Tenerife con su 'Gira de La Calma', un formato cercano para disfrutar de sus grandes temas.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2026-12-19",
+      "venue": "Auditorio de Tenerife",
+      "city": "Santa Cruz de Tenerife",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-Dg10K5oC0FN.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg10K5oC0FN/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg10K5oC0FN/"
+        }
+      ],
+      "hypeScore": 81,
+      "urgency": "recommended",
+      "highlights": [
+        "Gira nacional muy esperada en el Auditorio",
+        "Recinto top · aforo buscado"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-0aae3468d029",
@@ -2196,42 +2292,6 @@
       "alerts": []
     },
     {
-      "id": "tf-67cef482b57d",
-      "title": "Dire Straits Legacy",
-      "summary": "Los músicos originales de Dire Straits repasan los grandes éxitos de la mítica banda.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-19",
-      "venue": "La Laguna",
-      "city": "La Laguna",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/7e/7e534b207e238270f73b4bd57641c5bde959dcbf34f4f7180b7300e68adbf860.webp",
-      "ticketUrl": "https://tenerife.music/events/dire-straits-legacy-20261219",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/dire-straits-legacy-20261219"
-        }
-      ],
-      "hypeScore": 74,
-      "urgency": "normal",
-      "highlights": [
-        "Gira internacional top"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-680fc0424efc",
       "title": "Festival Flamenco Romí 2.0 - Familienqo",
       "summary": "Arte flamenco de primera en el histórico Teatro Leal de La Laguna.",
@@ -2607,6 +2667,48 @@
       "alerts": []
     },
     {
+      "id": "tf-59e00360a29a",
+      "title": "Concierto de Navidad: Los Sabandeños y Orquesta Sinfónica de La Laguna",
+      "summary": "Clásico navideño en la Plaza del Cristo con Los Sabandeños acompañados por la Orquesta Sinfónica de La Laguna bajo la dirección de David González.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2026-12-18",
+      "timeText": "20:30",
+      "venue": "Plaza del Cristo",
+      "city": "San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-Dg2G3oLCzkE.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg2G3oLCzkE/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg2G3oLCzkE/"
+        }
+      ],
+      "hypeScore": 72,
+      "urgency": "normal",
+      "highlights": [
+        "Cita navideña imprescindible en La Laguna"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-6ff8b8c48a05",
       "title": "La ropa vieja de Cuca",
       "summary": "Divertida comedia protagonizada por la popular Antonia San Juan.",
@@ -2932,6 +3034,53 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-6cc39776c76e",
+      "title": "Harry Sinfónico: La magia continúa",
+      "summary": "Experiencia sinfónica en directo que repasa las bandas sonoras más icónicas del universo mágico para toda una generación.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2026-12-19",
+      "venue": "Por confirmar",
+      "city": "Tenerife",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/harry-sinfonico.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg1za9iCZSY/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg1za9iCZSY/"
+        },
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/harry-sinfonico-2026-santa-cruz-de-tenerife-concierto-diciembre-44748"
+        }
+      ],
+      "hypeScore": 70,
+      "urgency": "normal",
+      "highlights": [
+        "Bandas sonoras en formato sinfónico",
+        "En 2 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-76292e45b5d4",
@@ -4037,6 +4186,98 @@
       "alerts": []
     },
     {
+      "id": "tf-6608066e9bbf",
+      "title": "Alma de Bolero en el Teatro Leal",
+      "summary": "Velada romántica con los mejores boleros de siempre en directo.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2026-12-18",
+      "timeText": "20:00",
+      "venue": "Teatro Leal",
+      "city": "San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-Dg11Mxxi26t.jpg",
+      "ticketUrl": "https://tickety.es/event/alma-de-bolero-teatro-leal-de-la-laguna",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg11Mxxi26t/"
+        },
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/alma-de-bolero-20261218"
+        },
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/alma-de-bolero-tenerife-leal-teatro-diciembre-2026-44740"
+        }
+      ],
+      "hypeScore": 64,
+      "urgency": "recommended",
+      "highlights": [
+        "Recinto top · aforo buscado",
+        "En 3 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-c9419043da69",
+      "title": "Olga Cerpa y Mestisay: Concierto de Navidad",
+      "summary": "Olga Cerpa y Mestisay llevan su espectáculo navideño 'La Costa de los cantares' a la Plaza de Santa Ana de Tamaimo.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2026-12-19",
+      "timeText": "19:00",
+      "venue": "Plaza de Santa Ana (Tamaimo)",
+      "city": "Santiago del Teide",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-Dg1ywiCC0xm.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg1ywiCC0xm/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg1ywiCC0xm/"
+        }
+      ],
+      "hypeScore": 64,
+      "urgency": "normal",
+      "highlights": [
+        "Directo navideño de Mestisay en el sur"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-9f84810b1cc8",
       "title": "Tina, the Rock Show Experience",
       "summary": "Vibrante tributo a la energía y los grandes éxitos de la inolvidable Tina Turner.",
@@ -4625,6 +4866,92 @@
       "alerts": []
     },
     {
+      "id": "tf-ab33cfbae751",
+      "title": "El Carcajazo Solidario",
+      "summary": "Tarde de monólogos presentada por Exhuberancia Carey junto a varios humoristas canarios a beneficio de Ofra Solidaria y colonias felinas.",
+      "category": "comedia",
+      "tags": [
+        "Comedia",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-17",
+      "timeText": "17:00",
+      "venue": "Teatro del CIFP César Manrique",
+      "city": "Santa Cruz de Tenerife",
+      "zone": "area-metro",
+      "priceMin": 3,
+      "priceText": "Desde 3 € (solidaria)",
+      "isFree": false,
+      "image": "/uploads/ig-Dg1z36OCTYr.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg1z36OCTYr/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg1z36OCTYr/"
+        }
+      ],
+      "hypeScore": 62,
+      "urgency": "normal",
+      "highlights": [
+        "Comedia canaria con fin solidario",
+        "Comedia · suele llenarse rápido"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-651649229ff0",
+      "title": "Cantando Pascuas con Benito Cabrera y José Manuel Ramos",
+      "summary": "Concierto navideño de música popular canaria con el timplista Benito Cabrera y José Manuel Ramos en Punta del Hidalgo.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2026-12-18",
+      "timeText": "20:00",
+      "venue": "Centro Ciudadano Punta del Hidalgo",
+      "city": "La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-Dg10dLZiCVp.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg10dLZiCVp/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg10dLZiCVp/"
+        }
+      ],
+      "hypeScore": 62,
+      "urgency": "normal",
+      "highlights": [
+        "Referentes del folclore canario en Navidad"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-490a0c92fd93",
       "title": "Petite Lorena: Tremenda",
       "summary": "La humorista palmera llega con su nuevo espectáculo cargado de risas y diversión al sur de la isla.",
@@ -4654,42 +4981,6 @@
       "highlights": [
         "Humor canario de primera",
         "Comedia · suele llenarse rápido"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-880cd3964b1c",
-      "title": "Harry Sinfónico",
-      "summary": "Concierto tributo con arreglos sinfónicos inspirados en el universo mágico de Harry Potter.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-19",
-      "venue": "Santa Cruz",
-      "city": "Santa Cruz",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/harry-sinfonico.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/harry-sinfonico-2026-santa-cruz-de-tenerife-concierto-diciembre-44748",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/harry-sinfonico-2026-santa-cruz-de-tenerife-concierto-diciembre-44748"
-        }
-      ],
-      "hypeScore": 61,
-      "urgency": "normal",
-      "highlights": [
-        "Tributo sinfónico top"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4772,6 +5063,44 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-a2007278f421",
+      "title": "Adulto en prácticas - Himar Armas",
+      "summary": "El humorista canario Himar Armas presenta su show de stand-up 'Adulto en prácticas' en la Sala Timanfaya del Puerto de la Cruz.",
+      "category": "comedia",
+      "tags": [],
+      "startDate": "2027-01-30",
+      "timeText": "18:30",
+      "venue": "Sala Timanfaya del Puerto de La Cruz",
+      "city": "Tenerife",
+      "zone": "norte",
+      "priceMin": 16.5,
+      "priceText": "Desde 16,50€",
+      "isFree": false,
+      "image": "https://www.webtenerife.com/-/media/files/que-hacer/rutas/rutas-en-mountain-bike-y-a-caballo/bc-5-pinares-vilaflor/bc-5-pinares-vilaflor-tenerife.jpg?cx=0.5&cy=0.5&cw=365&ch=410&hash=83B0284E8EA055FD6A9998F6B38BF257",
+      "ticketUrl": "https://www.entradas.com/event/adulto-en-practicas-himar-armas-sala-timanfaya-sala-timanfaya-21732592/?affiliate=AWI",
+      "sources": [
+        {
+          "id": "webtenerife",
+          "name": "Entradas oficiales (vía WebTenerife)",
+          "url": "https://www.entradas.com/event/adulto-en-practicas-himar-armas-sala-timanfaya-sala-timanfaya-21732592/?affiliate=AWI"
+        }
+      ],
+      "hypeScore": 61,
+      "urgency": "normal",
+      "highlights": [
+        "Cómico canario en sala con aforo limitado"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-fc51de5fbf81",
@@ -5243,47 +5572,6 @@
       "urgency": "normal",
       "highlights": [
         "Clásico navideño en el norte"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-6608066e9bbf",
-      "title": "Alma de Bolero en el Teatro Leal",
-      "summary": "Velada romántica con los mejores boleros de siempre en directo.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-18",
-      "venue": "La Laguna",
-      "city": "La Laguna",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/bd/bdfbf5bfd8274e9e4e01ab4a45af7b61088f5883e42dc592b7280e184ad20109.webp",
-      "ticketUrl": "https://tenerife.music/events/alma-de-bolero-20261218",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/alma-de-bolero-20261218"
-        },
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/alma-de-bolero-tenerife-leal-teatro-diciembre-2026-44740"
-        }
-      ],
-      "hypeScore": 58,
-      "urgency": "normal",
-      "highlights": [
-        "En 2 fuentes"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -5852,6 +6140,52 @@
       "alerts": []
     },
     {
+      "id": "tf-3dfef56e97e4",
+      "title": "Bella y Bestia",
+      "summary": "Espectáculo familiar de Fussion Producciones basado en el clásico cuento, pensado para disfrutar con los más pequeños en el Teatro Unión Tejina.",
+      "category": "familia",
+      "tags": [],
+      "startDate": "2026-12-19",
+      "timeText": "17:00",
+      "venue": "Teatro Unión Tejina",
+      "city": "Tejina",
+      "zone": "area-metro",
+      "priceMin": 12,
+      "priceText": "12€",
+      "isFree": false,
+      "image": "/uploads/ig-Dg11eCdCEUt.jpg",
+      "ticketUrl": "https://www.tomaticket.es/es-es/entradas-la-bella-y-la-bestia-tenerife",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg11eCdCEUt/"
+        },
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/bella-y-bestia-son-tenerife-tejina-teatro-musical-infantil-2026-44102"
+        }
+      ],
+      "hypeScore": 55,
+      "urgency": "normal",
+      "highlights": [
+        "Plan familiar navideño en Tejina",
+        "En 2 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-23db5f109567",
       "title": "Cajón Desastre",
       "summary": "Espectáculo de humor y monólogos en el escenario del Teatro Leal.",
@@ -6132,50 +6466,6 @@
       "urgency": "normal",
       "highlights": [
         "Tributo muy animado"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-5ef1d8e42cc4",
-      "title": "Adulto en prácticas - Himar Armas",
-      "summary": "Comedia reflexiva sobre la madurez y los achuchones de la edad adulta en el Teatro Timanfaya.",
-      "category": "comedia",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-01-30",
-      "timeText": "18:30",
-      "venue": "Teatro Timanfaya",
-      "city": "Tenerife",
-      "zone": "area-metro",
-      "priceMin": 15,
-      "priceText": "Desde 15€",
-      "isFree": false,
-      "image": "https://media.entrees.es/image.jpg?q=90371d3a76c2e74a4745be04b7f9e7c5",
-      "ticketUrl": "https://entrees.es/evento/ext/adulto-en-practicas-himar-armas-en-santa-cruz-de-tenerife-entradas",
-      "sources": [
-        {
-          "id": "entrees",
-          "name": "Entrees.es",
-          "url": "https://entrees.es/evento/ext/adulto-en-practicas-himar-armas-en-santa-cruz-de-tenerife-entradas"
-        },
-        {
-          "id": "webtenerife",
-          "name": "Entradas oficiales (vía WebTenerife)",
-          "url": "https://www.entradas.com/event/adulto-en-practicas-himar-armas-sala-timanfaya-sala-timanfaya-21732592/?affiliate=AWI"
-        }
-      ],
-      "hypeScore": 54,
-      "urgency": "recommended",
-      "highlights": [
-        "En 2 fuentes",
-        "Preventa · en 48 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -6628,7 +6918,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198401850%2F3021905313140%2F1%2Foriginal.20261120-164624?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.637&fp-y=0.214&s=2d901f616cb85c614eb934a6b0957647",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198401850%2F3021905313140%2F1%2Foriginal.20261120-164624?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.637&fp-y=0.214&s=e867cd63955d02ee69551d30dca4e2e4",
       "ticketUrl": "https://www.eventbrite.com/e/cata-de-vino-wine-tasting-tickets-2005150123998",
       "sources": [
         {
@@ -7788,41 +8078,6 @@
       "alerts": []
     },
     {
-      "id": "tf-adb8a4e38477",
-      "title": "¡DIVINAS Y ORGULLOSAS!",
-      "summary": "Propuesta teatral alternativa y cercana en la Asociación Equipo PARA.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2026-12-18",
-      "timeText": "21:00",
-      "venue": "Asociación Equipo PARA",
-      "city": "Tenerife",
-      "zone": "area-metro",
-      "priceMin": 5,
-      "priceText": "Desde 5€",
-      "isFree": false,
-      "image": "https://media.entrees.es/aa5c2d3f79015e4ccf5195b5ef1d6a12.jpg?q=cbccdb97d66c0c28a1540af2f22805e8",
-      "ticketUrl": "https://entrees.es/evento/ext/divinas-y-orgullosas-en-santa-cruz-de-tenerife-entradas",
-      "sources": [
-        {
-          "id": "entrees",
-          "name": "Entrees.es",
-          "url": "https://entrees.es/evento/ext/divinas-y-orgullosas-en-santa-cruz-de-tenerife-entradas"
-        }
-      ],
-      "hypeScore": 48,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-9b7b327b0881",
       "title": "Concierto de Navidad - Parranda Chasnera",
       "summary": "Tradicional concierto navideño a cargo de la Parranda Chasnera en Guía de Isora.",
@@ -8065,78 +8320,6 @@
       "alerts": []
     },
     {
-      "id": "tf-877db05f2366",
-      "title": "\"Te Falta Calle\" Juan de Dios",
-      "summary": "Monólogo de comedia cercana y costumbrista en el local de la Masa Coral Tinerfeña.",
-      "category": "comedia",
-      "tags": [
-        "Artes escénicas",
-        "Anticipada"
-      ],
-      "startDate": "2027-06-11",
-      "timeText": "21:00",
-      "venue": "Local Masa Coral Tinerfeña",
-      "city": "Tenerife",
-      "zone": "area-metro",
-      "priceMin": 12,
-      "priceText": "Desde 12€",
-      "isFree": false,
-      "image": "https://media.entrees.es/8b293300810bce6e118d6b2c26e18cd2.jpg?q=922cdce3c3fd1992542c04a506ebefb8",
-      "ticketUrl": "https://entrees.es/evento/ext/te-falta-calle-juan-de-dios-en-santa-cruz-de-tenerife-entradas",
-      "sources": [
-        {
-          "id": "entrees",
-          "name": "Entrees.es",
-          "url": "https://entrees.es/evento/ext/te-falta-calle-juan-de-dios-en-santa-cruz-de-tenerife-entradas"
-        }
-      ],
-      "hypeScore": 48,
-      "urgency": "recommended",
-      "highlights": [
-        "Preventa · en 180 días"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-4527c5213ba9",
-      "title": "V Ruta Cultural 'La calle de las cuatro torres'",
-      "summary": "Paseo guiado para descubrir la historia y secretos de La Laguna.",
-      "category": "experiencias",
-      "tags": [
-        "Experiencia"
-      ],
-      "startDate": "2026-12-18",
-      "venue": "La Laguna",
-      "city": "La Laguna",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/calle-san-agustin-la-laguna-tenerife-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/v-ruta-cultural-la-calle-de-las-cuatro-universidades-la-laguna-tenerife-2026-44660",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/v-ruta-cultural-la-calle-de-las-cuatro-universidades-la-laguna-tenerife-2026-44660"
-        }
-      ],
-      "hypeScore": 47,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-36ae5a2fb1ee",
       "title": "Essence",
       "summary": "Sesión de música y ocio nocturno en Papagayo Tenerife, en Arona.",
@@ -8164,42 +8347,6 @@
       "urgency": "normal",
       "highlights": [
         "Ambiente selecto"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-d66534807a89",
-      "title": "Bella y Bestia Son",
-      "summary": "Representación teatral familiar basada en el clásico cuento en el Teatro Unión Tejina.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2026-12-19",
-      "venue": "Teatro Unión Tejina",
-      "city": "Teatro Unión Tejina",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/bellaybestia-son.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/bella-y-bestia-son-tenerife-tejina-teatro-musical-infantil-2026-44102",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/bella-y-bestia-son-tenerife-tejina-teatro-musical-infantil-2026-44102"
-        }
-      ],
-      "hypeScore": 47,
-      "urgency": "normal",
-      "highlights": [
-        "Teatro familiar"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -8553,6 +8700,53 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-abd236d47bb2",
+      "title": "V Ruta Cultural: La calle de las cuatro universidades",
+      "summary": "Recorrido guiado gratuito por la calle San Agustín para descubrir la historia universitaria de La Laguna y su patrimonio.",
+      "category": "cine-cultura",
+      "tags": [
+        "Gratis"
+      ],
+      "startDate": "2026-12-18",
+      "timeText": "18:00",
+      "venue": "Calle San Agustín",
+      "city": "San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": 0,
+      "priceText": "Gratis",
+      "isFree": true,
+      "image": "/uploads/ig-Dg1zGB1ixce.jpg",
+      "ticketUrl": "https://www.alumniull.es/series/v-edicion-de-la-ruta-cultural-la-calle-de-las-cuatro-universidades-2026/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg1zGB1ixce/"
+        },
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/v-ruta-cultural-la-calle-de-las-cuatro-universidades-la-laguna-tenerife-2026-44660"
+        }
+      ],
+      "hypeScore": 46,
+      "urgency": "normal",
+      "highlights": [
+        "En 2 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-24b7e1d74a1b",
@@ -9020,7 +9214,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F951163763%2F2256710623213%2F1%2Foriginal.20250203-112751?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0059722218369&fp-y=0.0058859973326&s=706be097e3baef5b687ed855904f2441",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F951163763%2F2256710623213%2F1%2Foriginal.20250203-112751?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0059722218369&fp-y=0.0058859973326&s=1f72ae6d4c5795d7831761548e13b7c3",
       "ticketUrl": "https://www.eventbrite.sg/e/discover-tenerifes-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-2001846021338",
       "sources": [
         {
@@ -9054,7 +9248,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190262067%2F2473591792091%2F1%2Foriginal.20260804-074501?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=20223d873e542c324846dcf05166045b",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190262067%2F2473591792091%2F1%2Foriginal.20260804-074501?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=97130058bd6f8e053a6acad586e88a39",
       "ticketUrl": "https://www.eventbrite.es/e/acroyoga-jam-puerto-de-la-cruz-tickets-1996601027420",
       "sources": [
         {
@@ -10413,7 +10607,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338653%2F917200431613%2F1%2Foriginal.20261105-122522?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=1.0&s=d6aae2e58389f07fdde22fd1ef89c0ac",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338653%2F917200431613%2F1%2Foriginal.20261105-122522?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=1.0&s=768444cfd211047238dd24636b1e1c1c",
       "ticketUrl": "https://www.eventbrite.es/e/board-games-afternoon-in-puerto-de-la-cruz-tickets-2000009423023",
       "sources": [
         {
@@ -11544,7 +11738,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338857%2F917200431613%2F1%2Foriginal.20261105-122957?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=1.0&s=833463a6ba7a0fe54ee352083fd4005b",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338857%2F917200431613%2F1%2Foriginal.20261105-122957?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=1.0&s=da5ba250cda61bc2016a0d535171d460",
       "ticketUrl": "https://www.eventbrite.es/e/arts-crafts-afternoon-in-puerto-de-la-cruz-tickets-2004423634047",
       "sources": [
         {
@@ -11612,7 +11806,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196256367%2F3018499007751%2F1%2Foriginal.20261021-074458?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=147e1c493302ae1bfb7a4f833c5e9925",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196256367%2F3018499007751%2F1%2Foriginal.20261021-074458?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fd1f934b7afe681e4c896dab86cb798d",
       "ticketUrl": "https://www.eventbrite.es/e/entradas-masaje-ayurvedico-autentico-con-aneesha-en-tenerife-2003698971562",
       "sources": [
         {
@@ -11662,41 +11856,6 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
-    },
-    {
-      "id": "tf-f935096659a3",
-      "title": "Filzstift-Freunde: Happy Doodles",
-      "summary": "Taller creativo de dibujo con rotuladores pensado para disfrutar en familia, dirigido a niños a partir de 6 años junto a sus padres.",
-      "category": "familia",
-      "tags": [],
-      "startDate": "2027-01-23",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198530025%2F449004513310%2F1%2Foriginal.20261123-133113?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a4a440f2e54b15f192eb50ea47b2d0b5",
-      "ticketUrl": "https://www.eventbrite.de/e/filzstift-freunde-happy-doodles-registrierung-2005254265488",
-      "sources": [
-        {
-          "id": "eventbrite",
-          "name": "Eventbrite Tenerife",
-          "url": "https://www.eventbrite.de/e/filzstift-freunde-happy-doodles-registrierung-2005254265488"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-13",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
     },
     {
       "id": "tf-5bb52ebb46fe",
@@ -11968,6 +12127,44 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-24a956d41794",
+      "title": "Encuentro con Marcos Cabrera & Monteloco",
+      "summary": "Charla en Espacio Lapanera con Marcos Cabrera, Monteloco y Javier Cabrera sobre la exposición 'Proyecto Lala Vol. II' y la escena de La Laguna.",
+      "category": "cine-cultura",
+      "tags": [],
+      "startDate": "2026-12-19",
+      "timeText": "11:00",
+      "venue": "Espacio Lapanera",
+      "city": "La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-Dg2F0zGiIW5.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg2F0zGiIW5/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg2F0zGiIW5/"
+        }
+      ],
+      "hypeScore": 38,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-6059c10be9fe",
@@ -12686,7 +12883,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196766618%2F42042213748%2F1%2Foriginal.20261028-132812?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c23bc80aa772f0d7b4b78a76c4b98ba6",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196766618%2F42042213748%2F1%2Foriginal.20261028-132812?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=962c8b95eabc450458a6cef226bca6c3",
       "ticketUrl": "https://www.eventbrite.es/e/entradas-made-of-canarias-vol-1-2004012762118",
       "sources": [
         {
@@ -12771,6 +12968,46 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-5abfb510f178",
+      "title": "Diálogo: Geografía y volumen. Manuel Bethencourt",
+      "summary": "Encuentro gratuito con los comisarios María Luisa Bajo Segura y Eliseo G. Izquierdo en torno a la muestra sobre Manuel Bethencourt.",
+      "category": "cine-cultura",
+      "tags": [
+        "Gratis"
+      ],
+      "startDate": "2026-12-18",
+      "timeText": "18:30",
+      "venue": "LM Arte Colección",
+      "city": "La Laguna",
+      "zone": "area-metro",
+      "priceMin": 0,
+      "priceText": "Gratis",
+      "isFree": true,
+      "image": "/uploads/ig-Dg2GTkqi6Jd.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg2GTkqi6Jd/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg2GTkqi6Jd/"
+        }
+      ],
+      "hypeScore": 34,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-13",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-0129c12eda34",
@@ -13962,43 +14199,6 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
-    },
-    {
-      "id": "tf-9124ec265630",
-      "title": "Karl May Total (Nr. 46): Weihnachtsfeier online con Inés Cihal",
-      "summary": "Celebración navideña online temática del Salvaje Oeste dedicada a Karl May, con la participación especial de Inés Cihal desde Bad Segeberg.",
-      "category": "cine-cultura",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198643952%2F492548030127%2F1%2Foriginal.20261124-220505?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.486&fp-y=0.475&s=8140dbd595a159dbbca681d8e7c23674",
-      "ticketUrl": "https://www.eventbrite.de/e/karl-may-total-nr46-online-weihnachtsfeier-mit-ines-cihal-tickets-2004360626590",
-      "sources": [
-        {
-          "id": "eventbrite",
-          "name": "Eventbrite Tenerife",
-          "url": "https://www.eventbrite.de/e/karl-may-total-nr46-online-weihnachtsfeier-mit-ines-cihal-tickets-2004360626590"
-        }
-      ],
-      "hypeScore": 32,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-13",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
     },
     {
       "id": "tf-d25890f9527e",

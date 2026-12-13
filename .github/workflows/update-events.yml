@@ -29,13 +29,15 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          INSTAGRAM_ACCOUNTS: ${{ vars.INSTAGRAM_ACCOUNTS || 'quehacemoshoytenerife' }}
         run: npm run scrape
 
       - name: Guardar cambios si hay eventos nuevos
         run: |
           git config user.name "planes-tenerife-bot"
           git config user.email "bot@planes-tenerife.local"
-          git add public/data/events.json scraper/ai-cache.json scraper/state-history.json
+          git add public/data/events.json public/uploads scraper/ai-cache.json scraper/state-history.json scraper/ig-cache.json
           if git diff --cached --quiet; then
             echo "Sin cambios en events.json"
           else

@@ -316,6 +316,10 @@ export async function curateEvents(rawEvents) {
       if (ev.isSoldOut) existing.isSoldOut = true;
       if (ev.isMajorFestival) existing.isMajorFestival = true;
       if (ev.feverTop) existing.feverTop = true;
+      if (!existing.creditHandle && ev.creditHandle) {
+        existing.creditHandle = ev.creditHandle;
+        existing.creditUrl = ev.creditUrl;
+      }
     } else {
       merged.push({
         ...ev,

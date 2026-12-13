@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "posts": {
+    "Dg2G3oLCzkE": {
+      "shortCode": "Dg2G3oLCzkE",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T10:38:24.000Z",
+      "imagePath": "/uploads/ig-Dg2G3oLCzkE.jpg",
+      "events": [
+        {
+          "title": "Concierto de Navidad: Los Sabandeños y la Orquesta Sinfónica de La Laguna",
+          "description": "Concierto de Navidad con Los Sabandeños y la Orquesta Sinfónica de La Laguna, dirigida por David González, en la Plaza del Cristo.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "20:30",
+          "venue": "Plaza del Cristo",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg2G3oLCzkE.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg2G3oLCzkE/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg2G3oLCzkE/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg10dLZiCVp": {
+      "shortCode": "Dg10dLZiCVp",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T07:57:31.000Z",
+      "imagePath": "/uploads/ig-Dg10dLZiCVp.jpg",
+      "events": [
+        {
+          "title": "Cantando Pascuas con Benito Cabrera y José Manuel Ramos",
+          "description": "Concierto navideño 'Cantando Pascuas' con Benito Cabrera y José Manuel Ramos en el Centro Ciudadano Punta del Hidalgo.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "20:00",
+          "venue": "Centro Ciudadano Punta del Hidalgo",
+          "city": "La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg10dLZiCVp.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg10dLZiCVp/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg10dLZiCVp/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg1zGB1ixce": {
+      "shortCode": "Dg1zGB1ixce",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T07:45:36.000Z",
+      "imagePath": "/uploads/ig-Dg1zGB1ixce.jpg",
+      "events": [
+        {
+          "title": "V Ruta Cultural: La calle de las cuatro universidades",
+          "description": "Recorrido guiado por la Calle San Agustín para conocer la historia universitaria de La Laguna y su vinculación con el patrimonio de la ciudad.",
+          "category": "cine-cultura",
+          "startDate": "2026-12-18",
+          "timeText": "18:00",
+          "venue": "Calle San Agustín",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-Dg1zGB1ixce.jpg",
+          "ticketUrl": "https://www.alumniull.es/series/v-edicion-de-la-ruta-cultural-la-calle-de-las-cuatro-universidades-2026/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg1zGB1ixce/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg1ywiCC0xm": {
+      "shortCode": "Dg1ywiCC0xm",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T07:42:40.000Z",
+      "imagePath": "/uploads/ig-Dg1ywiCC0xm.jpg",
+      "events": [
+        {
+          "title": "Olga Cerpa y Mestisay: Concierto de Navidad",
+          "description": "Olga Cerpa y Mestisay presentan su Concierto de Navidad \"La Costa de los cantares\" en la Plaza de Santa Ana de Tamaimo.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "timeText": "19:00",
+          "venue": "Plaza de Santa Ana (Tamaimo)",
+          "city": "Santiago del Teide",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg1ywiCC0xm.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg1ywiCC0xm/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg1ywiCC0xm/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg10K5oC0FN": {
+      "shortCode": "Dg10K5oC0FN",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T07:55:21.000Z",
+      "imagePath": "/uploads/ig-Dg10K5oC0FN.jpg",
+      "events": [
+        {
+          "title": "El Kanka - Gira de La Calma",
+          "description": "El Kanka llega al Auditorio de Tenerife con su Gira de La Calma.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "venue": "Auditorio de Tenerife",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg10K5oC0FN.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg10K5oC0FN/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg10K5oC0FN/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg2F0zGiIW5": {
+      "shortCode": "Dg2F0zGiIW5",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T10:29:17.000Z",
+      "imagePath": "/uploads/ig-Dg2F0zGiIW5.jpg",
+      "events": [
+        {
+          "title": "Encuentro con Marcos Cabrera & Monteloco",
+          "description": "Encuentro con Marcos Cabrera, Monteloco y Javier Cabrera para charlar sobre la exposición Proyecto Lala Vol. II y La Laguna.",
+          "category": "cine-cultura",
+          "startDate": "2026-12-19",
+          "timeText": "11:00",
+          "venue": "Espacio Lapanera",
+          "city": "La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg2F0zGiIW5.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg2F0zGiIW5/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg2F0zGiIW5/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg10qqjCuUZ": {
+      "shortCode": "Dg10qqjCuUZ",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T07:59:20.000Z",
+      "imagePath": "/uploads/ig-Dg10qqjCuUZ.jpg",
+      "events": [
+        {
+          "title": "Dire Straits Legacy",
+          "description": "El sonido de Sultans of Swing vuelve a Tenerife con el concierto de Dire Straits Legacy en el Pabellón Santiago Martín.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "timeText": "21:00",
+          "venue": "Pabellón Santiago Martín",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg10qqjCuUZ.jpg",
+          "ticketUrl": "https://atlanticoproducciones.com",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg10qqjCuUZ/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg11Mxxi26t": {
+      "shortCode": "Dg11Mxxi26t",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T08:04:02.000Z",
+      "imagePath": "/uploads/ig-Dg11Mxxi26t.jpg",
+      "events": [
+        {
+          "title": "Alma de Bolero",
+          "description": "El trío Alma de Bolero regresa al Teatro Leal de La Laguna con su tradicional cita navideña para los amantes del bolero.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "20:00",
+          "venue": "Teatro Leal",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg11Mxxi26t.jpg",
+          "ticketUrl": "https://tickety.es/event/alma-de-bolero-teatro-leal-de-la-laguna",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg11Mxxi26t/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg2GTkqi6Jd": {
+      "shortCode": "Dg2GTkqi6Jd",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T10:33:28.000Z",
+      "imagePath": "/uploads/ig-Dg2GTkqi6Jd.jpg",
+      "events": [
+        {
+          "title": "Diálogo: Geografía y volumen. Manuel Bethencourt",
+          "description": "Diálogo entre los comisarios María Luisa Bajo Segura y Eliseo G. Izquierdo sobre la exposición 'Geografía y volumen. Manuel Bethencourt'.",
+          "category": "cine-cultura",
+          "startDate": "2026-12-18",
+          "timeText": "18:30",
+          "venue": "LM Arte Colección",
+          "city": "La Laguna",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-Dg2GTkqi6Jd.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg2GTkqi6Jd/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg2GTkqi6Jd/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg11eCdCEUt": {
+      "shortCode": "Dg11eCdCEUt",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T08:06:22.000Z",
+      "imagePath": "/uploads/ig-Dg11eCdCEUt.jpg",
+      "events": [
+        {
+          "title": "Bella y Bestia",
+          "description": "Fussion Producciones presenta el espectáculo familiar Bella y Bestia en el Teatro Unión Tejina.",
+          "category": "familia",
+          "startDate": "2026-12-19",
+          "timeText": "17:00",
+          "venue": "Teatro Unión Tejina",
+          "city": "Tejina",
+          "zone": "area-metro",
+          "priceMin": 12,
+          "priceText": "12€",
+          "isFree": false,
+          "image": "/uploads/ig-Dg11eCdCEUt.jpg",
+          "ticketUrl": "https://www.tomaticket.es/es-es/entradas-la-bella-y-la-bestia-tenerife",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg11eCdCEUt/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg1z36OCTYr": {
+      "shortCode": "Dg1z36OCTYr",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T07:52:54.000Z",
+      "imagePath": "/uploads/ig-Dg1z36OCTYr.jpg",
+      "events": [
+        {
+          "title": "El Carcajazo Solidario",
+          "description": "Tarde de comedia presentada por Exhuberancia Carey con varios humoristas canarios. Recaudación solidaria para Ofra Solidaria y colonias felinas.",
+          "category": "comedia",
+          "startDate": "2026-12-17",
+          "timeText": "17:00",
+          "venue": "Teatro del CIFP César Manrique",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 3,
+          "priceText": "Desde 3 € (solidaria)",
+          "isFree": false,
+          "image": "/uploads/ig-Dg1z36OCTYr.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg1z36OCTYr/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg1z36OCTYr/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg1za9iCZSY": {
+      "shortCode": "Dg1za9iCZSY",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-12T07:48:28.000Z",
+      "imagePath": null,
+      "events": [
+        {
+          "title": "Harry Sinfónico: La magia continúa",
+          "description": "Las bandas sonoras que marcaron a toda una generación cobran vida en directo con esta experiencia sinfónica.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "venue": "Por confirmar",
+          "city": "Tenerife",
+          "zone": "isla",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": null,
+          "ticketUrl": "https://www.instagram.com/p/Dg1za9iCZSY/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg1za9iCZSY/"
+          },
+          "priority": 8
+        }
+      ]
+    }
+  }
+}

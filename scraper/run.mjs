@@ -16,6 +16,7 @@ import { SOURCE as ARONA_SRC, scrapeArona } from './sources/arona.mjs';
 import { SOURCE as LAOROTAVA_SRC, scrapeLaOrotava } from './sources/laorotava.mjs';
 import { SOURCE as TENERIFE_MUSIC_SRC, scrapeTenerifeMusic } from './sources/tenerifemusic.mjs';
 import { SOURCE as TEA_SRC, scrapeTea } from './sources/tea.mjs';
+import { SOURCE as IG_APIFY_SRC, scrapeInstagramApify } from './sources/instagram-apify.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUT_FILE = path.resolve(__dirname, '../public/data/events.json');
@@ -35,6 +36,7 @@ const RUNNERS = [
   { meta: ULL_SRC, fn: scrapeUll },
   { meta: EVENTBRITE_SRC, fn: scrapeEventbrite },
   { meta: FEVER_SRC, fn: scrapeFever },
+  { meta: IG_APIFY_SRC, fn: scrapeInstagramApify },
 ];
 
 async function run() {
