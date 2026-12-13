@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:18:52.470Z",
+  "generatedAt": "2026-12-13T17:06:18.750Z",
   "totalEvents": 454,
   "futureRadarCount": 46,
   "ai": {
@@ -34,23 +34,7 @@
       "url": "https://www.laorotava.es/es/agenda",
       "ok": true,
       "count": 15,
-      "durationMs": 360
-    },
-    {
-      "id": "tickety",
-      "name": "Tickety Canarias",
-      "url": "https://tickety.es/",
-      "ok": true,
-      "count": 23,
-      "durationMs": 839
-    },
-    {
-      "id": "ull",
-      "name": "Paraninfo y Agenda ULL",
-      "url": "https://www.ull.es/portal/agenda/",
-      "ok": true,
-      "count": 27,
-      "durationMs": 1004
+      "durationMs": 462
     },
     {
       "id": "tea",
@@ -58,7 +42,15 @@
       "url": "https://teatenerife.es/actividades",
       "ok": true,
       "count": 20,
-      "durationMs": 1016
+      "durationMs": 752
+    },
+    {
+      "id": "tickety",
+      "name": "Tickety Canarias",
+      "url": "https://tickety.es/",
+      "ok": true,
+      "count": 23,
+      "durationMs": 838
     },
     {
       "id": "arona",
@@ -66,7 +58,15 @@
       "url": "https://www.arona.org/Agenda",
       "ok": true,
       "count": 10,
-      "durationMs": 1609
+      "durationMs": 1612
+    },
+    {
+      "id": "ull",
+      "name": "Paraninfo y Agenda ULL",
+      "url": "https://www.ull.es/portal/agenda/",
+      "ok": true,
+      "count": 27,
+      "durationMs": 1975
     },
     {
       "id": "entrees",
@@ -74,7 +74,7 @@
       "url": "https://entrees.es/",
       "ok": true,
       "count": 11,
-      "durationMs": 1689
+      "durationMs": 2204
     },
     {
       "id": "lagenda",
@@ -82,15 +82,7 @@
       "url": "https://lagenda.org/programacion",
       "ok": true,
       "count": 135,
-      "durationMs": 1868
-    },
-    {
-      "id": "tenerife-music",
-      "name": "Tenerife LIVE",
-      "url": "https://tenerife.music/events",
-      "ok": true,
-      "count": 92,
-      "durationMs": 2547
+      "durationMs": 3563
     },
     {
       "id": "fever",
@@ -98,7 +90,15 @@
       "url": "https://feverup.com/es/tenerife",
       "ok": true,
       "count": 2,
-      "durationMs": 3208
+      "durationMs": 3857
+    },
+    {
+      "id": "tenerife-music",
+      "name": "Tenerife LIVE",
+      "url": "https://tenerife.music/events",
+      "ok": true,
+      "count": 92,
+      "durationMs": 3887
     },
     {
       "id": "eventbrite",
@@ -106,7 +106,7 @@
       "url": "https://www.eventbrite.es/d/spain--santa-cruz-de-tenerife/events/",
       "ok": true,
       "count": 20,
-      "durationMs": 3373
+      "durationMs": 3892
     },
     {
       "id": "festivals",
@@ -114,7 +114,7 @@
       "url": "https://cookmusicfest.es/",
       "ok": true,
       "count": 2,
-      "durationMs": 3997
+      "durationMs": 4558
     },
     {
       "id": "auditorio",
@@ -122,7 +122,7 @@
       "url": "https://www.auditoriodetenerife.com/es/",
       "ok": true,
       "count": 128,
-      "durationMs": 4591
+      "durationMs": 5756
     },
     {
       "id": "webtenerife",
@@ -130,7 +130,7 @@
       "url": "https://www.webtenerife.com/agenda/",
       "ok": true,
       "count": 41,
-      "durationMs": 9500
+      "durationMs": 13017
     }
   ],
   "events": [
@@ -170,7 +170,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b46e11a328c6",
@@ -207,7 +209,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ba7d47640d40",
@@ -244,8 +248,12 @@
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "isLastTickets": true,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": [
+        "Últimas entradas"
+      ]
     },
     {
       "id": "tf-de8da5b63e17",
@@ -282,7 +290,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-04118c0ad36d",
@@ -319,7 +329,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2051363ebab7",
@@ -367,7 +379,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-169e9178db36",
@@ -404,7 +418,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-511cf04d4f34",
@@ -447,7 +463,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-54dd28efee98",
@@ -484,7 +502,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f5fc8980513c",
@@ -519,7 +539,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1170651ad9a6",
@@ -556,7 +578,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cff2e37a9d6a",
@@ -593,7 +617,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-8e5150217fe6",
@@ -631,8 +657,12 @@
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "isLastTickets": true,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": [
+        "Últimas entradas"
+      ]
     },
     {
       "id": "tf-b4eeb7305ed2",
@@ -669,7 +699,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-dbe1137785c8",
@@ -722,7 +754,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-855deb3053ec",
@@ -760,7 +794,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-81551e1d6ee5",
@@ -798,7 +834,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b60f4834f687",
@@ -834,7 +872,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5e34ea5c17d9",
@@ -887,7 +927,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-27fe66614772",
@@ -933,7 +975,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0aae3468d029",
@@ -969,7 +1013,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6784a385078e",
@@ -1006,7 +1052,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-57fac5cf55ae",
@@ -1043,7 +1091,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0455b6195c7b",
@@ -1085,7 +1135,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-575725d01020",
@@ -1122,7 +1174,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ce1acc0ecf38",
@@ -1159,7 +1213,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3e492c1940b1",
@@ -1198,7 +1254,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-8fed64586480",
@@ -1236,7 +1294,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ccdc94336313",
@@ -1274,7 +1334,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ccc84c0c4018",
@@ -1317,7 +1379,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-665526b64c2d",
@@ -1364,7 +1428,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3e340f7ce401",
@@ -1399,7 +1465,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0fcb627b3557",
@@ -1436,7 +1504,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-373cf5e8dab4",
@@ -1475,7 +1545,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b3f58421f0dd",
@@ -1512,7 +1584,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e9afad55dee1",
@@ -1549,7 +1623,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-45cd1b9b7127",
@@ -1585,7 +1661,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c3238f68a626",
@@ -1621,7 +1699,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4d1b2df5aa76",
@@ -1662,7 +1742,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-130c2ee9559a",
@@ -1704,7 +1786,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e77309bd5d0f",
@@ -1741,7 +1825,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5c1bcd2ad64e",
@@ -1777,7 +1863,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-16c5bcddcfb1",
@@ -1819,7 +1907,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b02752257bb2",
@@ -1856,7 +1946,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fa53f74614a3",
@@ -1893,7 +1985,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e0f59719aacb",
@@ -1930,7 +2024,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-77435952f952",
@@ -1968,7 +2064,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-8fbe0996bcf4",
@@ -2019,7 +2117,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-595af6abd198",
@@ -2056,7 +2156,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-aa2fcb907797",
@@ -2093,7 +2195,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-587345173ef9",
@@ -2131,7 +2235,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0d95f0a98a61",
@@ -2168,7 +2274,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-67cef482b57d",
@@ -2202,7 +2310,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-680fc0424efc",
@@ -2238,7 +2348,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7fde0b1e5276",
@@ -2275,7 +2387,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f66c78885be9",
@@ -2317,7 +2431,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-8225685057db",
@@ -2361,7 +2477,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-361593c8ae4b",
@@ -2394,7 +2512,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-087a90d4ea4c",
@@ -2431,7 +2551,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-63a33a37619d",
@@ -2468,7 +2590,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a4dcf1805a00",
@@ -2504,7 +2628,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6ff8b8c48a05",
@@ -2541,7 +2667,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-35aaa5f46522",
@@ -2576,7 +2704,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4eb6db35d9de",
@@ -2613,7 +2743,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-34fbe2f21dce",
@@ -2650,7 +2782,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3b17dd112577",
@@ -2687,7 +2821,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3544fd6d1a95",
@@ -2723,7 +2859,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-794eaaebebb3",
@@ -2759,7 +2897,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-83d83434b6b2",
@@ -2795,7 +2935,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ce422f2a7bed",
@@ -2838,7 +2980,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-76292e45b5d4",
@@ -2879,7 +3023,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cb707dc75000",
@@ -2912,7 +3058,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c9156ae107fc",
@@ -2951,7 +3099,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-14c7906e080c",
@@ -2988,7 +3138,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ff73cd57ede4",
@@ -3024,7 +3176,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cbde042c8ea0",
@@ -3061,7 +3215,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-29acd2d0f8f7",
@@ -3097,7 +3253,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1d7f1e1d58c3",
@@ -3132,7 +3290,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-67e33924adc8",
@@ -3167,7 +3327,9 @@
       "isFutureRadar": true,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-20e69f41443f",
@@ -3200,7 +3362,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c9fa75c31cd4",
@@ -3238,7 +3402,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-528b611ddbd6",
@@ -3272,8 +3438,12 @@
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "isLastTickets": true,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": [
+        "Últimas entradas"
+      ]
     },
     {
       "id": "tf-b51039882a4d",
@@ -3311,7 +3481,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ebabf3167539",
@@ -3348,7 +3520,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1f5584382b81",
@@ -3386,7 +3560,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4e315f81445b",
@@ -3422,7 +3598,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7be77f668af6",
@@ -3459,7 +3637,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cec142124f40",
@@ -3496,7 +3676,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-63bf940094ab",
@@ -3531,7 +3713,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-668851b50f71",
@@ -3566,7 +3750,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ceffb3279094",
@@ -3601,7 +3787,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-07d3053461a3",
@@ -3634,7 +3822,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c07f4f597841",
@@ -3670,7 +3860,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-16d6b7c25143",
@@ -3706,7 +3898,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c0ea6d8e2515",
@@ -3742,7 +3936,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ce2b94014e43",
@@ -3781,7 +3977,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-294a063c9f64",
@@ -3819,7 +4017,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cdbfa577e6e3",
@@ -3858,7 +4058,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a27a3b5b8708",
@@ -3896,7 +4098,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c3676dcc2684",
@@ -3933,7 +4137,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5906e1f5dd6d",
@@ -3969,7 +4175,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-73cdfdc7e978",
@@ -4005,7 +4213,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3df124565cb4",
@@ -4043,7 +4253,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b943b4304ea6",
@@ -4080,7 +4292,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0dc492494e93",
@@ -4117,7 +4331,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1ca60c2214d9",
@@ -4153,7 +4369,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ff6eea60c4ff",
@@ -4188,7 +4406,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c50c37b4387c",
@@ -4227,7 +4447,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-feeba8c1161d",
@@ -4263,7 +4485,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9f84810b1cc8",
@@ -4297,7 +4521,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-101a29786b18",
@@ -4331,7 +4557,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e52f51c8b2db",
@@ -4363,7 +4591,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f5dd70f0bc11",
@@ -4399,7 +4629,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b671c6373b33",
@@ -4436,7 +4668,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c445c0981591",
@@ -4473,7 +4707,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5633a25b1788",
@@ -4509,7 +4745,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-603f1b45b03e",
@@ -4555,7 +4793,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-079f0adb7916",
@@ -4590,7 +4830,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-83afdff5512e",
@@ -4622,7 +4864,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-10c1b5de8a7d",
@@ -4658,7 +4902,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-772d672ce27e",
@@ -4696,7 +4942,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f36b151e02e0",
@@ -4732,7 +4980,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cdcfb3bb4b44",
@@ -4768,7 +5018,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ab2c45624434",
@@ -4803,7 +5055,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-490a0c92fd93",
@@ -4839,7 +5093,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0100a4c27d0a",
@@ -4877,7 +5133,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9b3d17988187",
@@ -4914,7 +5172,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5dd6f1c4527c",
@@ -4950,7 +5210,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d09c43524f9f",
@@ -4986,7 +5248,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-867d03d239ef",
@@ -5022,7 +5286,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-777830486038",
@@ -5058,7 +5324,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-386d8648f843",
@@ -5095,7 +5363,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-880cd3964b1c",
@@ -5129,7 +5399,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0c92f20bd219",
@@ -5163,7 +5435,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0f245be8a1a3",
@@ -5200,7 +5474,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fc51de5fbf81",
@@ -5236,7 +5512,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a480f74723d8",
@@ -5272,7 +5550,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-76c9723fe9ab",
@@ -5306,7 +5586,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-96c61acd3fca",
@@ -5339,7 +5621,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a7f12aec7717",
@@ -5376,7 +5660,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ce3aee69fa02",
@@ -5412,7 +5698,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2c7daf71d57d",
@@ -5459,7 +5747,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1f5eb1a11644",
@@ -5496,7 +5786,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-65400917f6bb",
@@ -5531,7 +5823,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0e7ff2bb0d36",
@@ -5566,7 +5860,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ec684305f725",
@@ -5601,7 +5897,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b21b14917abd",
@@ -5637,7 +5935,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f3b96caf37c1",
@@ -5673,7 +5973,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c4c29fff6547",
@@ -5710,7 +6012,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f33b59afaefc",
@@ -5747,7 +6051,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4af85362ebd2",
@@ -5784,7 +6090,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bd9148633a4d",
@@ -5820,7 +6128,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-076ffdcdb0f6",
@@ -5855,7 +6165,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d4b6fb37969f",
@@ -5891,7 +6203,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2ca9d6980c0d",
@@ -5925,7 +6239,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-00d777ff3f37",
@@ -5960,7 +6276,45 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-8041508a0625",
+      "title": "Navidad en La Orotava 2026",
+      "summary": "Disfruta del ambiente navideño en La Orotava con actividades, decoración festiva y propuestas pensadas para toda la familia.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "La Orotava",
+      "city": "Tenerife",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-en-la-orotava-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-orotava-2026-tenerife-diciembre-enero-2027-44874",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-la-orotava-2026-tenerife-diciembre-enero-2027-44874"
+        }
+      ],
+      "hypeScore": 58,
+      "urgency": "normal",
+      "highlights": [
+        "Clásico navideño en el norte"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6608066e9bbf",
@@ -5999,7 +6353,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4e30ceef8b95",
@@ -6033,7 +6389,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5e35f41bf492",
@@ -6068,7 +6426,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7c30a5f02869",
@@ -6103,7 +6463,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9458b25d6450",
@@ -6137,7 +6499,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-32eb61270e5e",
@@ -6172,7 +6536,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cfb006609b01",
@@ -6208,7 +6574,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1945ac125a2b",
@@ -6246,7 +6614,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5a0a71b1d492",
@@ -6284,7 +6654,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-460ee60da277",
@@ -6322,7 +6694,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-91ba72f91152",
@@ -6360,7 +6734,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c18670f9602b",
@@ -6395,7 +6771,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-19ff8dbacc30",
@@ -6430,7 +6808,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-38e129db3e31",
@@ -6464,7 +6844,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d543d8dcea61",
@@ -6499,7 +6881,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d5245ccdb5f1",
@@ -6535,7 +6919,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6c0184f8c5b1",
@@ -6576,7 +6962,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-55cf15b4f24d",
@@ -6611,7 +6999,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c86a358638a8",
@@ -6649,7 +7039,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-223098eb0768",
@@ -6685,7 +7077,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f6715db048ee",
@@ -6722,7 +7116,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fdf307108fd5",
@@ -6759,7 +7155,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bb5caa609325",
@@ -6796,7 +7194,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a76ef54d73b6",
@@ -6832,7 +7232,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1fd924810579",
@@ -6868,7 +7270,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e32d6f993695",
@@ -6905,7 +7309,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-274f74773669",
@@ -6941,7 +7347,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-936dd7ce1015",
@@ -6977,7 +7385,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d0b0a0653e8a",
@@ -7014,7 +7424,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-60e92d8cb1ae",
@@ -7050,7 +7462,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5b7b76b1b475",
@@ -7086,7 +7500,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-61c7b846b11c",
@@ -7122,7 +7538,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b31afd4558c2",
@@ -7158,7 +7576,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b99d71fdf6ab",
@@ -7194,7 +7614,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5a091359e3ce",
@@ -7230,7 +7652,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-460d6be73f49",
@@ -7267,7 +7691,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d7cd46468c2c",
@@ -7304,7 +7730,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d0080ea967b4",
@@ -7340,7 +7768,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c8c71786a270",
@@ -7375,7 +7805,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0c90d3680bc6",
@@ -7410,42 +7842,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-7eb1c8830be3",
-      "title": "Discover Tenerife’s treasures with a scavenger hunt",
-      "summary": "Gymkana interactiva de exploración por el Parque García Sanabria resolviendo acertijos.",
-      "category": "experiencias",
-      "tags": [
-        "Experiencia",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Parque García Sanabria",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F951163763%2F2256710623213%2F1%2Foriginal.20250203-112751?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0059722218369&fp-y=0.0058859973326&s=bc13c708b00f426b139f5060a83627ff",
-      "ticketUrl": "https://www.eventbrite.sg/e/discover-tenerifes-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-2001846020335",
-      "sources": [
-        {
-          "id": "eventbrite",
-          "name": "Eventbrite Tenerife",
-          "url": "https://www.eventbrite.sg/e/discover-tenerifes-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-2001846020335"
-        }
-      ],
-      "hypeScore": 55,
-      "urgency": "normal",
-      "highlights": [
-        "¡Ideal para grupos!"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e84e983ee243",
@@ -7479,7 +7878,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bb392442ea47",
@@ -7514,7 +7915,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-defc4f88942b",
@@ -7550,7 +7953,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-23db5f109567",
@@ -7585,7 +7990,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d63255b3b2b8",
@@ -7617,7 +8024,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-640fb2bdf3a7",
@@ -7653,7 +8062,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6591de81c2ab",
@@ -7689,7 +8100,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-237ce43cda71",
@@ -7725,7 +8138,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e23fce0bde7f",
@@ -7757,7 +8172,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-474fe9081ca7",
@@ -7792,7 +8209,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3858e193ed27",
@@ -7825,7 +8244,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c63fb9cdb299",
@@ -7859,7 +8280,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5ef1d8e42cc4",
@@ -7901,7 +8324,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-314b1ce58beb",
@@ -7936,7 +8361,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a78fd2ceebbd",
@@ -7969,7 +8396,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0528635fc76f",
@@ -8004,7 +8433,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-36cd5dae5fbe",
@@ -8039,7 +8470,43 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-66f38c3ccaac",
+      "title": "Navidad en La Laguna",
+      "summary": "Extensa agenda de actividades, iluminación y ocio en el casco histórico.",
+      "category": "familia",
+      "tags": [],
+      "startDate": "2026-12-18",
+      "venue": "Municipio de San Cristóbal de La Laguna",
+      "city": "Municipio de San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/la-laguna-tu-hogar-navidad-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-laguna-2026-2027-tenerife-diciembre-enero-45011",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-la-laguna-2026-2027-tenerife-diciembre-enero-45011"
+        }
+      ],
+      "hypeScore": 53,
+      "urgency": "normal",
+      "highlights": [
+        "Ambiente navideño top"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-8fb33d1893c4",
@@ -8073,39 +8540,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-66f38c3ccaac",
-      "title": "Navidad en La Laguna",
-      "summary": "Extensa agenda de actividades, iluminación y ocio en el casco histórico.",
-      "category": "familia",
-      "tags": [],
-      "startDate": "2026-12-18",
-      "venue": "Municipio de San Cristóbal de La Laguna",
-      "city": "Municipio de San Cristóbal de La Laguna",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/la-laguna-tu-hogar-navidad-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-laguna-2026-2027-tenerife-diciembre-enero-45011",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-la-laguna-2026-2027-tenerife-diciembre-enero-45011"
-        }
-      ],
-      "hypeScore": 53,
-      "urgency": "normal",
-      "highlights": [
-        "Ambiente navideño top"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9a2b56056adf",
@@ -8139,7 +8576,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f4f5ae0f6b7a",
@@ -8171,7 +8610,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-abeec3ab0cde",
@@ -8203,7 +8644,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1ea65e48d2e3",
@@ -8238,7 +8681,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d2eff4685cc1",
@@ -8274,7 +8719,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1fb9237c584b",
@@ -8309,7 +8756,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-116065b9de84",
@@ -8341,7 +8790,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bde61c1bfb29",
@@ -8378,7 +8829,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cc6182dba601",
@@ -8413,7 +8866,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bd3728694096",
@@ -8448,7 +8903,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-abcf2c6077a7",
@@ -8483,7 +8940,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e714d9be148e",
@@ -8518,7 +8977,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6a2ce0ee3975",
@@ -8553,7 +9014,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-aff002dcf7dc",
@@ -8588,7 +9051,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f46b34e363d7",
@@ -8623,7 +9088,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-df351a561b2d",
@@ -8658,7 +9125,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c4603da33b29",
@@ -8693,7 +9162,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c2759b5b11e9",
@@ -8727,7 +9198,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-67f9c6b20c05",
@@ -8745,7 +9218,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198401850%2F3021905313140%2F1%2Foriginal.20261120-164624?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.637&fp-y=0.214&s=2d901f616cb85c614eb934a6b0957647",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198401850%2F3021905313140%2F1%2Foriginal.20261120-164624?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.637&fp-y=0.214&s=79cc6b57306cd094afa3347ee160cd76",
       "ticketUrl": "https://www.eventbrite.com/e/cata-de-vino-wine-tasting-tickets-2005150123998",
       "sources": [
         {
@@ -8760,41 +9233,43 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
-      "id": "tf-7f90e115f0ca",
-      "title": "GastroNavidad Market Santa Cruz de Tenerife",
-      "summary": "Mercadillo navideño con propuestas gastronómicas y de ocio para disfrutar en familia en la capital.",
-      "category": "experiencias",
+      "id": "tf-3b89f3a0d383",
+      "title": "Navidad en Arona",
+      "summary": "Amplia programación de espectáculos, talleres y eventos familiares en Arona.",
+      "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
       "startDate": "2026-12-13",
-      "venue": "Santa Cruz",
-      "city": "Santa Cruz",
-      "zone": "area-metro",
+      "venue": "Arona",
+      "city": "Arona",
+      "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/gastonavidad-market-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/gastronavidad-market-santa-cruz-2026-2027-44682",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-arona-la-magia-de-encontrarnos.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-arona-2026-2027-tenerife-diciembre-enero-44991",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/gastronavidad-market-santa-cruz-2026-2027-44682"
+          "url": "https://lagenda.org/programacion/navidad-en-arona-2026-2027-tenerife-diciembre-enero-44991"
         }
       ],
       "hypeScore": 52,
       "urgency": "normal",
-      "highlights": [
-        "Ambiente navideño"
-      ],
+      "highlights": [],
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9f410f112d68",
@@ -8829,7 +9304,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d08500ad8230",
@@ -8861,73 +9338,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-83b850ce4241",
-      "title": "Feria de Navidad en La Orotava",
-      "summary": "Mercadillo y feria comercial con ambientación navideña en el casco histórico norteño.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "La Orotava",
-      "city": "La Orotava",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/feria-de-la-navidad-orotava-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/feria-de-navidad-la-orotava-2026-tenerife-noviembre-diciembre-44634",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/feria-de-navidad-la-orotava-2026-tenerife-noviembre-diciembre-44634"
-        }
-      ],
-      "hypeScore": 52,
-      "urgency": "normal",
-      "highlights": [
-        "Casco histórico"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-3b89f3a0d383",
-      "title": "Navidad en Arona",
-      "summary": "Amplia programación de espectáculos, talleres y eventos familiares en Arona.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Arona",
-      "city": "Arona",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-arona-la-magia-de-encontrarnos.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-arona-2026-2027-tenerife-diciembre-enero-44991",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-arona-2026-2027-tenerife-diciembre-enero-44991"
-        }
-      ],
-      "hypeScore": 52,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-30494263113f",
@@ -8959,7 +9372,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-eabfc5c63509",
@@ -8997,7 +9412,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f29d8df27a08",
@@ -9029,7 +9446,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3b75fbaea44e",
@@ -9063,7 +9482,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bb095edeedf1",
@@ -9095,7 +9516,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-76d2c0dc759c",
@@ -9127,7 +9550,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d4dc090ac410",
@@ -9161,7 +9586,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0b605c0bf1ad",
@@ -9194,7 +9621,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3320621da139",
@@ -9227,7 +9656,46 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-4d3a2cdbb6c1",
+      "title": "Conciertos GastroNavidad Market",
+      "summary": "Disfruta de música en directo en el ambiente navideño de Santa Cruz. Un plan perfecto para combinar ocio y gastronomía.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Santa Cruz",
+      "city": "Santa Cruz",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/gastonavidad-market-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/conciertos-gastronavidad-market-santa-cruz-2026-2027-44681",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/conciertos-gastronavidad-market-santa-cruz-2026-2027-44681"
+        }
+      ],
+      "hypeScore": 50,
+      "urgency": "normal",
+      "highlights": [
+        "Ambiente navideño y música en vivo"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-afe17a5a4274",
@@ -9262,7 +9730,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-18ab435dbd0d",
@@ -9295,7 +9765,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fe156612fe33",
@@ -9330,7 +9802,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7d4d6b3e28f4",
@@ -9363,7 +9837,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6e2d9c8c7d46",
@@ -9398,7 +9874,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7a5ad3301ef2",
@@ -9432,7 +9910,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0d120c4f671b",
@@ -9466,7 +9946,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9cec21ac8e0f",
@@ -9500,7 +9982,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-398220b91fb3",
@@ -9534,7 +10018,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4279bc460f36",
@@ -9568,7 +10054,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7045394c1073",
@@ -9602,7 +10090,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9ab09a0609f0",
@@ -9634,7 +10124,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4a2457269a87",
@@ -9667,7 +10159,44 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-367533bdaf67",
+      "title": "Tenerife Uncovered: A Journey of Contrasts & Starlight",
+      "summary": "Ruta guiada flexible para descubrir los contrastes paisajísticos y el cielo estrellado tinerfeño.",
+      "category": "experiencias",
+      "tags": [
+        "Experiencia"
+      ],
+      "startDate": "2027-02-17",
+      "endDate": "2027-02-18",
+      "venue": "Av. María Ángeles Ascanio Cullen",
+      "city": "Av. María Ángeles Ascanio Cullen",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198285428%2F1379116316263%2F1%2Foriginal.20261118-234642?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C71%2C592%2C296&s=309f663a7df3aa67295ba48f29c55f18",
+      "ticketUrl": "https://www.eventbrite.de/e/tenerife-uncovered-a-journey-of-contrasts-starlight-in-flexible-dates-tickets-2005060749677",
+      "sources": [
+        {
+          "id": "eventbrite",
+          "name": "Eventbrite Tenerife",
+          "url": "https://www.eventbrite.de/e/tenerife-uncovered-a-journey-of-contrasts-starlight-in-flexible-dates-tickets-2005060749677"
+        }
+      ],
+      "hypeScore": 50,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1e99a25c0a80",
@@ -9699,7 +10228,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-56db0aa10a34",
@@ -9733,7 +10264,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bdf597bb9096",
@@ -9769,40 +10302,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-223083a7bd22",
-      "title": "Escape game al aire libre en el Parque García Sanabria",
-      "summary": "Juego de escape interactivo para descubrir los rincones y enigmas ocultos del emblemático parque tinerfeño.",
-      "category": "experiencias",
-      "tags": [
-        "Experiencia",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Parque García Sanabria",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F951168243%2F2256710623213%2F1%2Foriginal.20250203-113450?w=400&auto=format%2Ccompress&q=75&sharp=10&s=fc15104327936d25b2a6f70a6a52a87a",
-      "ticketUrl": "https://www.eventbrite.sg/e/crack-the-codes-of-tenerife-with-our-thrilling-outdoor-escape-game-tickets-2001932735703",
-      "sources": [
-        {
-          "id": "eventbrite",
-          "name": "Eventbrite Tenerife",
-          "url": "https://www.eventbrite.sg/e/crack-the-codes-of-tenerife-with-our-thrilling-outdoor-escape-game-tickets-2001932735703"
-        }
-      ],
-      "hypeScore": 48,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-be13ce34b7eb",
@@ -9836,7 +10338,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-502d5242221e",
@@ -9868,7 +10372,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4da0ee7933e3",
@@ -9905,7 +10411,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-adb8a4e38477",
@@ -9938,7 +10446,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9b7b327b0881",
@@ -9970,7 +10480,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6c2c62a6d51e",
@@ -10002,7 +10514,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7cd5f9725769",
@@ -10034,7 +10548,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3b848f627222",
@@ -10066,7 +10582,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e2df9ac18485",
@@ -10098,7 +10616,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-02139a002acb",
@@ -10132,7 +10652,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0c8d84b5bbd3",
@@ -10166,7 +10688,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-877db05f2366",
@@ -10202,7 +10726,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4527c5213ba9",
@@ -10234,7 +10760,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-36ae5a2fb1ee",
@@ -10268,7 +10796,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d66534807a89",
@@ -10302,7 +10832,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-eb0857e5bf91",
@@ -10332,7 +10864,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b54a7ca0f7be",
@@ -10364,7 +10898,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2bed4ec7708c",
@@ -10397,38 +10933,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-367533bdaf67",
-      "title": "Tenerife Uncovered: A Journey of Contrasts & Starlight",
-      "summary": "Ruta guiada flexible para descubrir los contrastes paisajísticos y el cielo estrellado tinerfeño.",
-      "category": "experiencias",
-      "tags": [],
-      "startDate": "2027-02-17",
-      "endDate": "2027-02-18",
-      "venue": "Av. María Ángeles Ascanio Cullen",
-      "city": "Av. María Ángeles Ascanio Cullen",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198285428%2F1379116316263%2F1%2Foriginal.20261118-234642?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C71%2C592%2C296&s=309f663a7df3aa67295ba48f29c55f18",
-      "ticketUrl": "https://www.eventbrite.de/e/tenerife-uncovered-a-journey-of-contrasts-starlight-in-flexible-dates-tickets-2005060749677",
-      "sources": [
-        {
-          "id": "eventbrite",
-          "name": "Eventbrite Tenerife",
-          "url": "https://www.eventbrite.de/e/tenerife-uncovered-a-journey-of-contrasts-starlight-in-flexible-dates-tickets-2005060749677"
-        }
-      ],
-      "hypeScore": 47,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2374057d0d54",
@@ -10461,7 +10968,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1d64498ab44d",
@@ -10494,7 +11003,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fe662b0c26f8",
@@ -10527,7 +11038,44 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-4971797b67fa",
+      "title": "Concierto de Navidad «Navidad aquí y allá»",
+      "summary": "Espectáculo musical navideño en La Orotava con repertorio variado.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-16",
+      "venue": "Villa de La Orotava",
+      "city": "La Orotava",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://www.laorotava.es/sites/default/files/agenda/3_2.png",
+      "ticketUrl": "https://www.laorotava.es/es/agenda/concierto-de-navidad-navidad-aqui-y-alla",
+      "sources": [
+        {
+          "id": "laorotava",
+          "name": "Agenda La Orotava (Norte)",
+          "url": "https://www.laorotava.es/es/agenda/concierto-de-navidad-navidad-aqui-y-alla"
+        }
+      ],
+      "hypeScore": 46,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-688a1bd2b229",
@@ -10560,7 +11108,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a95de5ec9734",
@@ -10593,7 +11143,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0e66ec012a6f",
@@ -10626,7 +11178,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-24b7e1d74a1b",
@@ -10661,7 +11215,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1cfb9f30f695",
@@ -10695,7 +11251,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2ec868e38380",
@@ -10731,7 +11289,281 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-c39fd489f996",
+      "title": "Navidad en La Matanza",
+      "summary": "Actividades lúdicas y animación navideña organizadas en La Matanza de Acentejo.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Municipio de La Matanza",
+      "city": "Municipio de La Matanza",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-matanza-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-matanza-de-acentejo-2026-tenerife-diciembre-44953",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-la-matanza-de-acentejo-2026-tenerife-diciembre-44953"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-ca55adc7850a",
+      "title": "Navidad en Guía de Isora",
+      "summary": "Programa municipal con actos culturales y propuestas para los más pequeños en el sur.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Guía de Isora",
+      "city": "Guía de Isora",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/guia-isora-navidad-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-guia-de-isora-2026-2027-tenerife-diciembre-enero-44957",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-guia-de-isora-2026-2027-tenerife-diciembre-enero-44957"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-1e4345e34435",
+      "title": "Navidad en Granadilla",
+      "summary": "Eventos culturales, ocio y ambiente navideño repartidos por todo el municipio de Granadilla.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Granadilla",
+      "city": "Granadilla",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/granadilla-navidad-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-granadilla-2026-2027-tenerife-programa-festivo-diciembre-enero-44930",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-granadilla-2026-2027-tenerife-programa-festivo-diciembre-enero-44930"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-245eaec8babe",
+      "title": "Diciembre en Arona",
+      "summary": "Resumen de la oferta de ocio y cultura programada en la zona sur de la isla.",
+      "category": "cine-cultura",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Tenerife",
+      "city": "Tenerife",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/images/arona-cultura-junio.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/diciembre-2026-en-arona-tenerife-44940",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/diciembre-2026-en-arona-tenerife-44940"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-f982b5fec81b",
+      "title": "Navidad en Güímar",
+      "summary": "Programa de actos festivos, música y actividades infantiles en el municipio de Güímar.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Municipio de Güímar",
+      "city": "Municipio de Güímar",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-guimar-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-guimar-2026-tenerife-diciembre-enero-2027-44872",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-guimar-2026-tenerife-diciembre-enero-2027-44872"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-d7b1a95b6249",
+      "title": "Navidad en Tacoronte",
+      "summary": "Programa de actos culturales, mercadillos y ocio familiar en Tacoronte.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Municipio de Tacoronte",
+      "city": "Municipio de Tacoronte",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-tacoronte-2026-2027.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-tacoronte-2026-2027-tenerife-diciembre-enero-45001",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-tacoronte-2026-2027-tenerife-diciembre-enero-45001"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-fd1ce76d25e9",
+      "title": "Navidad en Santa Úrsula",
+      "summary": "Agenda de espectáculos y actividades familiares para celebrar las fiestas en Santa Úrsula.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Municipio de Santa Úrsula",
+      "city": "Municipio de Santa Úrsula",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-santa-ursula-2026-2027.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-santa-ursula-2026-2027-tenerife-diciembre-enero-45004",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-santa-ursula-2026-2027-tenerife-diciembre-enero-45004"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-732b45338d88",
+      "title": "Navidad en Tegueste",
+      "summary": "Eventos culturales y propuestas participativas para disfrutar en familia en Tegueste.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Tegueste",
+      "city": "Tegueste",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-tegueste-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-tegueste-2026-programa-eventos-diciembre-enero-44759",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-tegueste-2026-programa-eventos-diciembre-enero-44759"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c8b07c4bef75",
@@ -10765,7 +11597,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d60d3cd1389e",
@@ -10797,30 +11631,33 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
-      "id": "tf-732b45338d88",
-      "title": "Navidad en Tegueste",
-      "summary": "Eventos culturales y propuestas participativas para disfrutar en familia en Tegueste.",
-      "category": "familia",
+      "id": "tf-6f82fb754d78",
+      "title": "Escape game al aire libre en Santa Cruz",
+      "summary": "Pon a prueba tu ingenio resolviendo enigmas y códigos ocultos por el Parque García Sanabria en esta aventura al aire libre.",
+      "category": "experiencias",
       "tags": [
+        "Experiencia",
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-13",
-      "venue": "Tegueste",
-      "city": "Tegueste",
+      "startDate": "2026-12-14",
+      "venue": "Parque García Sanabria",
+      "city": "Santa Cruz de Tenerife",
       "zone": "area-metro",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-tegueste-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-tegueste-2026-programa-eventos-diciembre-enero-44759",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F951168243%2F2256710623213%2F1%2Foriginal.20250203-113450?w=400&auto=format%2Ccompress&q=75&sharp=10&s=fc15104327936d25b2a6f70a6a52a87a",
+      "ticketUrl": "https://www.eventbrite.sg/e/crack-the-codes-of-tenerife-with-our-thrilling-outdoor-escape-game-tickets-2001932489968",
       "sources": [
         {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-tegueste-2026-programa-eventos-diciembre-enero-44759"
+          "id": "eventbrite",
+          "name": "Eventbrite Tenerife",
+          "url": "https://www.eventbrite.sg/e/crack-the-codes-of-tenerife-with-our-thrilling-outdoor-escape-game-tickets-2001932489968"
         }
       ],
       "hypeScore": 45,
@@ -10829,30 +11666,33 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
-      "id": "tf-f982b5fec81b",
-      "title": "Navidad en Güímar",
-      "summary": "Programa de actos festivos, música y actividades infantiles en el municipio de Güímar.",
-      "category": "familia",
+      "id": "tf-596facf7c396",
+      "title": "Gincana World City Trail por Santa Cruz",
+      "summary": "Recorre el Parque García Sanabria y sus alrededores siguiendo pistas y descubriendo curiosidades en esta gincana urbana.",
+      "category": "experiencias",
       "tags": [
+        "Experiencia",
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-13",
-      "venue": "Municipio de Güímar",
-      "city": "Municipio de Güímar",
-      "zone": "sur",
+      "startDate": "2026-12-14",
+      "venue": "Parque García Sanabria",
+      "city": "Santa Cruz de Tenerife",
+      "zone": "area-metro",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-guimar-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-guimar-2026-tenerife-diciembre-enero-2027-44872",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F951163763%2F2256710623213%2F1%2Foriginal.20250203-112751?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0059722218369&fp-y=0.0058859973326&s=bc13c708b00f426b139f5060a83627ff",
+      "ticketUrl": "https://www.eventbrite.sg/e/discover-tenerifes-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-2001846021338",
       "sources": [
         {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-guimar-2026-tenerife-diciembre-enero-2027-44872"
+          "id": "eventbrite",
+          "name": "Eventbrite Tenerife",
+          "url": "https://www.eventbrite.sg/e/discover-tenerifes-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-2001846021338"
         }
       ],
       "hypeScore": 45,
@@ -10861,199 +11701,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-c39fd489f996",
-      "title": "Navidad en La Matanza",
-      "summary": "Actividades lúdicas y animación navideña organizadas en La Matanza de Acentejo.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Municipio de La Matanza",
-      "city": "Municipio de La Matanza",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-matanza-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-matanza-de-acentejo-2026-tenerife-diciembre-44953",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-la-matanza-de-acentejo-2026-tenerife-diciembre-44953"
-        }
-      ],
-      "hypeScore": 45,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-ca55adc7850a",
-      "title": "Navidad en Guía de Isora",
-      "summary": "Programa municipal con actos culturales y propuestas para los más pequeños en el sur.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Guía de Isora",
-      "city": "Guía de Isora",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/guia-isora-navidad-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-guia-de-isora-2026-2027-tenerife-diciembre-enero-44957",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-guia-de-isora-2026-2027-tenerife-diciembre-enero-44957"
-        }
-      ],
-      "hypeScore": 45,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-1e4345e34435",
-      "title": "Navidad en Granadilla",
-      "summary": "Eventos culturales, ocio y ambiente navideño repartidos por todo el municipio de Granadilla.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Granadilla",
-      "city": "Granadilla",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/granadilla-navidad-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-granadilla-2026-2027-tenerife-programa-festivo-diciembre-enero-44930",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-granadilla-2026-2027-tenerife-programa-festivo-diciembre-enero-44930"
-        }
-      ],
-      "hypeScore": 45,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-245eaec8babe",
-      "title": "Diciembre en Arona",
-      "summary": "Resumen de la oferta de ocio y cultura programada en la zona sur de la isla.",
-      "category": "cine-cultura",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/images/arona-cultura-junio.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/diciembre-2026-en-arona-tenerife-44940",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/diciembre-2026-en-arona-tenerife-44940"
-        }
-      ],
-      "hypeScore": 45,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-d7b1a95b6249",
-      "title": "Navidad en Tacoronte",
-      "summary": "Programa de actos culturales, mercadillos y ocio familiar en Tacoronte.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Municipio de Tacoronte",
-      "city": "Municipio de Tacoronte",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-tacoronte-2026-2027.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-tacoronte-2026-2027-tenerife-diciembre-enero-45001",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-tacoronte-2026-2027-tenerife-diciembre-enero-45001"
-        }
-      ],
-      "hypeScore": 45,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-fd1ce76d25e9",
-      "title": "Navidad en Santa Úrsula",
-      "summary": "Agenda de espectáculos y actividades familiares para celebrar las fiestas en Santa Úrsula.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Municipio de Santa Úrsula",
-      "city": "Municipio de Santa Úrsula",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-santa-ursula-2026-2027.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-santa-ursula-2026-2027-tenerife-diciembre-enero-45004",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-santa-ursula-2026-2027-tenerife-diciembre-enero-45004"
-        }
-      ],
-      "hypeScore": 45,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-421f2cba3e13",
@@ -11070,7 +11720,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190262067%2F2473591792091%2F1%2Foriginal.20260804-074501?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=20223d873e542c324846dcf05166045b",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190262067%2F2473591792091%2F1%2Foriginal.20260804-074501?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=97130058bd6f8e053a6acad586e88a39",
       "ticketUrl": "https://www.eventbrite.es/e/acroyoga-jam-puerto-de-la-cruz-tickets-1996601027420",
       "sources": [
         {
@@ -11087,7 +11737,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a5c5fc11c958",
@@ -11120,7 +11772,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e065e726bafb",
@@ -11155,7 +11809,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ec051a530f2b",
@@ -11194,7 +11850,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ae5ee05b1ca0",
@@ -11226,7 +11884,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-723a0f887fd8",
@@ -11258,7 +11918,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5a44114889eb",
@@ -11290,7 +11952,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-219df4d9d630",
@@ -11322,7 +11986,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-dce1730c10c4",
@@ -11354,7 +12020,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b3b6ae9c7520",
@@ -11386,7 +12054,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f04e3e2ea9e8",
@@ -11425,7 +12095,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-74b00303c1b6",
@@ -11457,7 +12129,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5e0011326c7d",
@@ -11488,7 +12162,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b03c451bd7d1",
@@ -11522,7 +12198,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-eed01b97d0c3",
@@ -11554,7 +12232,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b9cfe9880d96",
@@ -11587,7 +12267,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4c78261f389f",
@@ -11620,7 +12302,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-73ba6913393f",
@@ -11653,7 +12337,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-677df4215e3c",
@@ -11686,7 +12372,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1e0896e1a037",
@@ -11719,7 +12407,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1fe4d398a485",
@@ -11752,7 +12442,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-baac159ae3be",
@@ -11785,7 +12477,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1bc4d7d9f714",
@@ -11818,7 +12512,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7b9fb3a1a0f5",
@@ -11851,7 +12547,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-69d3ab7a37e8",
@@ -11884,7 +12582,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c29d7a73c372",
@@ -11917,7 +12617,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-61bbe95e5209",
@@ -11950,7 +12652,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1f29977573ab",
@@ -11982,7 +12686,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7c8c1f935d13",
@@ -12012,7 +12718,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b4d7e9fbcf2f",
@@ -12044,39 +12752,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-ba070001399c",
-      "title": "Navidad en La Guancha",
-      "summary": "Agenda de eventos populares y encuentros familiares para estas fiestas en La Guancha.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-13",
-      "venue": "Municipio de La Guancha",
-      "city": "Municipio de La Guancha",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-guancha-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-guancha-2026-tenerife-diciembre-enero-2027-44943",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-la-guancha-2026-tenerife-diciembre-enero-2027-44943"
-        }
-      ],
-      "hypeScore": 42,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-833a73a83a4f",
@@ -12108,7 +12786,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4e3bf5861526",
@@ -12140,30 +12820,32 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
-      "id": "tf-fceec8e30027",
-      "title": "Navidad en Santiago del Teide",
-      "summary": "Encuentros, luces y eventos festivos para disfrutar en familia en Santiago del Teide.",
+      "id": "tf-ba070001399c",
+      "title": "Navidad en La Guancha",
+      "summary": "Agenda de eventos populares y encuentros familiares para estas fiestas en La Guancha.",
       "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
       "startDate": "2026-12-13",
-      "venue": "Municipio de Santiago del Teide",
-      "city": "Municipio de Santiago del Teide",
-      "zone": "sur",
+      "venue": "Municipio de La Guancha",
+      "city": "Municipio de La Guancha",
+      "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-santiago-del-teide-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-santiago-del-teide-2026-2027-tenerife-45015",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-guancha-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-guancha-2026-tenerife-diciembre-enero-2027-44943",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-santiago-del-teide-2026-2027-tenerife-45015"
+          "url": "https://lagenda.org/programacion/navidad-en-la-guancha-2026-tenerife-diciembre-enero-2027-44943"
         }
       ],
       "hypeScore": 42,
@@ -12172,7 +12854,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-421bd6a10e5f",
@@ -12204,7 +12888,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-daa982276cf4",
@@ -12236,7 +12922,43 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-fceec8e30027",
+      "title": "Navidad en Santiago del Teide",
+      "summary": "Encuentros, luces y eventos festivos para disfrutar en familia en Santiago del Teide.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-13",
+      "venue": "Municipio de Santiago del Teide",
+      "city": "Municipio de Santiago del Teide",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-santiago-del-teide-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-santiago-del-teide-2026-2027-tenerife-45015",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-santiago-del-teide-2026-2027-tenerife-45015"
+        }
+      ],
+      "hypeScore": 42,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b29aa9aa2b0c",
@@ -12269,39 +12991,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-aa9d2699acbf",
-      "title": "Muerto por equivocación",
-      "summary": "Comedia teatral en La Orotava ideal para pasar un rato divertido.",
-      "category": "teatro",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-16",
-      "venue": "Villa de La Orotava",
-      "city": "La Orotava",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://www.laorotava.es/sites/default/files/agenda/WhatsApp-Image-2026-12-03-at-14.20.43.jpeg",
-      "ticketUrl": "https://www.laorotava.es/es/agenda/muerto-por-equivocacion",
-      "sources": [
-        {
-          "id": "laorotava",
-          "name": "Agenda La Orotava (Norte)",
-          "url": "https://www.laorotava.es/es/agenda/muerto-por-equivocacion"
-        }
-      ],
-      "hypeScore": 42,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-73c41b987917",
@@ -12334,7 +13026,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-66c2a18fea8c",
@@ -12366,7 +13060,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9a5bed45c574",
@@ -12383,7 +13079,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338653%2F917200431613%2F1%2Foriginal.20261105-122522?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=1.0&s=d6aae2e58389f07fdde22fd1ef89c0ac",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338653%2F917200431613%2F1%2Foriginal.20261105-122522?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=1.0&s=7aff8f9f97b2bb56a8f96ca2269cbd14",
       "ticketUrl": "https://www.eventbrite.es/e/board-games-afternoon-in-puerto-de-la-cruz-tickets-2000009423023",
       "sources": [
         {
@@ -12398,7 +13094,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-575dfb5cd1f3",
@@ -12430,7 +13128,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-44212c200f0f",
@@ -12460,7 +13160,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-69a62d80c3be",
@@ -12490,7 +13192,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-65ba260a5c2e",
@@ -12521,7 +13225,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ac26f2ed4bda",
@@ -12554,7 +13260,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-67ef7092c75f",
@@ -12587,7 +13295,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a473ccd3e4a3",
@@ -12619,7 +13329,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-063e1b8bb550",
@@ -12651,7 +13363,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-704c19da5c8f",
@@ -12683,7 +13397,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-da772646f5c1",
@@ -12715,7 +13431,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-891f627f0f7e",
@@ -12747,7 +13465,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ae6b6fcd49be",
@@ -12778,7 +13498,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d418c1403fa4",
@@ -12810,7 +13532,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fc9137389eb7",
@@ -12842,7 +13566,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-ee367322ea99",
@@ -12874,7 +13600,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0c05d01f4ba3",
@@ -12905,7 +13633,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-210d6b80e23e",
@@ -12936,7 +13666,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-abbb06610caf",
@@ -12967,7 +13699,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0ac4b0392ce1",
@@ -12998,7 +13732,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-be5e49ef5947",
@@ -13029,7 +13765,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d8393f41a05a",
@@ -13060,7 +13798,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7e9aa1660976",
@@ -13093,7 +13833,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-77615fda68f9",
@@ -13128,37 +13870,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-a3d89885d382",
-      "title": "Navidad Fundación CajaCanarias en Garachico",
-      "summary": "Exposiciones y actos culturales organizados para las fechas navideñas.",
-      "category": "familia",
-      "tags": [],
-      "startDate": "2026-12-18",
-      "venue": "Espacio Cultural CajaCanarias Garachico",
-      "city": "Espacio Cultural CajaCanarias Garachico",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-cajacanarias-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-fundacion-cajacanarias-2026-tenerife-diciembre-44691",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-fundacion-cajacanarias-2026-tenerife-diciembre-44691"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e7c67f7a83ba",
@@ -13188,7 +13902,41 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-a3d89885d382",
+      "title": "Navidad Fundación CajaCanarias en Garachico",
+      "summary": "Exposiciones y actos culturales organizados para las fechas navideñas.",
+      "category": "familia",
+      "tags": [],
+      "startDate": "2026-12-18",
+      "venue": "Espacio Cultural CajaCanarias Garachico",
+      "city": "Espacio Cultural CajaCanarias Garachico",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-cajacanarias-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-fundacion-cajacanarias-2026-tenerife-diciembre-44691",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-fundacion-cajacanarias-2026-tenerife-diciembre-44691"
+        }
+      ],
+      "hypeScore": 40,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a862b0b85961",
@@ -13218,37 +13966,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-fd5a134af0c1",
-      "title": "Navidad en la Fundación CajaCanarias - Garachico",
-      "summary": "Actividades culturales gratuitas para toda la familia en el espacio cultural.",
-      "category": "familia",
-      "tags": [],
-      "startDate": "2026-12-19",
-      "venue": "Espacio Cultural CajaCanarias Garachico",
-      "city": "Espacio Cultural CajaCanarias Garachico",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-cajacanarias-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-fundacion-cajacanarias-tenerife-garachico-2026-44689",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-la-fundacion-cajacanarias-tenerife-garachico-2026-44689"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6304b7253765",
@@ -13280,7 +14000,41 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-fd5a134af0c1",
+      "title": "Navidad en la Fundación CajaCanarias - Garachico",
+      "summary": "Actividades culturales gratuitas para toda la familia en el espacio cultural.",
+      "category": "familia",
+      "tags": [],
+      "startDate": "2026-12-19",
+      "venue": "Espacio Cultural CajaCanarias Garachico",
+      "city": "Espacio Cultural CajaCanarias Garachico",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-cajacanarias-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-fundacion-cajacanarias-tenerife-garachico-2026-44689",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-la-fundacion-cajacanarias-tenerife-garachico-2026-44689"
+        }
+      ],
+      "hypeScore": 40,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-3625c6917c0e",
@@ -13310,7 +14064,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5bc0b2330b55",
@@ -13341,7 +14097,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-a97d2b19c323",
@@ -13371,7 +14129,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c60269998aa0",
@@ -13401,7 +14161,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-79e33d9c7e32",
@@ -13431,7 +14193,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-1c42aae1943a",
@@ -13461,7 +14225,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-25ca68221a33",
@@ -13493,7 +14259,43 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-73ff50ee5a10",
+      "title": "Masaje ayurvédico auténtico con Aneesha",
+      "summary": "Sesión de masaje ayurvédico en la zona norte de Tenerife para buscar el bienestar.",
+      "category": "experiencias",
+      "tags": [
+        "Experiencia"
+      ],
+      "startDate": "2027-01-14",
+      "venue": "Calle Dinamarca, 3",
+      "city": "Puerto de la Cruz",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196256367%2F3018499007751%2F1%2Foriginal.20261021-074458?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=110f71e3ab58d83fcaf2becfa0bd989d",
+      "ticketUrl": "https://www.eventbrite.es/e/entradas-masaje-ayurvedico-autentico-con-aneesha-en-tenerife-2003698971562",
+      "sources": [
+        {
+          "id": "eventbrite",
+          "name": "Eventbrite Tenerife",
+          "url": "https://www.eventbrite.es/e/entradas-masaje-ayurvedico-autentico-con-aneesha-en-tenerife-2003698971562"
+        }
+      ],
+      "hypeScore": 40,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6726bc081cc4",
@@ -13523,7 +14325,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5bb52ebb46fe",
@@ -13555,7 +14359,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cc90baea3cbc",
@@ -13585,7 +14391,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0a7eeb90cb88",
@@ -13617,7 +14425,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-9576eb0e3205",
@@ -13649,7 +14459,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-06a292ef3ef1",
@@ -13682,7 +14494,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f33007518a3b",
@@ -13714,7 +14528,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d04e58ad7dfd",
@@ -13746,7 +14562,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-22027555f109",
@@ -13778,7 +14596,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-6059c10be9fe",
@@ -13808,7 +14628,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d7daf728258c",
@@ -13843,7 +14665,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-45bf39c93ec4",
@@ -13874,7 +14698,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-76c868d606d5",
@@ -13904,7 +14730,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c507cac4af58",
@@ -13936,7 +14764,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0d510df29f97",
@@ -13966,7 +14796,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cc58f5bc1bab",
@@ -13996,7 +14828,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2f1cace97ff9",
@@ -14026,7 +14860,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-12fbc41fea7a",
@@ -14058,37 +14894,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-73ff50ee5a10",
-      "title": "Masaje ayurvédico auténtico con Aneesha",
-      "summary": "Sesión de masaje ayurvédico en la zona norte de Tenerife para buscar el bienestar.",
-      "category": "experiencias",
-      "tags": [],
-      "startDate": "2027-01-14",
-      "venue": "Calle Dinamarca, 3",
-      "city": "Puerto de la Cruz",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196256367%2F3018499007751%2F1%2Foriginal.20261021-074458?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fd1f934b7afe681e4c896dab86cb798d",
-      "ticketUrl": "https://www.eventbrite.es/e/entradas-masaje-ayurvedico-autentico-con-aneesha-en-tenerife-2003698971562",
-      "sources": [
-        {
-          "id": "eventbrite",
-          "name": "Eventbrite Tenerife",
-          "url": "https://www.eventbrite.es/e/entradas-masaje-ayurvedico-autentico-con-aneesha-en-tenerife-2003698971562"
-        }
-      ],
-      "hypeScore": 37,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c0a4b49c732f",
@@ -14118,7 +14926,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-54f1309a18bb",
@@ -14150,7 +14960,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-239185622329",
@@ -14180,7 +14992,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-be8f9bde4fab",
@@ -14210,7 +15024,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d368c03d8da1",
@@ -14244,7 +15060,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2576f8b88642",
@@ -14276,7 +15094,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fb08ee54ef2e",
@@ -14308,7 +15128,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-2c7c27e8e1f8",
@@ -14340,7 +15162,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f7c006a6b559",
@@ -14372,7 +15196,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-5957300eed97",
@@ -14404,7 +15230,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-045353465eab",
@@ -14436,7 +15264,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-216ff41c32b8",
@@ -14468,7 +15298,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-70a9165afa35",
@@ -14485,7 +15317,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196766618%2F42042213748%2F1%2Foriginal.20261028-132812?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=962c8b95eabc450458a6cef226bca6c3",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196766618%2F42042213748%2F1%2Foriginal.20261028-132812?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=766f3566515b40064e7fcde9fdd8e6d0",
       "ticketUrl": "https://www.eventbrite.es/e/entradas-made-of-canarias-vol-1-2004012762118",
       "sources": [
         {
@@ -14500,7 +15332,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0775165f9671",
@@ -14532,7 +15366,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f0ca32647c00",
@@ -14563,7 +15399,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0129c12eda34",
@@ -14596,37 +15434,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
-    },
-    {
-      "id": "tf-4cec56537484",
-      "title": "Otoño en Distrito Joven Santa Cruz",
-      "summary": "Actividades culturales y de ocio orientadas al público joven.",
-      "category": "cine-cultura",
-      "tags": [],
-      "startDate": "2026-12-18",
-      "venue": "Municipio de Santa Cruz",
-      "city": "Municipio de Santa Cruz",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/distrito-joven-santa-cruz-2026_0.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/otono-en-distrito-joven-santa-cruz-2026-tenerife-43840",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/otono-en-distrito-joven-santa-cruz-2026-tenerife-43840"
-        }
-      ],
-      "hypeScore": 34,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-54b1d4d4bbef",
@@ -14656,7 +15466,41 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-4cec56537484",
+      "title": "Otoño en Distrito Joven Santa Cruz",
+      "summary": "Actividades culturales y de ocio orientadas al público joven.",
+      "category": "cine-cultura",
+      "tags": [],
+      "startDate": "2026-12-18",
+      "venue": "Municipio de Santa Cruz",
+      "city": "Municipio de Santa Cruz",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/distrito-joven-santa-cruz-2026_0.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/otono-en-distrito-joven-santa-cruz-2026-tenerife-43840",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/otono-en-distrito-joven-santa-cruz-2026-tenerife-43840"
+        }
+      ],
+      "hypeScore": 34,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-cfe1350a423d",
@@ -14686,7 +15530,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bd40101a84a0",
@@ -14719,7 +15565,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b11d3d0a7715",
@@ -14749,7 +15597,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-aad550bfbf11",
@@ -14779,7 +15629,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0c32006dd5d3",
@@ -14794,7 +15646,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189782753%2F58818355423%2F1%2Foriginal.20260728-124333?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=260d29827273db38a47d75705b285a55",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189782753%2F58818355423%2F1%2Foriginal.20260728-124333?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d692941679597861ccf7447583453e36",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-tractate-middoth-by-m-r-james-tickets-1995677597416",
       "sources": [
         {
@@ -14809,7 +15661,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e683ada20d53",
@@ -14842,7 +15696,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f5b81a7acc9e",
@@ -14875,7 +15731,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-81ce60ab0924",
@@ -14908,7 +15766,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-063a4167ec47",
@@ -14938,7 +15798,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-0758d93c3f9f",
@@ -14968,7 +15830,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-34c69705f5bd",
@@ -15001,7 +15865,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c5411252d531",
@@ -15034,7 +15900,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-caebbfd1552b",
@@ -15067,7 +15935,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e6a1caec8b7a",
@@ -15082,7 +15952,7 @@
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193422808%2F1941367747473%2F1%2Foriginal.20260914-083035?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5bf6b387b1fb42e9c4f7c00baa459796",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193422808%2F1941367747473%2F1%2Foriginal.20260914-083035?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b57a31e7796ca824a3b505e16871c24b",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-history-folklore-of-cats-online-tickets-1999694704692",
       "sources": [
         {
@@ -15097,7 +15967,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-11b790f7e413",
@@ -15127,7 +15999,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7d02191c909d",
@@ -15160,7 +16034,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-f2a47580400d",
@@ -15190,7 +16066,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bb4ae8e221db",
@@ -15223,7 +16101,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d58e81fa9459",
@@ -15256,7 +16136,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-64b930364f11",
@@ -15289,7 +16171,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-e03c5f0556d8",
@@ -15322,7 +16206,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-390ad00ab7d0",
@@ -15355,7 +16241,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-7080a50cf93b",
@@ -15388,7 +16276,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c384f9eeb6a6",
@@ -15421,7 +16311,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bad50063b338",
@@ -15454,7 +16346,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-513c51b2459d",
@@ -15487,7 +16381,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-80e17fa4d36b",
@@ -15520,7 +16416,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-eca0da2cc1ff",
@@ -15553,7 +16451,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fc7f2ec940b6",
@@ -15586,7 +16486,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-94dac6d18931",
@@ -15619,7 +16521,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4428297a0f61",
@@ -15652,7 +16556,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-4e54cb418381",
@@ -15684,7 +16590,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d25890f9527e",
@@ -15716,7 +16624,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-58a112ca5a69",
@@ -15746,7 +16656,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-757a913ce920",
@@ -15776,7 +16688,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d3c0ecde82f1",
@@ -15806,7 +16720,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-799755d10786",
@@ -15836,7 +16752,9 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "aiCurated": true
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
     }
   ]
 }

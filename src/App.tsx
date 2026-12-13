@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
+  Check,
   Heart,
+  Link2,
   RotateCcw,
   Search,
 } from 'lucide-react';
@@ -13,6 +15,7 @@ import { EventModal } from './components/EventModal';
 import { FavoritesDrawer } from './components/FavoritesDrawer';
 
 type TimeFilter = 'all' | 'today' | 'weekend' | 'week' | 'month' | 'future';
+type PriceFilter = 'all' | 'free' | 'under15' | 'under30';
 type SortMode = 'hype' | 'date' | 'price';
 
 const ALL_CATEGORIES: EventCategory[] = [
@@ -41,27 +44,95 @@ const ZONE_OPTIONS: { id: 'all' | TenerifeZone; label: string }[] = [
   { id: 'sur', label: 'Sur' },
 ];
 
+const PRICE_OPTIONS: { id: PriceFilter; label: string }[] = [
+  { id: 'all', label: 'Cualquier precio' },
+  { id: 'free', label: 'Entrada libre' },
+  { id: 'under15', label: 'Hasta 15 €' },
+  { id: 'under30', label: 'Hasta 30 €' },
+];
+
 const PAGE_SIZE = 24;
 
+function readInitialUrlFilters() {
+  if (typeof window === 'undefined') {
+    return {
+      search: '',
+      category: 'all' as 'all' | EventCategory,
+      zone: 'all' as 'all' | TenerifeZone,
+      timeFilter: 'all' as TimeFilter,
+      priceFilter: 'all' as PriceFilter,
+      onlyRadar: false,
+      onlyAlerts: false,
+      sortBy: 'hype' as SortMode,
+      eventId: null as string | null,
+    };
+  }
+
+  const params = new URLSearchParams(window.location.search);
+  const rawCat = params.get('cat');
+  const rawZone = params.get('zona');
+  const rawTime = params.get('cuando');
+  const rawPrice = params.get('precio');
+  const rawSort = params.get('orden');
+
+  const category: 'all' | EventCategory =
+    rawCat && ALL_CATEGORIES.includes(rawCat as EventCategory) ? (rawCat as EventCategory) : 'all';
+  const zone: 'all' | TenerifeZone =
+    rawZone && ['area-metro', 'norte', 'sur', 'isla'].includes(rawZone) ? (rawZone as TenerifeZone) : 'all';
+  const timeFilter: TimeFilter =
+    rawTime && ['today', 'weekend', 'week', 'month', 'future'].includes(rawTime)
+      ? (rawTime as TimeFilter)
+      : 'all';
+  const priceFilter: PriceFilter =
+    rawPrice && ['free', 'under15', 'under30'].includes(rawPrice)
+      ? (rawPrice as PriceFilter)
+      : params.get('gratis') === '1'
+      ? 'free'
+      : 'all';
+  const sortBy: SortMode =
+    rawSort && ['hype', 'date', 'price'].includes(rawSort)
+      ? (rawSort as SortMode)
+      : timeFilter === 'today' || timeFilter === 'weekend' || timeFilter === 'week'
+      ? 'date'
+      : 'hype';
+
+  return {
+    search: params.get('q') || '',
+    category,
+    zone,
+    timeFilter,
+    priceFilter,
+    onlyRadar: params.get('radar') === '1',
+    onlyAlerts: params.get('alertas') === '1',
+    sortBy,
+    eventId: params.get('evento'),
+  };
+}
+
 export function App() {
+  const initial = useMemo(() => readInitialUrlFilters(), []);
+
   const [payload, setPayload] = useState<EventsPayload | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  // Filtros
-  const [search, setSearch] = useState('');
-  const [category, setCategory] = useState<'all' | EventCategory>('all');
-  const [zone, setZone] = useState<'all' | TenerifeZone>('all');
-  const [timeFilter, setTimeFilter] = useState<TimeFilter>('all');
-  const [onlyRadar, setOnlyRadar] = useState(false);
-  const [onlyFree, setOnlyFree] = useState(false);
-  const [sortBy, setSortBy] = useState<SortMode>('hype');
+  // Filtros sincronizados con la URL
+  const [search, setSearch] = useState(initial.search);
+  const [category, setCategory] = useState<'all' | EventCategory>(initial.category);
+  const [zone, setZone] = useState<'all' | TenerifeZone>(initial.zone);
+  const [timeFilter, setTimeFilter] = useState<TimeFilter>(initial.timeFilter);
+  const [priceFilter, setPriceFilter] = useState<PriceFilter>(initial.priceFilter);
+  const [onlyRadar, setOnlyRadar] = useState(initial.onlyRadar);
+  const [onlyAlerts, setOnlyAlerts] = useState(initial.onlyAlerts);
+  const [sortBy, setSortBy] = useState<SortMode>(initial.sortBy);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   // Modales / Feedback
   const [selectedEvent, setSelectedEvent] = useState<TenerifeEvent | null>(null);
+  const [pendingEventId, setPendingEventId] = useState<string | null>(initial.eventId);
   const [favoritesOpen, setFavoritesOpen] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
+  const [copiedSearchUrl, setCopiedSearchUrl] = useState(false);
 
   const { favoriteIds, toggleFavorite, clearFavorites, isFavorite } = useFavorites();
 
@@ -81,9 +152,45 @@ export function App() {
       });
   }, []);
 
+  // Auto-ocultar en el navegador cualquier plan cuya fecha ya haya pasado (incluso antes del cron diario)
+  const allEvents = useMemo(() => {
+    const raw = payload?.events || [];
+    return raw.filter((ev) => {
+      const effectiveEnd = ev.endDate && ev.endDate >= ev.startDate ? ev.endDate : ev.startDate;
+      return getDaysFromToday(effectiveEnd) >= 0;
+    });
+  }, [payload]);
+
+  // Abrir automáticamente la ficha si el usuario llegó mediante un enlace compartible ?evento=ID
+  useEffect(() => {
+    if (!pendingEventId || allEvents.length === 0) return;
+    const found = allEvents.find((e) => e.id === pendingEventId);
+    if (found) setSelectedEvent(found);
+    setPendingEventId(null);
+  }, [pendingEventId, allEvents]);
+
+  // Sincronizar filtros activos y evento abierto con la barra de direcciones (enlaces compartibles)
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const params = new URLSearchParams();
+    if (search.trim()) params.set('q', search.trim());
+    if (category !== 'all') params.set('cat', category);
+    if (zone !== 'all') params.set('zona', zone);
+    if (timeFilter !== 'all') params.set('cuando', timeFilter);
+    if (priceFilter !== 'all') params.set('precio', priceFilter);
+    if (onlyRadar) params.set('radar', '1');
+    if (onlyAlerts) params.set('alertas', '1');
+    if (sortBy !== 'hype') params.set('orden', sortBy);
+    if (selectedEvent) params.set('evento', selectedEvent.id);
+
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', nextUrl);
+  }, [search, category, zone, timeFilter, priceFilter, onlyRadar, onlyAlerts, sortBy, selectedEvent]);
+
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
-  }, [search, category, zone, timeFilter, onlyRadar, onlyFree, sortBy]);
+  }, [search, category, zone, timeFilter, priceFilter, onlyRadar, onlyAlerts, sortBy]);
 
   const handleTimeFilterChange = (next: TimeFilter) => {
     setTimeFilter(next);
@@ -99,14 +206,17 @@ export function App() {
     window.setTimeout(() => setToast(null), 2400);
   };
 
-  // Auto-ocultar en el navegador cualquier plan cuya fecha ya haya pasado (incluso antes del cron diario)
-  const allEvents = useMemo(() => {
-    const raw = payload?.events || [];
-    return raw.filter((ev) => {
-      const effectiveEnd = ev.endDate && ev.endDate >= ev.startDate ? ev.endDate : ev.startDate;
-      return getDaysFromToday(effectiveEnd) >= 0;
-    });
-  }, [payload]);
+  const handleCopySearchUrl = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setCopiedSearchUrl(true);
+      setToast('Enlace de esta selección copiado.');
+      setTimeout(() => {
+        setCopiedSearchUrl(false);
+        setToast(null);
+      }, 2200);
+    } catch {}
+  };
 
   const futureRadarEvents = useMemo(
     () =>
@@ -125,7 +235,13 @@ export function App() {
     return counts;
   }, [allEvents]);
 
-  const freeCount = useMemo(() => allEvents.filter((e) => e.isFree).length, [allEvents]);
+  const alertsCount = useMemo(
+    () =>
+      allEvents.filter(
+        (e) => Boolean(e.isNew || (e.isLastTickets && !e.isSoldOut) || e.priceDropFrom || e.hasNewDate)
+      ).length,
+    [allEvents]
+  );
 
   const filteredEvents = useMemo(() => {
     const q = search
@@ -138,7 +254,17 @@ export function App() {
       if (category !== 'all' && ev.category !== category) return false;
       if (zone !== 'all' && ev.zone !== zone) return false;
       if (onlyRadar && !ev.isFutureRadar) return false;
-      if (onlyFree && !ev.isFree) return false;
+      if (onlyAlerts && !(ev.isNew || (ev.isLastTickets && !ev.isSoldOut) || ev.priceDropFrom || ev.hasNewDate)) {
+        return false;
+      }
+
+      if (priceFilter === 'free' && !ev.isFree) return false;
+      if (priceFilter === 'under15') {
+        if (!ev.isFree && (ev.priceMin === null || ev.priceMin > 15)) return false;
+      }
+      if (priceFilter === 'under30') {
+        if (!ev.isFree && (ev.priceMin === null || ev.priceMin > 30)) return false;
+      }
 
       if (timeFilter !== 'all') {
         const diff = getDaysFromToday(ev.startDate);
@@ -179,7 +305,7 @@ export function App() {
     });
 
     return list;
-  }, [allEvents, search, category, zone, timeFilter, onlyRadar, onlyFree, sortBy]);
+  }, [allEvents, search, category, zone, timeFilter, priceFilter, onlyRadar, onlyAlerts, sortBy]);
 
   const favoriteEvents = useMemo(
     () => allEvents.filter((ev) => favoriteIds.includes(ev.id)),
@@ -191,16 +317,18 @@ export function App() {
     category !== 'all' ||
     zone !== 'all' ||
     timeFilter !== 'all' ||
+    priceFilter !== 'all' ||
     onlyRadar ||
-    onlyFree;
+    onlyAlerts;
 
   const resetFilters = () => {
     setSearch('');
     setCategory('all');
     setZone('all');
     setTimeFilter('all');
+    setPriceFilter('all');
     setOnlyRadar(false);
-    setOnlyFree(false);
+    setOnlyAlerts(false);
     setSortBy('hype');
   };
 
@@ -418,7 +546,11 @@ export function App() {
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-6">
                 <div>
                   <h2 id="agenda-heading" className="font-display text-2xl sm:text-3xl font-bold text-[#161614]">
-                    {onlyRadar ? 'Antes de que se agoten' : 'Todos los planes'}
+                    {onlyRadar
+                      ? 'Antes de que se agoten'
+                      : onlyAlerts
+                      ? 'Novedades y últimas entradas'
+                      : 'Todos los planes'}
                   </h2>
                 </div>
 
@@ -475,7 +607,7 @@ export function App() {
                 })}
               </div>
 
-              {/* Controles secundarios */}
+              {/* Controles secundarios: fecha, zona, presupuesto, alertas y compartir enlace */}
               <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap items-center gap-2.5">
                   <select
@@ -504,6 +636,19 @@ export function App() {
                     ))}
                   </select>
 
+                  <select
+                    value={priceFilter}
+                    onChange={(e) => setPriceFilter(e.target.value as PriceFilter)}
+                    aria-label="Filtrar por presupuesto"
+                    className="border border-[#161614]/25 bg-[#FAF8F3] px-3 py-2 text-xs font-semibold text-[#161614]"
+                  >
+                    {PRICE_OPTIONS.map((p) => (
+                      <option key={p.id} value={p.id}>
+                        {p.label}
+                      </option>
+                    ))}
+                  </select>
+
                   <button
                     type="button"
                     aria-pressed={onlyRadar}
@@ -517,28 +662,41 @@ export function App() {
                     Antes de que se agoten
                   </button>
 
-                  <button
-                    type="button"
-                    aria-pressed={onlyFree}
-                    onClick={() => setOnlyFree((v) => !v)}
-                    className={`border px-3 py-2 text-xs font-semibold transition-colors ${
-                      onlyFree
-                        ? 'border-[#161614] bg-[#1738B5] text-[#F5F2EA]'
-                        : 'border-[#161614]/25 bg-[#FAF8F3] text-[#161614] hover:border-[#161614]'
-                    }`}
-                  >
-                    Entrada libre ({freeCount})
-                  </button>
-
-                  {hasActiveFilters && (
+                  {alertsCount > 0 && (
                     <button
                       type="button"
-                      onClick={resetFilters}
-                      className="inline-flex items-center gap-1 px-2 py-2 text-xs font-semibold text-[#52504A] hover:text-[#161614] underline underline-offset-4"
+                      aria-pressed={onlyAlerts}
+                      onClick={() => setOnlyAlerts((v) => !v)}
+                      className={`border px-3 py-2 text-xs font-semibold transition-colors ${
+                        onlyAlerts
+                          ? 'border-[#161614] bg-rose-600 text-white'
+                          : 'border-[#161614]/25 bg-[#FAF8F3] text-[#161614] hover:border-[#161614]'
+                      }`}
                     >
-                      <RotateCcw className="h-3.5 w-3.5" />
-                      Limpiar filtros
+                      Últimas entradas / Novedades ({alertsCount})
                     </button>
+                  )}
+
+                  {hasActiveFilters && (
+                    <>
+                      <button
+                        type="button"
+                        onClick={handleCopySearchUrl}
+                        className="inline-flex items-center gap-1 border border-[#161614]/25 bg-[#FAF8F3] px-2.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#1738B5] hover:text-[#1738B5]"
+                      >
+                        {copiedSearchUrl ? <Check className="h-3.5 w-3.5" /> : <Link2 className="h-3.5 w-3.5" />}
+                        {copiedSearchUrl ? 'Copiado' : 'Compartir filtro'}
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={resetFilters}
+                        className="inline-flex items-center gap-1 px-2 py-2 text-xs font-semibold text-[#52504A] hover:text-[#161614] underline underline-offset-4"
+                      >
+                        <RotateCcw className="h-3.5 w-3.5" />
+                        Limpiar
+                      </button>
+                    </>
                   )}
                 </div>
 

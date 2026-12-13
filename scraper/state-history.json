@@ -1,0 +1,3637 @@
+{
+  "initializedAt": "2026-12-13",
+  "events": {
+    "tf-63ce837978a7": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b46e11a328c6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ba7d47640d40": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 25,
+      "wasSoldOut": false,
+      "wasLastTickets": true,
+      "datesCount": 1
+    },
+    "tf-de8da5b63e17": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-04118c0ad36d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-2051363ebab7": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 54,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-169e9178db36": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 60,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-511cf04d4f34": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-54dd28efee98": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f5fc8980513c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 57,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1170651ad9a6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cff2e37a9d6a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-8e5150217fe6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": true,
+      "datesCount": 1
+    },
+    "tf-b4eeb7305ed2": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-dbe1137785c8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 6,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-855deb3053ec": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-81551e1d6ee5": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 22,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b60f4834f687": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 72,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5e34ea5c17d9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 37,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-27fe66614772": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0aae3468d029": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6784a385078e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-57fac5cf55ae": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 22,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0455b6195c7b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 10,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-575725d01020": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ce1acc0ecf38": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3e492c1940b1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-8fed64586480": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 24,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ccdc94336313": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ccc84c0c4018": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 10,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-665526b64c2d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3e340f7ce401": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0fcb627b3557": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 30,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-373cf5e8dab4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b3f58421f0dd": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e9afad55dee1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-45cd1b9b7127": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c3238f68a626": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4d1b2df5aa76": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-130c2ee9559a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 20,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e77309bd5d0f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5c1bcd2ad64e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 14,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-16c5bcddcfb1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 22,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b02752257bb2": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fa53f74614a3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e0f59719aacb": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-77435952f952": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-8fbe0996bcf4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 36,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-595af6abd198": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-aa2fcb907797": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 24,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-587345173ef9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0d95f0a98a61": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 27,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-67cef482b57d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-680fc0424efc": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 14,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7fde0b1e5276": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f66c78885be9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 12,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-8225685057db": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-361593c8ae4b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-087a90d4ea4c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-63a33a37619d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a4dcf1805a00": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6ff8b8c48a05": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-35aaa5f46522": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4eb6db35d9de": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-34fbe2f21dce": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3b17dd112577": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3544fd6d1a95": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-794eaaebebb3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-83d83434b6b2": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ce422f2a7bed": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-76292e45b5d4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 25,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cb707dc75000": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 2,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c9156ae107fc": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-14c7906e080c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ff73cd57ede4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cbde042c8ea0": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-29acd2d0f8f7": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1d7f1e1d58c3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-67e33924adc8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 25,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-20e69f41443f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c9fa75c31cd4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-528b611ddbd6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 29.5,
+      "wasSoldOut": false,
+      "wasLastTickets": true,
+      "datesCount": 1
+    },
+    "tf-b51039882a4d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ebabf3167539": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1f5584382b81": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4e315f81445b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7be77f668af6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cec142124f40": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-63bf940094ab": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-668851b50f71": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ceffb3279094": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 35.5,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-07d3053461a3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c07f4f597841": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 16,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-16d6b7c25143": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 18,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c0ea6d8e2515": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ce2b94014e43": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-294a063c9f64": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cdbfa577e6e3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a27a3b5b8708": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c3676dcc2684": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5906e1f5dd6d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 30,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-73cdfdc7e978": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3df124565cb4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b943b4304ea6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0dc492494e93": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1ca60c2214d9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ff6eea60c4ff": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c50c37b4387c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 30,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-feeba8c1161d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 51,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9f84810b1cc8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-101a29786b18": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e52f51c8b2db": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f5dd70f0bc11": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b671c6373b33": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 5,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c445c0981591": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 20,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5633a25b1788": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-603f1b45b03e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-079f0adb7916": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-83afdff5512e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-10c1b5de8a7d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 20,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-772d672ce27e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f36b151e02e0": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 20,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cdcfb3bb4b44": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ab2c45624434": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-490a0c92fd93": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0100a4c27d0a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9b3d17988187": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5dd6f1c4527c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d09c43524f9f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-867d03d239ef": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-777830486038": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-386d8648f843": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-880cd3964b1c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0c92f20bd219": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 108,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0f245be8a1a3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fc51de5fbf81": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a480f74723d8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-76c9723fe9ab": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-96c61acd3fca": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a7f12aec7717": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 12,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ce3aee69fa02": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-2c7daf71d57d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1f5eb1a11644": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-65400917f6bb": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0e7ff2bb0d36": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ec684305f725": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b21b14917abd": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f3b96caf37c1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c4c29fff6547": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f33b59afaefc": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4af85362ebd2": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bd9148633a4d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-076ffdcdb0f6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d4b6fb37969f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-2ca9d6980c0d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-00d777ff3f37": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-8041508a0625": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6608066e9bbf": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4e30ceef8b95": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5e35f41bf492": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 1,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7c30a5f02869": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 20,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9458b25d6450": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-32eb61270e5e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cfb006609b01": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 18,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1945ac125a2b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5a0a71b1d492": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-460ee60da277": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-91ba72f91152": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c18670f9602b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-19ff8dbacc30": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-38e129db3e31": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d543d8dcea61": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d5245ccdb5f1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6c0184f8c5b1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-55cf15b4f24d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c86a358638a8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-223098eb0768": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f6715db048ee": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fdf307108fd5": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bb5caa609325": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a76ef54d73b6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1fd924810579": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e32d6f993695": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-274f74773669": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-936dd7ce1015": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d0b0a0653e8a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-60e92d8cb1ae": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5b7b76b1b475": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-61c7b846b11c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b31afd4558c2": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b99d71fdf6ab": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5a091359e3ce": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-460d6be73f49": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d7cd46468c2c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d0080ea967b4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c8c71786a270": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0c90d3680bc6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e84e983ee243": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bb392442ea47": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-defc4f88942b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 8,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-23db5f109567": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d63255b3b2b8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-640fb2bdf3a7": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6591de81c2ab": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-237ce43cda71": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e23fce0bde7f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-474fe9081ca7": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 11,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3858e193ed27": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c63fb9cdb299": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5ef1d8e42cc4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-314b1ce58beb": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a78fd2ceebbd": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0528635fc76f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-36cd5dae5fbe": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-66f38c3ccaac": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-8fb33d1893c4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9a2b56056adf": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f4f5ae0f6b7a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-abeec3ab0cde": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1ea65e48d2e3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d2eff4685cc1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1fb9237c584b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-116065b9de84": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bde61c1bfb29": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cc6182dba601": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bd3728694096": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-abcf2c6077a7": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e714d9be148e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6a2ce0ee3975": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-aff002dcf7dc": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f46b34e363d7": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-df351a561b2d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c4603da33b29": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c2759b5b11e9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-67f9c6b20c05": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3b89f3a0d383": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9f410f112d68": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d08500ad8230": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-30494263113f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-eabfc5c63509": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 0,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f29d8df27a08": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3b75fbaea44e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bb095edeedf1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-76d2c0dc759c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d4dc090ac410": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0b605c0bf1ad": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3320621da139": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4d3a2cdbb6c1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-afe17a5a4274": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-18ab435dbd0d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fe156612fe33": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7d4d6b3e28f4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6e2d9c8c7d46": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7a5ad3301ef2": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0d120c4f671b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9cec21ac8e0f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-398220b91fb3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4279bc460f36": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7045394c1073": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9ab09a0609f0": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4a2457269a87": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-367533bdaf67": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1e99a25c0a80": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-56db0aa10a34": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bdf597bb9096": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-be13ce34b7eb": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-502d5242221e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4da0ee7933e3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 0,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-adb8a4e38477": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 5,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9b7b327b0881": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6c2c62a6d51e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7cd5f9725769": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3b848f627222": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e2df9ac18485": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-02139a002acb": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0c8d84b5bbd3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-877db05f2366": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 12,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4527c5213ba9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-36ae5a2fb1ee": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d66534807a89": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-eb0857e5bf91": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b54a7ca0f7be": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-2bed4ec7708c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 5,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-2374057d0d54": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1d64498ab44d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fe662b0c26f8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4971797b67fa": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-688a1bd2b229": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a95de5ec9734": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0e66ec012a6f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-24b7e1d74a1b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1cfb9f30f695": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-2ec868e38380": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c39fd489f996": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ca55adc7850a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1e4345e34435": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-245eaec8babe": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f982b5fec81b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d7b1a95b6249": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fd1ce76d25e9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-732b45338d88": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c8b07c4bef75": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d60d3cd1389e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6f82fb754d78": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-596facf7c396": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-421f2cba3e13": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a5c5fc11c958": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e065e726bafb": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ec051a530f2b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ae5ee05b1ca0": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-723a0f887fd8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5a44114889eb": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-219df4d9d630": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-dce1730c10c4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b3b6ae9c7520": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f04e3e2ea9e8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 4,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-74b00303c1b6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5e0011326c7d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b03c451bd7d1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-eed01b97d0c3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b9cfe9880d96": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4c78261f389f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-73ba6913393f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-677df4215e3c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1e0896e1a037": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1fe4d398a485": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-baac159ae3be": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1bc4d7d9f714": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7b9fb3a1a0f5": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-69d3ab7a37e8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c29d7a73c372": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-61bbe95e5209": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1f29977573ab": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7c8c1f935d13": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b4d7e9fbcf2f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-833a73a83a4f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4e3bf5861526": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ba070001399c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-421bd6a10e5f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-daa982276cf4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fceec8e30027": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-b29aa9aa2b0c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-73c41b987917": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-66c2a18fea8c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9a5bed45c574": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-575dfb5cd1f3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-44212c200f0f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-69a62d80c3be": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-65ba260a5c2e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ac26f2ed4bda": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-67ef7092c75f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 4,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a473ccd3e4a3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-063e1b8bb550": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-704c19da5c8f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-da772646f5c1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-891f627f0f7e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ae6b6fcd49be": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 4,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d418c1403fa4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fc9137389eb7": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-ee367322ea99": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0c05d01f4ba3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 4,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-210d6b80e23e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 4,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-abbb06610caf": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 4,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0ac4b0392ce1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 4,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-be5e49ef5947": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 15,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d8393f41a05a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 4,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7e9aa1660976": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-77615fda68f9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e7c67f7a83ba": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a3d89885d382": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a862b0b85961": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6304b7253765": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fd5a134af0c1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-3625c6917c0e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5bc0b2330b55": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-a97d2b19c323": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c60269998aa0": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-79e33d9c7e32": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-1c42aae1943a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-25ca68221a33": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-73ff50ee5a10": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6726bc081cc4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5bb52ebb46fe": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cc90baea3cbc": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0a7eeb90cb88": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-9576eb0e3205": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-06a292ef3ef1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f33007518a3b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d04e58ad7dfd": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-22027555f109": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-6059c10be9fe": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d7daf728258c": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-45bf39c93ec4": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-76c868d606d5": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c507cac4af58": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0d510df29f97": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cc58f5bc1bab": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-2f1cace97ff9": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-12fbc41fea7a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": 0,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-c0a4b49c732f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-54f1309a18bb": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-239185622329": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-be8f9bde4fab": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d368c03d8da1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-2576f8b88642": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-fb08ee54ef2e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-2c7c27e8e1f8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f7c006a6b559": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-5957300eed97": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-045353465eab": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-216ff41c32b8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-70a9165afa35": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0775165f9671": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-f0ca32647c00": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0129c12eda34": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-54b1d4d4bbef": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-4cec56537484": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-cfe1350a423d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bd40101a84a0": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-b11d3d0a7715": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-aad550bfbf11": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0c32006dd5d3": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-e683ada20d53": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-f5b81a7acc9e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-81ce60ab0924": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-063a4167ec47": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-0758d93c3f9f": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-34c69705f5bd": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-c5411252d531": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-caebbfd1552b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-e6a1caec8b7a": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-11b790f7e413": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-7d02191c909d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-f2a47580400d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-bb4ae8e221db": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-d58e81fa9459": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-64b930364f11": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-e03c5f0556d8": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-390ad00ab7d0": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-7080a50cf93b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-c384f9eeb6a6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-bad50063b338": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-513c51b2459d": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-80e17fa4d36b": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-eca0da2cc1ff": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-fc7f2ec940b6": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-94dac6d18931": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-4428297a0f61": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 24
+    },
+    "tf-4e54cb418381": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d25890f9527e": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-58a112ca5a69": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-757a913ce920": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-d3c0ecde82f1": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    },
+    "tf-799755d10786": {
+      "firstSeenAt": "2000-01-01",
+      "lastSeenAt": "2026-12-13",
+      "lastPrice": null,
+      "wasSoldOut": false,
+      "wasLastTickets": false,
+      "datesCount": 1
+    }
+  }
+}

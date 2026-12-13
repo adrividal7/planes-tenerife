@@ -47,18 +47,21 @@ export const EventModal: React.FC<EventModalProps> = ({
   };
 
   const handleShare = async () => {
+    const shareUrl = `${window.location.origin}/?evento=${encodeURIComponent(event.id)}`;
     const shareData = {
       title: `${event.title} · Planes Tenerife`,
       text: `${event.title} (${formatFullDate(event.startDate)}) en ${event.venue}`,
-      url: event.ticketUrl,
+      url: shareUrl,
     };
     if (navigator.share) {
       try {
         await navigator.share(shareData);
+        return;
       } catch {}
-    } else if (navigator.clipboard) {
-      await navigator.clipboard.writeText(`${shareData.text} — ${shareData.url}`);
-      showNotice('Enlace copiado al portapapeles.');
+    }
+    if (navigator.clipboard) {
+      await navigator.clipboard.writeText(shareUrl);
+      showNotice('Enlace compartible copiado al portapapeles.');
     }
   };
 
@@ -90,9 +93,34 @@ export const EventModal: React.FC<EventModalProps> = ({
             <span>
               {cat.discipline} / {dateObj.year}
             </span>
-            {event.isFutureRadar && (
+            {event.isSoldOut && (
+              <span className="bg-[#161614] px-2 py-0.5 text-[11px] font-bold text-[#F5F2EA]">
+                Agotado
+              </span>
+            )}
+            {!event.isSoldOut && event.isLastTickets && (
+              <span className="bg-rose-600 px-2 py-0.5 text-[11px] font-bold text-white">
+                Últimas entradas
+              </span>
+            )}
+            {event.priceDropFrom && (
+              <span className="bg-[#1738B5] px-2 py-0.5 text-[11px] font-bold text-[#F5F2EA]">
+                Baja desde {event.priceDropFrom}€
+              </span>
+            )}
+            {event.hasNewDate && (
+              <span className="border border-[#161614] bg-[#F5F2EA] px-2 py-0.5 text-[11px] font-bold text-[#161614]">
+                Nueva fecha
+              </span>
+            )}
+            {event.isNew && (
+              <span className="border border-[#161614] bg-[#C6F806] px-2 py-0.5 text-[11px] font-bold text-[#161614]">
+                Recién anunciado
+              </span>
+            )}
+            {event.isFutureRadar && !event.isLastTickets && !event.isSoldOut && (
               <span className="bg-[#C6F806] px-2 py-0.5 text-[11px] font-bold text-[#161614]">
-                Radar Futuro · {countdown}
+                {countdown}
               </span>
             )}
           </div>

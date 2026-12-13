@@ -49,6 +49,11 @@ export interface TenerifeEvent {
   isSoldOut?: boolean;
   isLastTickets?: boolean;
   aiCurated?: boolean;
+  firstSeenAt?: string;
+  isNew?: boolean;
+  priceDropFrom?: number;
+  hasNewDate?: boolean;
+  alerts?: string[];
 }
 
 export interface EditorialPick {

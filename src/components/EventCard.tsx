@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, CalendarPlus, Check, Heart } from 'lucide-react';
+import { ArrowUpRight, CalendarPlus, Check, Heart, Share2 } from 'lucide-react';
 import { TenerifeEvent } from '../types';
 import {
   CATEGORY_META,
@@ -25,6 +25,7 @@ export const EventCard: React.FC<EventCardProps> = ({
   const [imgError, setImgError] = useState(false);
   const [calMenuOpen, setCalMenuOpen] = useState(false);
   const [icsDone, setIcsDone] = useState(false);
+  const [copiedLink, setCopiedLink] = useState(false);
 
   const cat = CATEGORY_META[event.category];
   const dateObj = formatCardDate(event.startDate);
@@ -36,6 +37,25 @@ export const EventCard: React.FC<EventCardProps> = ({
     setCalMenuOpen(false);
     setIcsDone(true);
     setTimeout(() => setIcsDone(false), 2200);
+  };
+
+  const handleShareDirect = async () => {
+    const shareUrl = `${window.location.origin}/?evento=${encodeURIComponent(event.id)}`;
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: `${event.title} · Planes Tenerife`,
+          text: `${event.title} (${dateObj.day} ${dateObj.month}) en ${event.venue}`,
+          url: shareUrl,
+        });
+        return;
+      } catch {}
+    }
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      setCopiedLink(true);
+      setTimeout(() => setCopiedLink(false), 2000);
+    } catch {}
   };
 
   return (
@@ -71,12 +91,28 @@ export const EventCard: React.FC<EventCardProps> = ({
           <span className="font-semibold text-[#161614]">
             {cat.discipline} / {dateObj.year}
           </span>
-          <div className="flex items-center gap-1.5">
-            {event.isFutureRadar && (
-              <span className="bg-[#C6F806] px-1.5 py-0.5 text-[10.5px] font-bold text-[#161614]">
-                Radar · {countdown}
+          <div className="flex flex-wrap items-center gap-1.5">
+            {event.isSoldOut ? (
+              <span className="bg-[#161614] px-1.5 py-0.5 text-[10.5px] font-bold text-[#F5F2EA]">
+                Agotado
               </span>
-            )}
+            ) : event.isLastTickets ? (
+              <span className="bg-rose-600 px-1.5 py-0.5 text-[10.5px] font-bold text-white">
+                Últimas entradas
+              </span>
+            ) : event.priceDropFrom ? (
+              <span className="bg-[#1738B5] px-1.5 py-0.5 text-[10.5px] font-bold text-[#F5F2EA]">
+                Baja de {event.priceDropFrom}€
+              </span>
+            ) : event.isNew ? (
+              <span className="border border-[#161614] bg-[#FAF8F3] px-1.5 py-0.5 text-[10.5px] font-bold text-[#161614]">
+                Nuevo
+              </span>
+            ) : event.isFutureRadar ? (
+              <span className="bg-[#C6F806] px-1.5 py-0.5 text-[10.5px] font-bold text-[#161614]">
+                {countdown}
+              </span>
+            ) : null}
             <span className="font-medium text-[#161614]">
               {dateObj.day} {dateObj.month}
               {endObj ? ` – ${endObj.day} ${endObj.month}` : ''}
@@ -131,6 +167,16 @@ export const EventCard: React.FC<EventCardProps> = ({
             </a>
 
             <div className="flex items-center gap-1.5 relative">
+              <button
+                type="button"
+                onClick={handleShareDirect}
+                aria-label={`Compartir enlace de ${event.title}`}
+                title="Copiar enlace compartible"
+                className="inline-flex h-8 w-8 items-center justify-center border border-[#161614]/20 bg-transparent text-[#161614] hover:border-[#161614] transition-colors"
+              >
+                {copiedLink ? <Check className="h-3.5 w-3.5 text-[#1738B5]" /> : <Share2 className="h-3.5 w-3.5" />}
+              </button>
+
               <button
                 type="button"
                 onClick={() => onToggleFavorite(event.id)}

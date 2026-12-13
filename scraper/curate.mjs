@@ -1,6 +1,7 @@
 import crypto from 'crypto';
 import { cleanText, daysBetween, hasExplicitOutsideTenerife, normalizeForCompare, todayIso } from './utils.mjs';
 import { runAICuration } from './ai.mjs';
+import { applyStateTracking } from './state.mjs';
 
 const ICONIC_VENUES = [
   'auditorio de tenerife',
@@ -361,7 +362,10 @@ export async function curateEvents(rawEvents) {
   });
 
   // 4. Enriquecimiento incremental con Gemini API (si hay GEMINI_API_KEY) + caché
-  const { events: finalEvents, editorial, aiStats } = await runAICuration(curated);
+  const { events: aiEvents, editorial, aiStats } = await runAICuration(curated);
+
+  // 5. Seguimiento de cambios entre días (recién anunciados, últimas entradas, bajadas de precio, agotado)
+  const finalEvents = applyStateTracking(aiEvents);
 
   return { events: finalEvents, editorial, aiStats };
 }
