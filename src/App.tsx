@@ -5,16 +5,23 @@ import {
   Link2,
   RotateCcw,
   Search,
+  X,
 } from 'lucide-react';
 import { EventCategory, EventsPayload, TenerifeEvent, TenerifeZone } from './types';
-import { CATEGORY_META, getDaysFromToday, isThisWeekend, isToday } from './utils/format';
+import {
+  CATEGORY_META,
+  TimeWindowId,
+  getDaysFromToday,
+  getThisWeekendOffsets,
+  matchesTimeWindow,
+} from './utils/format';
 import { useFavorites } from './hooks/useFavorites';
 import { EventCard } from './components/EventCard';
 import { FutureRadarSection } from './components/FutureRadarSection';
 import { EventModal } from './components/EventModal';
 import { FavoritesDrawer } from './components/FavoritesDrawer';
 
-type TimeFilter = 'all' | 'today' | 'weekend' | 'week' | 'month' | 'future';
+type TimeFilter = TimeWindowId;
 type PriceFilter = 'all' | 'free' | 'under15' | 'under30';
 type SortMode = 'hype' | 'date' | 'price';
 
@@ -31,11 +38,14 @@ const ALL_CATEGORIES: EventCategory[] = [
 const TIME_OPTIONS: { id: TimeFilter; label: string }[] = [
   { id: 'all', label: 'Todas las fechas' },
   { id: 'today', label: 'Hoy' },
+  { id: 'tomorrow', label: 'Mañana' },
   { id: 'weekend', label: 'Este finde' },
   { id: 'week', label: 'Próximos 7 días' },
   { id: 'month', label: 'Este mes' },
   { id: 'future', label: 'Futuro (+14 días)' },
 ];
+
+const NEAR_TIME_FILTERS = new Set<TimeFilter>(['today', 'tomorrow', 'weekend', 'week']);
 
 const ZONE_OPTIONS: { id: 'all' | TenerifeZone; label: string }[] = [
   { id: 'all', label: 'Toda Tenerife' },
@@ -80,7 +90,7 @@ function readInitialUrlFilters() {
   const zone: 'all' | TenerifeZone =
     rawZone && ['area-metro', 'norte', 'sur', 'isla'].includes(rawZone) ? (rawZone as TenerifeZone) : 'all';
   const timeFilter: TimeFilter =
-    rawTime && ['today', 'weekend', 'week', 'month', 'future'].includes(rawTime)
+    rawTime && ['today', 'tomorrow', 'weekend', 'week', 'month', 'future'].includes(rawTime)
       ? (rawTime as TimeFilter)
       : 'all';
   const priceFilter: PriceFilter =
@@ -89,10 +99,21 @@ function readInitialUrlFilters() {
       : params.get('gratis') === '1'
       ? 'free'
       : 'all';
+
+  // Evitar estados contradictorios incluso si vienen de una URL externa
+  let onlyRadar = params.get('radar') === '1';
+  let onlyAlerts = params.get('alertas') === '1';
+  if (NEAR_TIME_FILTERS.has(timeFilter) && onlyRadar) {
+    onlyRadar = false;
+  }
+  if (onlyRadar && onlyAlerts) {
+    onlyAlerts = false;
+  }
+
   const sortBy: SortMode =
     rawSort && ['hype', 'date', 'price'].includes(rawSort)
       ? (rawSort as SortMode)
-      : timeFilter === 'today' || timeFilter === 'weekend' || timeFilter === 'week'
+      : NEAR_TIME_FILTERS.has(timeFilter)
       ? 'date'
       : 'hype';
 
@@ -102,11 +123,15 @@ function readInitialUrlFilters() {
     zone,
     timeFilter,
     priceFilter,
-    onlyRadar: params.get('radar') === '1',
-    onlyAlerts: params.get('alertas') === '1',
+    onlyRadar,
+    onlyAlerts,
     sortBy,
     eventId: params.get('evento'),
   };
+}
+
+function isAlertEvent(ev: TenerifeEvent): boolean {
+  return Boolean(ev.isNew || (ev.isLastTickets && !ev.isSoldOut) || ev.priceDropFrom || ev.hasNewDate);
 }
 
 export function App() {
@@ -152,7 +177,7 @@ export function App() {
       });
   }, []);
 
-  // Auto-ocultar en el navegador cualquier plan cuya fecha ya haya pasado (incluso antes del cron diario)
+  // Auto-ocultar en el navegador cualquier plan cuya fecha ya haya pasado
   const allEvents = useMemo(() => {
     const raw = payload?.events || [];
     return raw.filter((ev) => {
@@ -169,7 +194,7 @@ export function App() {
     setPendingEventId(null);
   }, [pendingEventId, allEvents]);
 
-  // Sincronizar filtros activos y evento abierto con la barra de direcciones (enlaces compartibles)
+  // Sincronizar filtros activos y evento abierto con la barra de direcciones
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const params = new URLSearchParams();
@@ -192,10 +217,38 @@ export function App() {
     setVisibleCount(PAGE_SIZE);
   }, [search, category, zone, timeFilter, priceFilter, onlyRadar, onlyAlerts, sortBy]);
 
+  // =========================================================================
+  // Manejadores con prioridad coherente (evitan conflictos que vacían la lista)
+  // =========================================================================
+
   const handleTimeFilterChange = (next: TimeFilter) => {
     setTimeFilter(next);
-    if (next === 'today' || next === 'weekend' || next === 'week') {
+    if (NEAR_TIME_FILTERS.has(next)) {
+      // Radar Futuro es por definición a +12 días: desactivarlo automáticamente si se elige Hoy/Mañana/Finde/7 días
+      if (onlyRadar) setOnlyRadar(false);
       setSortBy('date');
+    }
+  };
+
+  const handleToggleRadar = () => {
+    const next = !onlyRadar;
+    setOnlyRadar(next);
+    if (next) {
+      // Si había un filtro de fecha cercana incompatible con Radar Futuro, liberarlo
+      if (NEAR_TIME_FILTERS.has(timeFilter)) {
+        setTimeFilter('all');
+      }
+      // Evitar solapamiento contradictorio con el toggle de alertas/novedades
+      if (onlyAlerts) setOnlyAlerts(false);
+      setSortBy('hype');
+    }
+  };
+
+  const handleToggleAlerts = () => {
+    const next = !onlyAlerts;
+    setOnlyAlerts(next);
+    if (next && onlyRadar) {
+      setOnlyRadar(false);
     }
   };
 
@@ -226,37 +279,18 @@ export function App() {
     [allEvents]
   );
 
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = { all: allEvents.length };
-    for (const c of ALL_CATEGORIES) counts[c] = 0;
-    for (const ev of allEvents) {
-      counts[ev.category] = (counts[ev.category] || 0) + 1;
-    }
-    return counts;
-  }, [allEvents]);
-
-  const alertsCount = useMemo(
-    () =>
-      allEvents.filter(
-        (e) => Boolean(e.isNew || (e.isLastTickets && !e.isSoldOut) || e.priceDropFrom || e.hasNewDate)
-      ).length,
-    [allEvents]
-  );
-
-  const filteredEvents = useMemo(() => {
+  // Paso 1 de filtrado: aplicar TODOS los filtros excepto categoría (para que los conteos de categoría sean 100 % reales)
+  const baseFilteredWithoutCategory = useMemo(() => {
     const q = search
       .trim()
       .toLowerCase()
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '');
 
-    const list = allEvents.filter((ev) => {
-      if (category !== 'all' && ev.category !== category) return false;
+    return allEvents.filter((ev) => {
       if (zone !== 'all' && ev.zone !== zone) return false;
       if (onlyRadar && !ev.isFutureRadar) return false;
-      if (onlyAlerts && !(ev.isNew || (ev.isLastTickets && !ev.isSoldOut) || ev.priceDropFrom || ev.hasNewDate)) {
-        return false;
-      }
+      if (onlyAlerts && !isAlertEvent(ev)) return false;
 
       if (priceFilter === 'free' && !ev.isFree) return false;
       if (priceFilter === 'under15') {
@@ -266,14 +300,7 @@ export function App() {
         if (!ev.isFree && (ev.priceMin === null || ev.priceMin > 30)) return false;
       }
 
-      if (timeFilter !== 'all') {
-        const diff = getDaysFromToday(ev.startDate);
-        if (timeFilter === 'today' && !isToday(ev.startDate)) return false;
-        if (timeFilter === 'weekend' && !isThisWeekend(ev.startDate)) return false;
-        if (timeFilter === 'week' && (diff < 0 || diff > 7)) return false;
-        if (timeFilter === 'month' && (diff < 0 || diff > 31)) return false;
-        if (timeFilter === 'future' && diff < 14) return false;
-      }
+      if (!matchesTimeWindow(ev.startDate, ev.endDate, timeFilter)) return false;
 
       if (q) {
         const hay = `${ev.title} ${ev.summary} ${ev.venue} ${ev.city} ${ev.tags.join(' ')} ${ev.highlights.join(' ')}`
@@ -285,13 +312,47 @@ export function App() {
 
       return true;
     });
+  }, [allEvents, search, zone, timeFilter, priceFilter, onlyRadar, onlyAlerts]);
+
+  // Conteos dinámicos por categoría coherentes con los filtros actuales
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: baseFilteredWithoutCategory.length };
+    for (const c of ALL_CATEGORIES) counts[c] = 0;
+    for (const ev of baseFilteredWithoutCategory) {
+      counts[ev.category] = (counts[ev.category] || 0) + 1;
+    }
+    return counts;
+  }, [baseFilteredWithoutCategory]);
+
+  const alertsCount = useMemo(() => allEvents.filter(isAlertEvent).length, [allEvents]);
+
+  // Paso 2 de filtrado + ordenación inteligente
+  const filteredEvents = useMemo(() => {
+    const list =
+      category === 'all'
+        ? [...baseFilteredWithoutCategory]
+        : baseFilteredWithoutCategory.filter((ev) => ev.category === category);
+
+    const windowStartOffset =
+      timeFilter === 'tomorrow'
+        ? 1
+        : timeFilter === 'weekend'
+        ? getThisWeekendOffsets()[0]
+        : 0;
 
     list.sort((a, b) => {
       if (sortBy === 'date') {
+        // Priorizar eventos puntuales que empiezan en la ventana elegida antes que ciclos largos ya iniciados antes
+        const aDiff = getDaysFromToday(a.startDate);
+        const bDiff = getDaysFromToday(b.startDate);
+        const aOngoing = aDiff < windowStartOffset ? 1 : 0;
+        const bOngoing = bDiff < windowStartOffset ? 1 : 0;
+        if (aOngoing !== bOngoing) return aOngoing - bOngoing;
+
         const byDay = a.startDate.localeCompare(b.startDate);
         if (byDay !== 0) return byDay;
-        const ta = a.timeText || '99:99';
-        const tb = b.timeText || '99:99';
+        const ta = a.timeText && /^\d{2}:\d{2}$/.test(a.timeText) ? a.timeText : '99:99';
+        const tb = b.timeText && /^\d{2}:\d{2}$/.test(b.timeText) ? b.timeText : '99:99';
         const byTime = ta.localeCompare(tb);
         if (byTime !== 0) return byTime;
         return b.hypeScore - a.hypeScore;
@@ -305,7 +366,7 @@ export function App() {
     });
 
     return list;
-  }, [allEvents, search, category, zone, timeFilter, priceFilter, onlyRadar, onlyAlerts, sortBy]);
+  }, [baseFilteredWithoutCategory, category, sortBy, timeFilter]);
 
   const favoriteEvents = useMemo(
     () => allEvents.filter((ev) => favoriteIds.includes(ev.id)),
@@ -331,6 +392,41 @@ export function App() {
     setOnlyAlerts(false);
     setSortBy('hype');
   };
+
+  // Chips visibles para quitar cada filtro individualmente sin confusión
+  const activeChips: { key: string; label: string; onClear: () => void }[] = [];
+  if (timeFilter !== 'all') {
+    const lbl = TIME_OPTIONS.find((t) => t.id === timeFilter)?.label || timeFilter;
+    activeChips.push({ key: 'time', label: lbl, onClear: () => setTimeFilter('all') });
+  }
+  if (category !== 'all') {
+    activeChips.push({
+      key: 'cat',
+      label: CATEGORY_META[category].shortLabel,
+      onClear: () => setCategory('all'),
+    });
+  }
+  if (zone !== 'all') {
+    const lbl = ZONE_OPTIONS.find((z) => z.id === zone)?.label || zone;
+    activeChips.push({ key: 'zone', label: lbl, onClear: () => setZone('all') });
+  }
+  if (priceFilter !== 'all') {
+    const lbl = PRICE_OPTIONS.find((p) => p.id === priceFilter)?.label || priceFilter;
+    activeChips.push({ key: 'price', label: lbl, onClear: () => setPriceFilter('all') });
+  }
+  if (onlyRadar) {
+    activeChips.push({ key: 'radar', label: 'Antes de que se agoten', onClear: () => setOnlyRadar(false) });
+  }
+  if (onlyAlerts) {
+    activeChips.push({
+      key: 'alerts',
+      label: 'Últimas entradas / Novedades',
+      onClear: () => setOnlyAlerts(false),
+    });
+  }
+  if (search.trim()) {
+    activeChips.push({ key: 'search', label: `«${search.trim()}»`, onClear: () => setSearch('') });
+  }
 
   const lastSyncShort = payload?.generatedAt
     ? new Date(payload.generatedAt).toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' })
@@ -460,7 +556,7 @@ export function App() {
               </section>
             )}
 
-            {/* Carrusel compacto superior de Top Planes a futuro */}
+            {/* Carrusel superior de Próximos destacados */}
             {!hasActiveFilters && (
               <FutureRadarSection
                 events={futureRadarEvents}
@@ -509,7 +605,7 @@ export function App() {
                 </div>
               </div>
 
-              {/* Categorías */}
+              {/* Categorías (con conteos reales para la selección actual) */}
               <div role="group" aria-label="Filtrar por categoría" className="flex flex-wrap items-center gap-2 pb-4 border-b border-[#161614]/15">
                 <button
                   type="button"
@@ -527,6 +623,7 @@ export function App() {
                 {ALL_CATEGORIES.map((catId) => {
                   const meta = CATEGORY_META[catId];
                   const active = category === catId;
+                  const count = categoryCounts[catId] || 0;
                   return (
                     <button
                       key={catId}
@@ -536,16 +633,18 @@ export function App() {
                       className={`px-3.5 py-1.5 text-xs font-semibold border transition-colors ${
                         active
                           ? 'border-[#161614] bg-[#C6F806] text-[#161614]'
+                          : count === 0
+                          ? 'border-[#161614]/10 bg-transparent text-[#6B6961] hover:border-[#161614]/30'
                           : 'border-[#161614]/20 bg-transparent text-[#161614] hover:border-[#161614]'
                       }`}
                     >
-                      {meta.shortLabel} ({categoryCounts[catId] || 0})
+                      {meta.shortLabel} ({count})
                     </button>
                   );
                 })}
               </div>
 
-              {/* Controles secundarios: fecha, zona, presupuesto, alertas y compartir enlace */}
+              {/* Controles secundarios: fecha (con Hoy y Mañana), zona, presupuesto y vistas especiales */}
               <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap items-center gap-2.5">
                   <select
@@ -590,7 +689,7 @@ export function App() {
                   <button
                     type="button"
                     aria-pressed={onlyRadar}
-                    onClick={() => setOnlyRadar((v) => !v)}
+                    onClick={handleToggleRadar}
                     className={`border px-3 py-2 text-xs font-semibold transition-colors ${
                       onlyRadar
                         ? 'border-[#161614] bg-[#C6F806] text-[#161614]'
@@ -604,7 +703,7 @@ export function App() {
                     <button
                       type="button"
                       aria-pressed={onlyAlerts}
-                      onClick={() => setOnlyAlerts((v) => !v)}
+                      onClick={handleToggleAlerts}
                       className={`border px-3 py-2 text-xs font-semibold transition-colors ${
                         onlyAlerts
                           ? 'border-[#161614] bg-rose-600 text-white'
@@ -616,25 +715,14 @@ export function App() {
                   )}
 
                   {hasActiveFilters && (
-                    <>
-                      <button
-                        type="button"
-                        onClick={handleCopySearchUrl}
-                        className="inline-flex items-center gap-1 border border-[#161614]/25 bg-[#FAF8F3] px-2.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#1738B5] hover:text-[#1738B5]"
-                      >
-                        {copiedSearchUrl ? <Check className="h-3.5 w-3.5" /> : <Link2 className="h-3.5 w-3.5" />}
-                        {copiedSearchUrl ? 'Copiado' : 'Compartir filtro'}
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={resetFilters}
-                        className="inline-flex items-center gap-1 px-2 py-2 text-xs font-semibold text-[#52504A] hover:text-[#161614] underline underline-offset-4"
-                      >
-                        <RotateCcw className="h-3.5 w-3.5" />
-                        Limpiar
-                      </button>
-                    </>
+                    <button
+                      type="button"
+                      onClick={handleCopySearchUrl}
+                      className="inline-flex items-center gap-1 border border-[#161614]/25 bg-[#FAF8F3] px-2.5 py-2 text-xs font-semibold text-[#161614] hover:border-[#1738B5] hover:text-[#1738B5]"
+                    >
+                      {copiedSearchUrl ? <Check className="h-3.5 w-3.5" /> : <Link2 className="h-3.5 w-3.5" />}
+                      {copiedSearchUrl ? 'Copiado' : 'Compartir filtro'}
+                    </button>
                   )}
                 </div>
 
@@ -655,6 +743,33 @@ export function App() {
                 </div>
               </div>
 
+              {/* Barra clara de filtros activos para quitar cualquiera en 1 clic */}
+              {activeChips.length > 0 && (
+                <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+                  <span className="text-[#6B6961]">Activos:</span>
+                  {activeChips.map((chip) => (
+                    <button
+                      key={chip.key}
+                      type="button"
+                      onClick={chip.onClear}
+                      aria-label={`Quitar filtro ${chip.label}`}
+                      className="inline-flex items-center gap-1 border border-[#161614]/25 bg-[#FAF8F3] px-2.5 py-1 font-semibold text-[#161614] hover:border-[#161614] hover:bg-[#EAE5D9]"
+                    >
+                      {chip.label}
+                      <X className="h-3 w-3" />
+                    </button>
+                  ))}
+                  <button
+                    type="button"
+                    onClick={resetFilters}
+                    className="inline-flex items-center gap-1 px-2 py-1 font-semibold text-[#52504A] hover:text-[#161614] underline underline-offset-4"
+                  >
+                    <RotateCcw className="h-3 w-3" />
+                    Quitar todos
+                  </button>
+                </div>
+              )}
+
               {/* Resultados */}
               {filteredEvents.length === 0 ? (
                 <div className="mt-10 border border-[#161614]/15 bg-[#FAF8F3] p-10 text-left">
@@ -662,7 +777,7 @@ export function App() {
                     Ningún plan coincide con estos filtros.
                   </h3>
                   <p className="mt-1.5 text-sm text-[#52504A]">
-                    Prueba a cambiar la zona, ampliar el rango de fechas o limpiar la búsqueda.
+                    Prueba a quitar alguno de los filtros activos arriba o ampliar la zona o fecha.
                   </p>
                   <button
                     type="button"

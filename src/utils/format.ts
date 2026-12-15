@@ -114,31 +114,63 @@ export function formatFullDate(iso: string, endIso?: string): string {
   return cap;
 }
 
+export type TimeWindowId = 'all' | 'today' | 'tomorrow' | 'weekend' | 'week' | 'month' | 'future';
+
 export function isToday(iso: string): boolean {
   return getDaysFromToday(iso) === 0;
 }
 
-/**
- * Devuelve true SOLO para el fin de semana en curso (viernes-domingo de ESTA semana),
- * sin incluir lunes/martes ni el fin de semana siguiente.
- */
-export function isThisWeekend(iso: string): boolean {
-  const diff = getDaysFromToday(iso);
-  if (diff < 0 || diff > 6) return false;
+export function isTomorrow(iso: string): boolean {
+  return getDaysFromToday(iso) === 1;
+}
 
+/**
+ * Devuelve el rango [offsetInicio, offsetFin] en días desde hoy para el fin de semana en curso.
+ */
+export function getThisWeekendOffsets(): [number, number] {
   const now = new Date();
   const todayDow = now.getDay(); // 0=Dom, 1=Lun, ..., 5=Vie, 6=Sáb
+  if (todayDow === 0) return [0, 0]; // Domingo: hoy domingo
+  if (todayDow === 6) return [0, 1]; // Sábado: sábado y domingo
+  return [5 - todayDow, 7 - todayDow]; // Lunes-Viernes: viernes a domingo de esta semana
+}
 
-  if (todayDow === 0) {
-    // Hoy es domingo: este finde es estrictamente hoy domingo
-    return diff === 0;
+/**
+ * Comprueba si un evento (de 1 día o de varios días startDate -> endDate) coincide con la ventana temporal.
+ * Así los eventos multi-día (obras, festivales, exposiciones, mercados) NO desaparecen al filtrar por Hoy/Mañana/Finde.
+ */
+export function matchesTimeWindow(
+  startIso: string,
+  endIso: string | undefined,
+  window: TimeWindowId
+): boolean {
+  if (window === 'all') return true;
+  const startDiff = getDaysFromToday(startIso);
+  const effectiveEnd = endIso && endIso >= startIso ? endIso : startIso;
+  const endDiff = getDaysFromToday(effectiveEnd);
+
+  if (window === 'today') {
+    return startDiff <= 0 && endDiff >= 0;
   }
-  if (todayDow === 6) {
-    // Hoy es sábado: hoy sábado (0) y mañana domingo (1)
-    return diff === 0 || diff === 1;
+  if (window === 'tomorrow') {
+    return startDiff <= 1 && endDiff >= 1;
   }
-  // Lunes (1) a viernes (5): desde el viernes de esta semana hasta el domingo de esta semana
-  const daysToFriday = 5 - todayDow;
-  const daysToSunday = 7 - todayDow;
-  return diff >= daysToFriday && diff <= daysToSunday;
+  if (window === 'weekend') {
+    const [wkStart, wkEnd] = getThisWeekendOffsets();
+    return startDiff <= wkEnd && endDiff >= wkStart;
+  }
+  if (window === 'week') {
+    return startDiff <= 7 && endDiff >= 0;
+  }
+  if (window === 'month') {
+    return startDiff <= 31 && endDiff >= 0;
+  }
+  if (window === 'future') {
+    return startDiff >= 14;
+  }
+  return true;
+}
+
+export function isThisWeekend(iso: string, endIso?: string): boolean {
+  return matchesTimeWindow(iso, endIso, 'weekend');
 }
