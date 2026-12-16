@@ -1230,6 +1230,37 @@
           "priority": 8
         }
       ]
+    },
+    "DhADFVWCkfW": {
+      "shortCode": "DhADFVWCkfW",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-16T07:17:43.000Z",
+      "imagePath": "/uploads/ig-DhADFVWCkfW.jpg",
+      "events": [
+        {
+          "title": "Concierto de Miss Music Band en Güímar",
+          "description": "Disfruta del concierto en directo de Miss Music Band en la Plaza de San Pedro dentro de la programación navideña.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "timeText": "19:30",
+          "venue": "Plaza de San Pedro",
+          "city": "Güímar",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhADFVWCkfW.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhADFVWCkfW/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhADFVWCkfW/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
