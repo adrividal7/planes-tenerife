@@ -748,6 +748,488 @@
           "priority": 8
         }
       ]
+    },
+    "Dg_HF1RiHP9": {
+      "shortCode": "Dg_HF1RiHP9",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:33:31.000Z",
+      "imagePath": "/uploads/ig-Dg_HF1RiHP9.jpg",
+      "events": [
+        {
+          "title": "Concierto del Frío: Los Cantadores - Villanos",
+          "description": "Disfruta del tradicional Concierto del Frío de Los Cantadores con su espectáculo Villanos, ideal para toda la familia.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "timeText": "20:30",
+          "venue": "Plaza de la Navidad (Plaza del Cristo)",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_HF1RiHP9.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_HF1RiHP9/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_HF1RiHP9/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_EUS-i8o0": {
+      "shortCode": "Dg_EUS-i8o0",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:09:17.000Z",
+      "imagePath": "/uploads/ig-Dg_EUS-i8o0.jpg",
+      "events": [
+        {
+          "title": "La Reina de las Nieves",
+          "description": "Espectáculo familiar a cargo de Camino Viejo Producciones en el Auditorio de Adeje.",
+          "category": "familia",
+          "startDate": "2026-12-18",
+          "venue": "Auditorio de Adeje",
+          "city": "Adeje",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_EUS-i8o0.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_EUS-i8o0/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_EUS-i8o0/"
+          },
+          "priority": 8
+        },
+        {
+          "title": "Gospel Canarias Fest 2026",
+          "description": "Concierto del festival de góspel con Voices of Sol en el Auditorio de Adeje.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "venue": "Auditorio de Adeje",
+          "city": "Adeje",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_EUS-i8o0.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_EUS-i8o0/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_EUS-i8o0/"
+          },
+          "priority": 8
+        },
+        {
+          "title": "Paco Díaz Qtet Plays Charlie Parker",
+          "description": "Concierto de jazz del cuarteto de Paco Díaz interpretando temas de Charlie Parker.",
+          "category": "musica",
+          "startDate": "2026-12-22",
+          "timeText": "20:00",
+          "venue": "Auditorio de Adeje",
+          "city": "Adeje",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_EUS-i8o0.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_EUS-i8o0/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_EUS-i8o0/"
+          },
+          "priority": 8
+        },
+        {
+          "title": "El Zapatero Real",
+          "description": "Obra de teatro familiar representada por Camino Viejo Producciones.",
+          "category": "teatro",
+          "startDate": "2026-12-23",
+          "venue": "Auditorio de Adeje",
+          "city": "Adeje",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_EUS-i8o0.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_EUS-i8o0/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_EUS-i8o0/"
+          },
+          "priority": 8
+        },
+        {
+          "title": "Garaje Malasaña",
+          "description": "La comedia musical ambientada en los años 80 llega al Auditorio de Adeje.",
+          "category": "musica",
+          "startDate": "2026-12-26",
+          "venue": "Auditorio de Adeje",
+          "city": "Adeje",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_EUS-i8o0.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_EUS-i8o0/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_EUS-i8o0/"
+          },
+          "priority": 8
+        },
+        {
+          "title": "Homenaje a Manolo Escobar",
+          "description": "Concierto de homenaje al artista Manolo Escobar interpretado por Arturo Castillo.",
+          "category": "musica",
+          "startDate": "2026-12-29",
+          "venue": "Auditorio de Adeje",
+          "city": "Adeje",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_EUS-i8o0.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_EUS-i8o0/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_EUS-i8o0/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_FD6Di_4y": {
+      "shortCode": "Dg_FD6Di_4y",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:15:45.000Z",
+      "imagePath": "/uploads/ig-Dg_FD6Di_4y.jpg",
+      "events": [
+        {
+          "title": "Los Sabandeños en concierto",
+          "description": "Disfruta del concierto de Los Sabandeños en Valle San Lorenzo dentro de las jornadas Sabor y Comercio por Navidad.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "timeText": "20:00",
+          "venue": "Plaza de Valle de San Lorenzo",
+          "city": "Arona",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_FD6Di_4y.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_FD6Di_4y/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_FD6Di_4y/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_DJ2FC--4": {
+      "shortCode": "Dg_DJ2FC--4",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T21:59:08.000Z",
+      "imagePath": "/uploads/ig-Dg_DJ2FC--4.jpg",
+      "events": [
+        {
+          "title": "Aragüican 2026: Festival Comarcal de Música en Navidad",
+          "description": "Disfruta de una velada de música popular y tradición navideña en Arafo con la participación de varias agrupaciones folklóricas.",
+          "category": "musica",
+          "startDate": "2026-12-19",
+          "timeText": "19:00",
+          "venue": "Centro Cultural y de Recreo de Arafo",
+          "city": "Arafo",
+          "zone": "sur",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-Dg_DJ2FC--4.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_DJ2FC--4/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_DJ2FC--4/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_Fw8Zgtrk": {
+      "shortCode": "Dg_Fw8Zgtrk",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:21:50.000Z",
+      "imagePath": "/uploads/ig-Dg_Fw8Zgtrk.jpg",
+      "events": [
+        {
+          "title": "XLVII Encuentro Coral Ciudad de La Laguna",
+          "description": "Disfruta de la 47.ª edición del tradicional Encuentro Coral en diferentes espacios emblemáticos del centro histórico de La Laguna.",
+          "category": "musica",
+          "startDate": "2026-12-14",
+          "endDate": "2026-12-20",
+          "venue": "Centro histórico",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_Fw8Zgtrk.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_Fw8Zgtrk/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_Fw8Zgtrk/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_E392iQwi": {
+      "shortCode": "Dg_E392iQwi",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:14:08.000Z",
+      "imagePath": "/uploads/ig-Dg_E392iQwi.jpg",
+      "events": [
+        {
+          "title": "Concierto de Navidad en la Plaza de la Candelaria",
+          "description": "Concierto navideño al aire libre a cargo de la Banda Municipal de Música de Santa Cruz de Tenerife y el Coro de Voces Blancas.",
+          "category": "musica",
+          "startDate": "2026-12-16",
+          "timeText": "20:00",
+          "venue": "Plaza de la Candelaria",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-Dg_E392iQwi.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_E392iQwi/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_E392iQwi/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_GZoyCctk": {
+      "shortCode": "Dg_GZoyCctk",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:27:28.000Z",
+      "imagePath": "/uploads/ig-Dg_GZoyCctk.jpg",
+      "events": [
+        {
+          "title": "Los Sabandeños y la Orquesta Sinfónica de La Laguna",
+          "description": "Inauguración de la programación navideña uniendo sobre el mismo escenario a Los Sabandeños y a la Orquesta Sinfónica de La Laguna.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "20:30",
+          "venue": "Plaza del Cristo",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_GZoyCctk.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_GZoyCctk/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_GZoyCctk/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_DXcJCTr4": {
+      "shortCode": "Dg_DXcJCTr4",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:00:58.000Z",
+      "imagePath": "/uploads/ig-Dg_DXcJCTr4.jpg",
+      "events": [
+        {
+          "title": "Cantando Pascuas",
+          "description": "Concierto benéfico de Navidad con Benito Cabrera y José Manuel Ramos en el Museo de Arte Sacro.",
+          "category": "musica",
+          "startDate": "2026-12-16",
+          "timeText": "20:30",
+          "venue": "Museo de Arte Sacro - Convento de Santa Clara",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_DXcJCTr4.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_DXcJCTr4/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_DXcJCTr4/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_EBGnirui": {
+      "shortCode": "Dg_EBGnirui",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:06:39.000Z",
+      "imagePath": "/uploads/ig-Dg_EBGnirui.jpg",
+      "events": [
+        {
+          "title": "Familiengo: El cante de las familias gitanas",
+          "description": "Disfruta de este espectáculo dentro del Festival Flamenco Romí 2.0 en el Teatro Leal.",
+          "category": "musica",
+          "startDate": "2026-12-21",
+          "timeText": "20:00",
+          "venue": "Teatro Leal",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_EBGnirui.jpg",
+          "ticketUrl": "https://tickety.es/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_EBGnirui/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg-7ohsAsdu": {
+      "shortCode": "Dg-7ohsAsdu",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T20:53:18.000Z",
+      "imagePath": "/uploads/ig-Dg-7ohsAsdu.jpg",
+      "events": [
+        {
+          "title": "IX Festival contra la LGBTI+fobia de Taco",
+          "description": "Disfruta de una jornada llena de diversidad, cultura y música con actuaciones, talleres y show drag en el Parque del Polvorín.",
+          "category": "festivales",
+          "startDate": "2026-12-18",
+          "timeText": "16:00",
+          "venue": "Parque del Polvorín de Taco",
+          "city": "La Laguna",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-Dg-7ohsAsdu.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg-7ohsAsdu/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg-7ohsAsdu/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_HXCHCeLL": {
+      "shortCode": "Dg_HXCHCeLL",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:35:52.000Z",
+      "imagePath": null,
+      "events": [
+        {
+          "title": "Clásicos de Navidad",
+          "description": "Disfruta de una velada musical navideña con Manuel Estupiñán, Luz Yamelín Rivero, Víctor Estárico, Manu Tenorio y Almudena Hernández.",
+          "category": "musica",
+          "startDate": "2026-12-20",
+          "timeText": "20:30",
+          "venue": "Plaza del Cristo",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": null,
+          "ticketUrl": "https://www.instagram.com/p/Dg_HXCHCeLL/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_HXCHCeLL/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dg_Dj1SCHF7": {
+      "shortCode": "Dg_Dj1SCHF7",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-15T22:02:40.000Z",
+      "imagePath": "/uploads/ig-Dg_Dj1SCHF7.jpg",
+      "events": [
+        {
+          "title": "Serás mito - Paula Quintana",
+          "description": "Fábula escénica creada por la artista Paula Quintana que explora los ciclos y el entramado humano y no humano.",
+          "category": "teatro",
+          "startDate": "2026-12-22",
+          "timeText": "19:00",
+          "venue": "Espacio La Granja",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 8,
+          "priceText": "8€",
+          "isFree": false,
+          "image": "/uploads/ig-Dg_Dj1SCHF7.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dg_Dj1SCHF7/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dg_Dj1SCHF7/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
