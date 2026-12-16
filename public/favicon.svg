@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Planes Tenerife">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1E1B" />
+      <stop offset="100%" stop-color="#121210" />
+    </linearGradient>
+    <linearGradient id="teideLight" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#FAF8F3" />
+      <stop offset="100%" stop-color="#ECE7DB" />
+    </linearGradient>
+    <linearGradient id="teideShadow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CEC8B8" />
+      <stop offset="100%" stop-color="#ACA593" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo completo sin transparencia para icono de iOS -->
+  <rect width="512" height="512" fill="url(#bg)" />
+
+  <!-- Punto solar / sello de marca verde ácido (#C6F806) -->
+  <circle cx="152" cy="154" r="44" fill="#C6F806" />
+
+  <!-- Silueta completa del Teide + Pico Viejo (sin costuras de anti-aliasing) -->
+  <polygon
+    points="84,368 176,262 208,288 292,150 428,368"
+    fill="url(#teideLight)"
+  />
+  <!-- Cara en sombra de Pico Viejo (coherente con luz desde el sol arriba-izquierda) -->
+  <polygon
+    points="176,262 208,288 194,368 164,368"
+    fill="#DDD7C8"
+  />
+  <!-- Cara en sombra principal del Teide -->
+  <polygon
+    points="292,150 428,368 326,368"
+    fill="url(#teideShadow)"
+  />
+
+  <!-- Línea de horizonte atlántico (editorial suiza) -->
+  <rect x="84" y="392" width="344" height="10" fill="#F5F2EA" opacity="0.28" />
+</svg>
