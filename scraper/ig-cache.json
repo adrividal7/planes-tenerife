@@ -1787,6 +1787,223 @@
           "priority": 8
         }
       ]
+    },
+    "DhFODTGIG_o": {
+      "shortCode": "DhFODTGIG_o",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-18T07:29:41.000Z",
+      "imagePath": "/uploads/ig-DhFODTGIG_o.jpg",
+      "events": [
+        {
+          "title": "IV Real Brass Festival",
+          "description": "Encuentro nacional de fanfarrias, charangas y brass bands con más de 6 horas de música en directo y once agrupaciones participantes.",
+          "category": "festivales",
+          "startDate": "2026-12-19",
+          "timeText": "16:00",
+          "venue": "Plaza Viera y Clavijo",
+          "city": "Los Realejos",
+          "zone": "norte",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhFODTGIG_o.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhFODTGIG_o/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhFODTGIG_o/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhFPgY_Bukc": {
+      "shortCode": "DhFPgY_Bukc",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-18T07:42:27.000Z",
+      "imagePath": "/uploads/ig-DhFPgY_Bukc.jpg",
+      "events": [
+        {
+          "title": "Escuela de Chocolate, El Musical",
+          "description": "La magia del chocolate llega a Santa Cruz de Tenerife con este espectáculo musical en la Plaza de la Candelaria.",
+          "category": "teatro",
+          "startDate": "2026-12-19",
+          "timeText": "19:30",
+          "venue": "Plaza de la Candelaria",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhFPgY_Bukc.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhFPgY_Bukc/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhFPgY_Bukc/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhFOtDUBR83": {
+      "shortCode": "DhFOtDUBR83",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-18T07:35:26.000Z",
+      "imagePath": "/uploads/ig-DhFOtDUBR83.jpg",
+      "events": [
+        {
+          "title": "Concierto de Navidad de la Banda de Música Sociedad Cultural José Reyes Martín",
+          "description": "Tradicional concierto navideño con la Banda de Música, el alumnado de la academia y la banda juvenil en Granadilla de Abona.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "19:00",
+          "venue": "Espacio Cultural El Secadero",
+          "city": "Granadilla de Abona",
+          "zone": "sur",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhFOtDUBR83.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhFOtDUBR83/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhFOtDUBR83/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhFO79iBPP3": {
+      "shortCode": "DhFO79iBPP3",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-18T07:37:28.000Z",
+      "imagePath": "/uploads/ig-DhFO79iBPP3.jpg",
+      "events": [
+        {
+          "title": "Concierto Navideño de los Grupos Folklóricos Locales",
+          "description": "Tradicional concierto navideño a cargo de los grupos folklóricos locales en Puerto de Santiago.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "20:00",
+          "venue": "Plaza Norberto García de La Vigilia",
+          "city": "Santiago del Teide",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhFO79iBPP3.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhFO79iBPP3/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhFO79iBPP3/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhEScyiB7XZ": {
+      "shortCode": "DhEScyiB7XZ",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-17T22:48:56.000Z",
+      "imagePath": "/uploads/ig-DhEScyiB7XZ.jpg",
+      "events": [
+        {
+          "title": "Lumen de Lumine: Concierto Coral de Navidad",
+          "description": "Concierto coral de Navidad con el Coro Contemporáneo de Tenerife, Coro EnArmonía y coros escolares, acompañados de piano, violonchelo y percusión.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "20:30",
+          "venue": "Iglesia de Nuestra Señora de la Concepción",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhEScyiB7XZ.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhEScyiB7XZ/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhEScyiB7XZ/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhETDxshU4U": {
+      "shortCode": "DhETDxshU4U",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-17T22:54:15.000Z",
+      "imagePath": "/uploads/ig-DhETDxshU4U.jpg",
+      "events": [
+        {
+          "title": "Rayando el Sol - Tributo a Maná",
+          "description": "Concierto tributo a Maná en directo en la voz de José Santana, repasando sus grandes éxitos en Icod de los Vinos.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "21:00",
+          "venue": "Plaza Andrés de Lorenzo Cáceres",
+          "city": "Icod de los Vinos",
+          "zone": "norte",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhETDxshU4U.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhETDxshU4U/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhETDxshU4U/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhFQrPCBnv3": {
+      "shortCode": "DhFQrPCBnv3",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-18T07:52:40.000Z",
+      "imagePath": "/uploads/ig-DhFQrPCBnv3.jpg",
+      "events": [
+        {
+          "title": "EMA Crew Fest – Christmas Edition",
+          "description": "Noche de música en directo con las actuaciones del alumnado del Diploma de Producción Musical en EMA Stage.",
+          "category": "musica",
+          "startDate": "2026-12-18",
+          "timeText": "20:00",
+          "venue": "EMA Stage",
+          "city": "Tacoronte",
+          "zone": "norte",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhFQrPCBnv3.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhFQrPCBnv3/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhFQrPCBnv3/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
