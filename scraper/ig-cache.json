@@ -2004,6 +2004,68 @@
           "priority": 8
         }
       ]
+    },
+    "DhH_tCLh16H": {
+      "shortCode": "DhH_tCLh16H",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-19T09:22:06.000Z",
+      "imagePath": "/uploads/ig-DhH_tCLh16H.jpg",
+      "events": [
+        {
+          "title": "Mr Rodrigues - Stand-Up Comedy",
+          "description": "Disfruta de este espectáculo de comedia bilingüe titulado 'What would happen if Jesus was a hipster?' en la sala Lolailo.",
+          "category": "comedia",
+          "startDate": "2026-12-26",
+          "timeText": "21:00",
+          "venue": "Sala Lolailo",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 5,
+          "priceText": "5€",
+          "isFree": false,
+          "image": "/uploads/ig-DhH_tCLh16H.jpg",
+          "ticketUrl": "https://entradium.com/en/events/what-would-happen-if-jesus-was-a-hipster",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhH_tCLh16H/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhH_OwehLpM": {
+      "shortCode": "DhH_OwehLpM",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-19T09:17:58.000Z",
+      "imagePath": "/uploads/ig-DhH_OwehLpM.jpg",
+      "events": [
+        {
+          "title": "The Rock Travellers en La Orotava",
+          "description": "Concierto de rock en directo a cargo de The Rock Travellers para celebrar la víspera de Navidad en La Orotava.",
+          "category": "musica",
+          "startDate": "2026-12-24",
+          "timeText": "12:00",
+          "venue": "Plaza de la Constitución",
+          "city": "La Orotava",
+          "zone": "norte",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhH_OwehLpM.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhH_OwehLpM/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhH_OwehLpM/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
