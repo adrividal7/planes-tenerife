@@ -3223,6 +3223,99 @@
           "priority": 8
         }
       ]
+    },
+    "DhS_H0LBgGM": {
+      "shortCode": "DhS_H0LBgGM",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-23T15:48:41.000Z",
+      "imagePath": "/uploads/ig-DhS_H0LBgGM.jpg",
+      "events": [
+        {
+          "title": "The Christmas Circus Glam",
+          "description": "Espectáculo visual dentro del Gastro Navidad Market Fest en la Plaza de España.",
+          "category": "experiencias",
+          "startDate": "2026-12-25",
+          "timeText": "19:00",
+          "venue": "Plaza de España",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhS_H0LBgGM.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhS_H0LBgGM/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhS_H0LBgGM/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhS9P0Zhf_P": {
+      "shortCode": "DhS9P0Zhf_P",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-23T15:32:16.000Z",
+      "imagePath": "/uploads/ig-DhS9P0Zhf_P.jpg",
+      "events": [
+        {
+          "title": "Alicia en el País de las Maravillas",
+          "description": "Disfruta de la representación familiar de Alicia en el País de las Maravillas en Zálatta Espacio Escénico.",
+          "category": "familia",
+          "startDate": "2026-12-26",
+          "timeText": "17:00",
+          "venue": "Zálatta Espacio Escénico",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhS9P0Zhf_P.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhS9P0Zhf_P/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhS9P0Zhf_P/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhS944RBSOd": {
+      "shortCode": "DhS944RBSOd",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-23T15:37:52.000Z",
+      "imagePath": "/uploads/ig-DhS944RBSOd.jpg",
+      "events": [
+        {
+          "title": "Concierto de Góspel de Navidad con Gospel Shine Voices",
+          "description": "El primer coro góspel de Tenerife ofrece un concierto extraordinario de Navidad en el Auditorio Municipal Capitol de Tacoronte.",
+          "category": "musica",
+          "startDate": "2026-12-27",
+          "timeText": "19:00",
+          "venue": "Auditorio Municipal Capitol de Tacoronte",
+          "city": "Tacoronte",
+          "zone": "norte",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhS944RBSOd.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhS944RBSOd/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhS944RBSOd/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
