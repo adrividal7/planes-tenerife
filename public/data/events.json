@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-24T14:39:17.721Z",
-  "totalEvents": 336,
+  "generatedAt": "2026-12-25T14:33:51.534Z",
+  "totalEvents": 323,
   "futureRadarCount": 46,
   "ai": {
     "enabled": true,
     "model": "gemini-4-hydrogen",
-    "curatedCount": 336
+    "curatedCount": 323
   },
   "editorial": {
-    "date": "2026-12-24",
-    "model": "gemini-3.5-flash-lite",
-    "headline": "Vive la Navidad en Tenerife con los mejores planes",
-    "intro": "Descubre musicales, grandes conciertos y festivales únicos para disfrutar estos días.",
+    "date": "2026-12-25",
+    "model": "gemini-4-hydrogen",
+    "headline": "Navidad y Fin de Año: los mejores planes en Tenerife",
+    "intro": "Música clásica, grandes musicales, festivales junto al mar y fiestas de Nochevieja para despedir el año por todo lo alto.",
     "picks": [
       {
         "id": "tf-2051363ebab7",
-        "note": "Una gran producción clásica imperdible en el Auditorio."
-      },
-      {
-        "id": "tf-5e520dc2a3ae",
-        "note": "Disfruta de Café Quijano en directo y totalmente gratis."
+        "note": "El gran clásico del teatro musical llega con una producción espectacular al Auditorio."
       },
       {
         "id": "tf-67e33924adc8",
-        "note": "El mejor ambiente navideño junto al mar en el norte."
+        "note": "Baila junto al mar en el Andana Beach Club para reencontrarte esta Navidad."
+      },
+      {
+        "id": "tf-9ac1364aa226",
+        "note": "Despide el año en la gran fiesta de Nochevieja del emblemático Aguere Cultural."
       }
     ]
   },
@@ -34,7 +34,7 @@
       "url": "https://entrees.es/",
       "ok": true,
       "count": 0,
-      "durationMs": 1444
+      "durationMs": 1519
     },
     {
       "id": "tickety",
@@ -42,15 +42,7 @@
       "url": "https://tickety.es/",
       "ok": true,
       "count": 28,
-      "durationMs": 2373
-    },
-    {
-      "id": "tea",
-      "name": "TEA Tenerife",
-      "url": "https://teatenerife.es/actividades",
-      "ok": true,
-      "count": 19,
-      "durationMs": 2559
+      "durationMs": 2630
     },
     {
       "id": "eventbrite",
@@ -58,47 +50,23 @@
       "url": "https://www.eventbrite.es/d/spain--santa-cruz-de-tenerife/events/",
       "ok": true,
       "count": 0,
-      "durationMs": 2575
+      "durationMs": 2624
+    },
+    {
+      "id": "tea",
+      "name": "TEA Tenerife",
+      "url": "https://teatenerife.es/actividades",
+      "ok": true,
+      "count": 19,
+      "durationMs": 2723
     },
     {
       "id": "laorotava",
       "name": "Agenda La Orotava (Norte)",
       "url": "https://www.laorotava.es/es/agenda",
       "ok": true,
-      "count": 14,
-      "durationMs": 3194
-    },
-    {
-      "id": "arona",
-      "name": "Agenda Arona (Sur)",
-      "url": "https://www.arona.org/Agenda",
-      "ok": true,
-      "count": 10,
-      "durationMs": 3419
-    },
-    {
-      "id": "ull",
-      "name": "Paraninfo y Agenda ULL",
-      "url": "https://www.ull.es/portal/agenda/",
-      "ok": true,
-      "count": 31,
-      "durationMs": 3665
-    },
-    {
-      "id": "lagenda",
-      "name": "Lagenda Tenerife",
-      "url": "https://lagenda.org/programacion",
-      "ok": true,
-      "count": 103,
-      "durationMs": 4838
-    },
-    {
-      "id": "tenerife-music",
-      "name": "Tenerife LIVE",
-      "url": "https://tenerife.music/events",
-      "ok": true,
-      "count": 72,
-      "durationMs": 5154
+      "count": 13,
+      "durationMs": 3484
     },
     {
       "id": "festivals",
@@ -106,7 +74,39 @@
       "url": "https://cookmusicfest.es/",
       "ok": true,
       "count": 2,
-      "durationMs": 5680
+      "durationMs": 4035
+    },
+    {
+      "id": "arona",
+      "name": "Agenda Arona (Sur)",
+      "url": "https://www.arona.org/Agenda",
+      "ok": true,
+      "count": 10,
+      "durationMs": 4230
+    },
+    {
+      "id": "lagenda",
+      "name": "Lagenda Tenerife",
+      "url": "https://lagenda.org/programacion",
+      "ok": true,
+      "count": 101,
+      "durationMs": 5106
+    },
+    {
+      "id": "tenerife-music",
+      "name": "Tenerife LIVE",
+      "url": "https://tenerife.music/events",
+      "ok": true,
+      "count": 66,
+      "durationMs": 5817
+    },
+    {
+      "id": "ull",
+      "name": "Paraninfo y Agenda ULL",
+      "url": "https://www.ull.es/portal/agenda/",
+      "ok": true,
+      "count": 31,
+      "durationMs": 5837
     },
     {
       "id": "fever",
@@ -114,7 +114,7 @@
       "url": "https://feverup.com/es/tenerife",
       "ok": true,
       "count": 2,
-      "durationMs": 6220
+      "durationMs": 7778
     },
     {
       "id": "auditorio",
@@ -122,7 +122,7 @@
       "url": "https://www.auditoriodetenerife.com/es/",
       "ok": true,
       "count": 48,
-      "durationMs": 11063
+      "durationMs": 13231
     },
     {
       "id": "webtenerife",
@@ -130,15 +130,15 @@
       "url": "https://www.webtenerife.com/agenda/",
       "ok": true,
       "count": 37,
-      "durationMs": 14513
+      "durationMs": 14569
     },
     {
       "id": "instagram-apify",
       "name": "Instagram (@quehacemoshoytenerife)",
       "url": "https://www.instagram.com/quehacemoshoytenerife/",
       "ok": true,
-      "count": 38,
-      "durationMs": 126666
+      "count": 41,
+      "durationMs": 297625
     }
   ],
   "events": [
@@ -262,7 +262,7 @@
       "highlights": [
         "Filarmónica de Londres en directo",
         "Recinto top · aforo buscado",
-        "Preventa · en 37 días"
+        "Preventa · en 36 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -457,7 +457,7 @@
       "highlights": [
         "Orquesta Sinfónica de Viena",
         "Recinto top · aforo buscado",
-        "Preventa · en 31 días"
+        "Preventa · en 30 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -500,7 +500,7 @@
       "highlights": [
         "Top mundial de orquestas",
         "Recinto top · aforo buscado",
-        "Preventa · en 41 días"
+        "Preventa · en 40 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -581,7 +581,7 @@
       "urgency": "recommended",
       "highlights": [
         "Gira del año",
-        "Preventa · en 114 días"
+        "Preventa · en 113 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -624,7 +624,7 @@
       "highlights": [
         "Gira nacional top",
         "Recinto top · aforo buscado",
-        "Preventa · en 268 días"
+        "Preventa · en 267 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -715,7 +715,7 @@
       "highlights": [
         "Cita ineludible en el norte",
         "Gran festival en la isla",
-        "Preventa · en 267 días"
+        "Preventa · en 266 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -767,49 +767,6 @@
       "alerts": []
     },
     {
-      "id": "tf-69578113c5c4",
-      "title": "'Probando', de Kike Pérez",
-      "summary": "Kike Pérez llega al Café Teatro Rayuela con su show 'Probando', una noche de comedia cercana y directa.",
-      "category": "comedia",
-      "tags": [
-        "Comedia",
-        "Anticipada"
-      ],
-      "startDate": "2027-01-07",
-      "timeText": "20:30",
-      "venue": "Café Teatro Rayuela",
-      "city": "Santa Cruz de Tenerife",
-      "zone": "area-metro",
-      "priceMin": 15,
-      "priceText": "Desde 15€",
-      "isFree": false,
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/1db09bd54cd2c69eaa57ffb328adec9908f380bf/KIKE_PEREZ_PROBANDO_Promo_Entradas_Rayuela.jpg?v=1797631553",
-      "ticketUrl": "https://tickety.es/event/probando-kike-perez-en-el-cafe-teatro-rayuela",
-      "sources": [
-        {
-          "id": "tickety",
-          "name": "Tickety Canarias",
-          "url": "https://tickety.es/event/probando-kike-perez-en-el-cafe-teatro-rayuela"
-        }
-      ],
-      "hypeScore": 84,
-      "urgency": "early-bird",
-      "highlights": [
-        "Aforo limitado en Rayuela con Kike Pérez",
-        "Comedia · suele llenarse rápido",
-        "Preventa · en 14 días"
-      ],
-      "isFutureRadar": true,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-21",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
       "id": "tf-54dd28efee98",
       "title": "43º FIMC: Orchestre de L’Opéra Royal du Château de Versailles",
       "summary": "Música clásica historicista de la mano de la orquesta de Versalles.",
@@ -843,7 +800,7 @@
       "highlights": [
         "Exclusiva clásica de Versalles",
         "Recinto top · aforo buscado",
-        "Preventa · en 39 días"
+        "Preventa · en 38 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -886,7 +843,7 @@
       "highlights": [
         "Festival de Música de Canarias",
         "Recinto top · aforo buscado",
-        "Preventa · en 17 días"
+        "Preventa · en 16 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -929,7 +886,7 @@
       "highlights": [
         "Ganadora del Concurso Chopin",
         "Recinto top · aforo buscado",
-        "Preventa · en 117 días"
+        "Preventa · en 116 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -975,7 +932,7 @@
       "highlights": [
         "¡Entradas vuelan!",
         "Recinto top · aforo buscado",
-        "Preventa · en 128 días"
+        "Preventa · en 127 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1020,7 +977,7 @@
       "highlights": [
         "Imprescindible cinéfilos",
         "Recinto top · aforo buscado",
-        "Preventa · en 129 días"
+        "Preventa · en 128 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1116,7 +1073,7 @@
       "highlights": [
         "¡Alta demanda!",
         "Top tendencias en Fever",
-        "Preventa · en 29 días"
+        "Preventa · en 28 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1195,7 +1152,7 @@
       "urgency": "normal",
       "highlights": [
         "Estrella internacional",
-        "Preventa · en 170 días"
+        "Preventa · en 169 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1203,6 +1160,47 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
+    },
+    {
+      "id": "tf-69578113c5c4",
+      "title": "'Probando', de Kike Pérez",
+      "summary": "Kike Pérez llega al Café Teatro Rayuela con su show 'Probando', una noche de comedia cercana y directa.",
+      "category": "comedia",
+      "tags": [
+        "Comedia"
+      ],
+      "startDate": "2027-01-07",
+      "timeText": "20:30",
+      "venue": "Café Teatro Rayuela",
+      "city": "Santa Cruz de Tenerife",
+      "zone": "area-metro",
+      "priceMin": 15,
+      "priceText": "Desde 15€",
+      "isFree": false,
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/1db09bd54cd2c69eaa57ffb328adec9908f380bf/KIKE_PEREZ_PROBANDO_Promo_Entradas_Rayuela.jpg?v=1797631553",
+      "ticketUrl": "https://tickety.es/event/probando-kike-perez-en-el-cafe-teatro-rayuela",
+      "sources": [
+        {
+          "id": "tickety",
+          "name": "Tickety Canarias",
+          "url": "https://tickety.es/event/probando-kike-perez-en-el-cafe-teatro-rayuela"
+        }
+      ],
+      "hypeScore": 81,
+      "urgency": "recommended",
+      "highlights": [
+        "Aforo limitado en Rayuela con Kike Pérez",
+        "Comedia · suele llenarse rápido"
+      ],
+      "isFutureRadar": true,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-21",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-0aae3468d029",
@@ -1280,7 +1278,7 @@
       "highlights": [
         "Estreno de Ópera de Tenerife",
         "Recinto top · aforo buscado",
-        "Preventa · en 73 días"
+        "Preventa · en 72 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1323,7 +1321,7 @@
       "highlights": [
         "Referente internacional del piano",
         "Recinto top · aforo buscado",
-        "Preventa · en 89 días"
+        "Preventa · en 88 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1488,7 +1486,7 @@
       "highlights": [
         "Festival de Música de Canarias",
         "Recinto top · aforo buscado",
-        "Preventa · en 34 días"
+        "Preventa · en 33 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1528,7 +1526,7 @@
       "highlights": [
         "¡Original show inmersivo!",
         "Top tendencias en Fever",
-        "Preventa · en 73 días"
+        "Preventa · en 72 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1574,10 +1572,8 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-19",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-b3f58421f0dd",
@@ -1613,7 +1609,7 @@
       "highlights": [
         "Talento mundial de piano",
         "Recinto top · aforo buscado",
-        "Preventa · en 138 días"
+        "Preventa · en 137 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1706,7 +1702,7 @@
       "highlights": [
         "Virtuoso al piano",
         "Recinto top · aforo buscado",
-        "Preventa · en 173 días"
+        "Preventa · en 172 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1788,7 +1784,7 @@
       "highlights": [
         "Ópera de Tenerife",
         "Recinto top · aforo buscado",
-        "Preventa · en 113 días"
+        "Preventa · en 112 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1874,7 +1870,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 85 días"
+        "Preventa · en 84 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -1955,7 +1951,7 @@
       "highlights": [
         "Virtuosismo al piano",
         "Recinto top · aforo buscado",
-        "Preventa · en 86 días"
+        "Preventa · en 85 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -2003,6 +1999,47 @@
       "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
       "aiCurated": true,
       "firstSeenAt": "2026-12-21",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-aab2eafc2924",
+      "title": "El Fantasma de la Ópera (The Phantom of the Opera)",
+      "summary": "El clásico musical llega a Santa Cruz de Tenerife con su espectacular puesta en escena y música en directo.",
+      "category": "teatro",
+      "tags": [
+        "Artes escénicas",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-26",
+      "timeText": "17:00",
+      "venue": "Santa Cruz de TenerifeRuns on",
+      "city": "Santa Cruz de TenerifeRuns on",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/c9/c9ee61652d8d4649aa9c702256c08592fbe649c6e72fd898b030410d3c60adb4.jpg",
+      "ticketUrl": "https://www.auditoriodetenerife.com/en/evento/el-fantasma-de-la-opera/",
+      "sources": [
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/the-phantom-of-the-opera-20261226"
+        }
+      ],
+      "hypeScore": 76,
+      "urgency": "normal",
+      "highlights": [
+        "Gran producción musical internacional"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -2081,7 +2118,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 43 días"
+        "Preventa · en 42 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -2123,7 +2160,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 99 días"
+        "Preventa · en 98 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -2211,7 +2248,7 @@
       "highlights": [
         "Obra maestra en directo",
         "Recinto top · aforo buscado",
-        "Preventa · en 168 días"
+        "Preventa · en 167 días"
       ],
       "isFutureRadar": true,
       "isSoldOut": false,
@@ -2262,6 +2299,60 @@
       ]
     },
     {
+      "id": "tf-007ab756b1d9",
+      "title": "Venezuela habla gaiteando (IV Edición)",
+      "summary": "Cuarta edición de este encuentro musical con gaitas y ritmos tradicionales venezolanos en el escenario del Teatro Leal de La Laguna.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2026-12-30",
+      "timeText": "20:00",
+      "venue": "Teatro Leal",
+      "city": "San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-DhX5-RbANDD.jpg",
+      "ticketUrl": "https://tickety.es/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/DhX5-RbANDD/"
+        },
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/venezuela-habla-gaiteando-20261230"
+        },
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/iv-venezuela-habla-gaiteando-tenerife-leal-teatro-diciembre-2026-44746"
+        }
+      ],
+      "hypeScore": 74,
+      "urgency": "recommended",
+      "highlights": [
+        "Aforo limitado en el Teatro Leal",
+        "Recinto top · aforo buscado",
+        "En 3 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-7fde0b1e5276",
       "title": "Quinta de Beethoven",
       "summary": "Concierto del ciclo sinfónico dedicado al repertorio clásico.",
@@ -2294,7 +2385,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 56 días"
+        "Preventa · en 55 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2337,7 +2428,7 @@
       "highlights": [
         "Encuentro coral internacional",
         "Recinto top · aforo buscado",
-        "Preventa · en 84 días"
+        "Preventa · en 83 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2424,10 +2515,8 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-19",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-8225685057db",
@@ -2470,7 +2559,7 @@
       "highlights": [
         "Recinto top · aforo buscado",
         "En 2 fuentes",
-        "Preventa · en 28 días"
+        "Preventa · en 27 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2587,7 +2676,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 120 días"
+        "Preventa · en 119 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2630,7 +2719,7 @@
       "highlights": [
         "Plan familiar top",
         "Recinto top · aforo buscado",
-        "Preventa · en 142 días"
+        "Preventa · en 141 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2716,7 +2805,7 @@
       "highlights": [
         "Temporada oficial del Auditorio",
         "Recinto top · aforo buscado",
-        "Preventa · en 50 días"
+        "Preventa · en 49 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2760,7 +2849,7 @@
       "highlights": [
         "Cita para amantes del jazz",
         "Recinto top · aforo buscado",
-        "Preventa · en 51 días"
+        "Preventa · en 50 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2802,7 +2891,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 126 días"
+        "Preventa · en 125 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2847,7 +2936,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 183 días"
+        "Preventa · en 182 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -2965,7 +3054,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 15 días"
+        "Preventa · en 14 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3004,7 +3093,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 50 días"
+        "Preventa · en 49 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3046,7 +3135,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 52 días"
+        "Preventa · en 51 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3088,7 +3177,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 148 días"
+        "Preventa · en 147 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3131,7 +3220,7 @@
       "highlights": [
         "Fusión muy recomendada",
         "Recinto top · aforo buscado",
-        "Preventa · en 156 días"
+        "Preventa · en 155 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3173,7 +3262,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 162 días"
+        "Preventa · en 161 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3797,7 +3886,7 @@
       "highlights": [
         "Recomendado para familias",
         "Recinto top · aforo buscado",
-        "Preventa · en 30 días"
+        "Preventa · en 29 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3837,7 +3926,7 @@
       "highlights": [
         "Gran festival en la isla",
         "Recinto top · aforo buscado",
-        "Preventa · en 98 días"
+        "Preventa · en 97 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3880,7 +3969,7 @@
       "highlights": [
         "Gran cita sinfónica",
         "Recinto top · aforo buscado",
-        "Preventa · en 127 días"
+        "Preventa · en 126 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3922,7 +4011,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 134 días"
+        "Preventa · en 133 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -3960,7 +4049,7 @@
       "urgency": "hot",
       "highlights": [
         "Gran festival en la isla",
-        "Preventa · en 141 días"
+        "Preventa · en 140 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4002,7 +4091,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 155 días"
+        "Preventa · en 154 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4293,7 +4382,7 @@
       "urgency": "recommended",
       "highlights": [
         "Para cinéfilos",
-        "Preventa · en 70 días"
+        "Preventa · en 69 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4335,7 +4424,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 133 días"
+        "Preventa · en 132 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4529,7 +4618,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 21 días"
+        "Preventa · en 20 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4574,7 +4663,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 22 días"
+        "Preventa · en 21 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4732,7 +4821,7 @@
       "urgency": "recommended",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 78 días"
+        "Preventa · en 77 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -4902,6 +4991,45 @@
       ]
     },
     {
+      "id": "tf-94b7eec53a31",
+      "title": "Año Nuevo en La Bowie",
+      "summary": "Sesión de música electrónica para celebrar el Año Nuevo en la sala La Bowie de La Laguna.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2027-01-01",
+      "venue": "La LagunaConcertelectronic",
+      "city": "La LagunaConcertelectronic",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/27/273693d827e06f23d245aaa5f6b0ae665e41417e686e8157783400586d69228e.webp",
+      "ticketUrl": "https://tenerife.music/events/ano-nuevo-la-bowie-20270101",
+      "sources": [
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/ano-nuevo-la-bowie-20270101"
+        }
+      ],
+      "hypeScore": 61,
+      "urgency": "normal",
+      "highlights": [
+        "Clásico de la noche lagunera"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-0c92f20bd219",
       "title": "WineSex Invierno",
       "summary": "Experiencia enogastronómica y escénica única en un entorno vinícola inigualable.",
@@ -5006,7 +5134,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 87 días"
+        "Preventa · en 86 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -5048,7 +5176,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 147 días"
+        "Preventa · en 146 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -5174,40 +5302,39 @@
       "alerts": []
     },
     {
-      "id": "tf-9f857201ea82",
-      "title": "Yexza Lara & Pablo Selnik",
-      "summary": "Concierto íntimo en directo de la mano de Yexza Lara y Pablo Selnik en Santa Cruz.",
-      "category": "musica",
+      "id": "tf-79f49e59693a",
+      "title": "We Are Infinity - Daytime Pool Party",
+      "summary": "Fiesta diurna en piscina en Costa Adeje con música electrónica y ambiente festivo para despedir el año.",
+      "category": "experiencias",
       "tags": [
-        "Música",
-        "Este finde / Ya"
+        "Música"
       ],
-      "startDate": "2026-12-24",
-      "venue": "Santa Cruz",
-      "city": "Santa Cruz",
-      "zone": "area-metro",
+      "startDate": "2026-12-31",
+      "venue": "Costa AdejeDaytime pool party",
+      "city": "Costa AdejeDaytime pool party",
+      "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/yexzaypablo_0.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/yexza-lara-pablo-selnik-tenerife-crudo-concierto-diciembre-2026-45084",
+      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/f6/f66eb569b29ffe495a04cfef51de5f35cd3daa1dd4b62fd5bbcccb370681bb30.webp",
+      "ticketUrl": "https://tenerife.music/events/we-are-infinity-20261231",
       "sources": [
         {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/yexza-lara-pablo-selnik-tenerife-crudo-concierto-diciembre-2026-45084"
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/we-are-infinity-20261231"
         }
       ],
-      "hypeScore": 59,
+      "hypeScore": 60,
       "urgency": "normal",
       "highlights": [
-        "Directo de gran calidad"
+        "Pool party de Fin de Año en el sur"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-23",
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -5486,7 +5613,7 @@
       "urgency": "recommended",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 85 días"
+        "Preventa · en 84 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -5530,6 +5657,147 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-22",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-6e549f94cb66",
+      "title": "FEEL THE TALENT",
+      "summary": "Gala de talentos en el Teatro Leal de La Laguna.",
+      "category": "teatro",
+      "tags": [
+        "Artes escénicas",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "timeText": "20:00",
+      "venue": "Teatro Leal",
+      "city": "San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-DhRCvvzgGB8.jpg",
+      "ticketUrl": "https://tickety.es/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/DhRCvvzgGB8/"
+        },
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/feel-the-talent-20261229"
+        },
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/27-festival-de-navidad-troveros-de-asieta-tenerife-leal-teatro-diciembre-2026-44745"
+        }
+      ],
+      "hypeScore": 58,
+      "urgency": "recommended",
+      "highlights": [
+        "Recinto top · aforo buscado",
+        "En 3 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-22",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-703952864931",
+      "title": "Gran Fiesta de Fin de Año 2026 en Arona",
+      "summary": "Celebración popular al aire libre para recibir el nuevo año con música y ambiente festivo en el sur.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Gratis"
+      ],
+      "startDate": "2026-12-31",
+      "timeText": "23:30",
+      "venue": "Arona · Sur de Tenerife",
+      "city": "Arona",
+      "zone": "sur",
+      "priceMin": 0,
+      "priceText": "Gratis",
+      "isFree": true,
+      "image": "https://www.arona.org/portals/0/agenda/92024_00000.jpg",
+      "ticketUrl": "https://www.arona.org/Agenda/ctl/Ver/mid/429?id=92024",
+      "sources": [
+        {
+          "id": "arona",
+          "name": "Agenda Arona (Sur)",
+          "url": "https://www.arona.org/Agenda/ctl/Ver/mid/429?id=92024"
+        },
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/DhXy8_6gv1I/"
+        }
+      ],
+      "hypeScore": 58,
+      "urgency": "normal",
+      "highlights": [
+        "En 2 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-23",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-c6a6fdd569fc",
+      "title": "DIA UNO",
+      "summary": "Concierto o evento de bienvenida al año en el Auditorio de Tenerife Adán Martín.",
+      "category": "musica",
+      "tags": [
+        "Música"
+      ],
+      "startDate": "2027-01-01",
+      "venue": "Santa Cruz de TenerifeClub night",
+      "city": "Santa Cruz de TenerifeClub night",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/f8/f8625e0262f00e430584f2627d58a941351c5aa8583f3b7e3c0fd4a5636e9b4e.webp",
+      "ticketUrl": "https://tenerife.music/events/dia-uno-20270101",
+      "sources": [
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/dia-uno-20270101"
+        }
+      ],
+      "hypeScore": 58,
+      "urgency": "normal",
+      "highlights": [
+        "Primer plan del año"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -5808,45 +6076,6 @@
       ]
     },
     {
-      "id": "tf-8a41da62f062",
-      "title": "Sumerr",
-      "summary": "Concierto de Sumerr en directo en Playa de las Américas.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "timeText": "21:30",
-      "venue": "Playa de las AméricasTodayConcertRuns on",
-      "city": "Playa de las AméricasTodayConcertRuns on",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/e2/e290ef4e2790a942fe96af1861696429c25a8c35446479c7d713935c28b75c0a.png",
-      "ticketUrl": "https://cafe.hardrock.com/tenerife/event-calendar.aspx?date=12/24/2026&display=event&eventid=2611408",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/sumerr-20261224"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-21",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
       "id": "tf-398220b91fb3",
       "title": "Garaje Malasaña",
       "summary": "Propuesta teatral contemporánea en el Auditorio de Adeje.",
@@ -5938,6 +6167,44 @@
       ]
     },
     {
+      "id": "tf-653e40cf5530",
+      "title": "Sumerr en concierto",
+      "summary": "Concierto en directo de Sumerr en Playa de las Américas para disfrutar de buena música en el sur de la isla.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-27",
+      "venue": "Playa de las AméricasConcert",
+      "city": "Playa de las AméricasConcert",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/e2/e290ef4e2790a942fe96af1861696429c25a8c35446479c7d713935c28b75c0a.png",
+      "ticketUrl": "https://tenerife.music/events/sumerr-20261227",
+      "sources": [
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/sumerr-20261227"
+        }
+      ],
+      "hypeScore": 56,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-79b01730998a",
       "title": "50.º Concierto de Fin de Año",
       "summary": "Cita clásica y tradicional para despedir el año con música en la Villa de La Orotava.",
@@ -5984,59 +6251,6 @@
       "firstSeenAt": "2026-12-17",
       "isNew": false,
       "alerts": []
-    },
-    {
-      "id": "tf-6e549f94cb66",
-      "title": "FEEL THE TALENT",
-      "summary": "Gala de talentos en el Teatro Leal de La Laguna.",
-      "category": "teatro",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2026-12-29",
-      "timeText": "20:00",
-      "venue": "Teatro Leal",
-      "city": "San Cristóbal de La Laguna",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "/uploads/ig-DhRCvvzgGB8.jpg",
-      "ticketUrl": "https://tickety.es/",
-      "sources": [
-        {
-          "id": "instagram-apify",
-          "name": "Instagram @quehacemoshoytenerife",
-          "url": "https://www.instagram.com/p/DhRCvvzgGB8/"
-        },
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/feel-the-talent-20261229"
-        },
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/27-festival-de-navidad-troveros-de-asieta-tenerife-leal-teatro-diciembre-2026-44745"
-        }
-      ],
-      "hypeScore": 56,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "En 3 fuentes"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "creditHandle": "@quehacemoshoytenerife",
-      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-22",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
     },
     {
       "id": "tf-6c0184f8c5b1",
@@ -6191,50 +6405,13 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 34 días"
+        "Preventa · en 33 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-18",
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-3858e193ed27",
-      "title": "TRASH CHRISTMAS 2026 @ Lolailo & Hombre Bala",
-      "summary": "Fiesta alternativa y gamberra para Nochebuena en el corazón de Santa Cruz.",
-      "category": "musica",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "timeText": "23:59",
-      "venue": "Hombre Bala / Lolailo",
-      "city": "Santa Cruz De Tenerife",
-      "zone": "area-metro",
-      "priceMin": 15,
-      "priceText": "Desde 15€",
-      "isFree": false,
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/dcd1fdbeb0220fa9b200489f08107e2c6391c985/00b9b0cc-d16e-46a5-a372-84defe2fe328.jpeg?v=1797977104",
-      "ticketUrl": "https://tickety.es/event/trash-christmas-2026-at-lolailo-hombre-bala",
-      "sources": [
-        {
-          "id": "tickety",
-          "name": "Tickety Canarias",
-          "url": "https://tickety.es/event/trash-christmas-2026-at-lolailo-hombre-bala"
-        }
-      ],
-      "hypeScore": 55,
-      "urgency": "normal",
-      "highlights": [
-        "Fiesta de Navidad"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
       "isNew": false,
       "alerts": []
     },
@@ -6275,6 +6452,43 @@
       "alerts": [
         "Recién anunciado"
       ]
+    },
+    {
+      "id": "tf-9d57fef96f25",
+      "title": "Proyección: El Gran Showman",
+      "summary": "Proyección especial del exitoso musical cinematográfico en Multicines Tenerife.",
+      "category": "cine-cultura",
+      "tags": [
+        "Artes escénicas",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "timeText": "19:00",
+      "venue": "Multicines Tenerife",
+      "city": "San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://www.ull.es/portal/agenda/wp-content/uploads/sites/3/2026/12/el-gran-showman.png",
+      "ticketUrl": "https://www.ull.es/portal/agenda/evento/proyeccion-de-la-pelicula-showman/",
+      "sources": [
+        {
+          "id": "ull",
+          "name": "Paraninfo y Agenda ULL",
+          "url": "https://www.ull.es/portal/agenda/evento/proyeccion-de-la-pelicula-showman/"
+        }
+      ],
+      "hypeScore": 55,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-16",
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d63255b3b2b8",
@@ -6390,42 +6604,6 @@
       ]
     },
     {
-      "id": "tf-9d57fef96f25",
-      "title": "Proyección: El Gran Showman",
-      "summary": "Proyección especial del exitoso musical cinematográfico en Multicines Tenerife.",
-      "category": "cine-cultura",
-      "tags": [
-        "Artes escénicas"
-      ],
-      "startDate": "2026-12-29",
-      "timeText": "19:00",
-      "venue": "Multicines Tenerife",
-      "city": "San Cristóbal de La Laguna",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://www.ull.es/portal/agenda/wp-content/uploads/sites/3/2026/12/el-gran-showman.png",
-      "ticketUrl": "https://www.ull.es/portal/agenda/evento/proyeccion-de-la-pelicula-showman/",
-      "sources": [
-        {
-          "id": "ull",
-          "name": "Paraninfo y Agenda ULL",
-          "url": "https://www.ull.es/portal/agenda/evento/proyeccion-de-la-pelicula-showman/"
-        }
-      ],
-      "hypeScore": 54,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-16",
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-4302f9d3fa7c",
       "title": "Just Music",
       "summary": "Sesión de música en directo y ambiente de fiesta diurna en Costa Adeje.",
@@ -6457,43 +6635,6 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-703952864931",
-      "title": "Gran Fiesta de Fin de Año 2026 en Arona",
-      "summary": "Celebración popular al aire libre para recibir el nuevo año con música y ambiente festivo en el sur.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-31",
-      "venue": "Arona · Sur de Tenerife",
-      "city": "Arona",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://www.arona.org/portals/0/agenda/92024_00000.jpg",
-      "ticketUrl": "https://www.arona.org/Agenda/ctl/Ver/mid/429?id=92024",
-      "sources": [
-        {
-          "id": "arona",
-          "name": "Agenda Arona (Sur)",
-          "url": "https://www.arona.org/Agenda/ctl/Ver/mid/429?id=92024"
-        }
-      ],
-      "hypeScore": 54,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-23",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -6663,8 +6804,8 @@
       ],
       "startDate": "2026-12-25",
       "timeText": "22:30",
-      "venue": "Playa de las AméricasClub nightRuns on",
-      "city": "Playa de las AméricasClub nightRuns on",
+      "venue": "Playa de las AméricasTodayClub nightRuns on",
+      "city": "Playa de las AméricasTodayClub nightRuns on",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
@@ -6701,8 +6842,8 @@
         "Este finde / Ya"
       ],
       "startDate": "2026-12-25",
-      "venue": "Playa de las AméricasConcert",
-      "city": "Playa de las AméricasConcert",
+      "venue": "Playa de las AméricasTodayConcert",
+      "city": "Playa de las AméricasTodayConcert",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
@@ -6766,6 +6907,84 @@
       "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
       "aiCurated": true,
       "firstSeenAt": "2026-12-23",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-c89d2195deb7",
+      "title": "La Sirenota",
+      "summary": "Espectáculo musical en directo para disfrutar en Santa Cruz de Tenerife.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "venue": "Municipio de Santa Cruz",
+      "city": "Municipio de Santa Cruz",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/leonmariner.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/la-sirenota-concierto-tenerife-2027-diciembre-45086",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/la-sirenota-concierto-tenerife-2027-diciembre-45086"
+        }
+      ],
+      "hypeScore": 53,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-23",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-e763a994f9bd",
+      "title": "Fin de Año Tailandés 2026",
+      "summary": "Despide el año en Fasnia con castillos hinchables, música infantil de Mimusic Kids Band, Orquesta Tropin, DJ Nua y cotillón.",
+      "category": "familia",
+      "tags": [],
+      "startDate": "2026-12-31",
+      "timeText": "14:00",
+      "venue": "Plaza Francisco Delgado Díaz Flores",
+      "city": "Fasnia",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-DhXywM9gPfP.jpg",
+      "ticketUrl": "https://www.instagram.com/p/DhXywM9gPfP/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/DhXywM9gPfP/"
+        }
+      ],
+      "hypeScore": 53,
+      "urgency": "normal",
+      "highlights": [
+        "Plan gratuito para toda la familia"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -6956,7 +7175,7 @@
       "urgency": "early-bird",
       "highlights": [
         "Recinto top · aforo buscado",
-        "Preventa · en 43 días"
+        "Preventa · en 42 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -7038,38 +7257,49 @@
       "alerts": []
     },
     {
-      "id": "tf-b7bef35752f5",
-      "title": "Bassline Kulture Xmas Edition · Sala El Nido",
-      "summary": "Edición navideña de Bassline Kulture con electrónica en directo en la Sala El Nido.",
+      "id": "tf-1332d854520e",
+      "title": "Homenaje a Manolo Escobar por Arturo Castillo",
+      "summary": "Concierto tributo dedicado a repasar los grandes éxitos del inolvidable artista español.",
       "category": "musica",
       "tags": [
         "Música",
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-24",
-      "venue": "Playa de las AméricasTodayClub night",
-      "city": "Playa de las AméricasTodayClub night",
+      "startDate": "2026-12-29",
+      "timeText": "20:00",
+      "venue": "Auditorio de Adeje",
+      "city": "Adeje",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/f6/f66eb569b29ffe495a04cfef51de5f35cd3daa1dd4b62fd5bbcccb370681bb30.webp",
-      "ticketUrl": "https://papagayotenerife.com/eventos/sala-el-nido-bassline-kulture-xmas-edition-thu-24th-december-2026-1",
+      "image": "/uploads/ig-Dg_EUS-i8o0.jpg",
+      "ticketUrl": "https://www.instagram.com/p/Dg_EUS-i8o0/",
       "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/Dg_EUS-i8o0/"
+        },
         {
           "id": "tenerife-music",
           "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/bassline-kulture-xmas-edition-sala-el-nido-20261224"
+          "url": "https://tenerife.music/events/homenaje-a-manolo-escobar-por-arturo-castillo-20261229"
         }
       ],
-      "hypeScore": 51,
-      "urgency": "normal",
-      "highlights": [],
+      "hypeScore": 52,
+      "urgency": "recommended",
+      "highlights": [
+        "Recinto top · aforo buscado",
+        "En 2 fuentes"
+      ],
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
       "aiCurated": true,
-      "firstSeenAt": "2026-12-17",
+      "firstSeenAt": "2026-12-16",
       "isNew": false,
       "alerts": []
     },
@@ -7111,137 +7341,8 @@
       "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
       "aiCurated": true,
       "firstSeenAt": "2026-12-19",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-1332d854520e",
-      "title": "Homenaje a Manolo Escobar por Arturo Castillo",
-      "summary": "Concierto tributo dedicado a repasar los grandes éxitos del inolvidable artista español.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-29",
-      "timeText": "20:00",
-      "venue": "Auditorio de Adeje",
-      "city": "Adeje",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "/uploads/ig-Dg_EUS-i8o0.jpg",
-      "ticketUrl": "https://www.instagram.com/p/Dg_EUS-i8o0/",
-      "sources": [
-        {
-          "id": "instagram-apify",
-          "name": "Instagram @quehacemoshoytenerife",
-          "url": "https://www.instagram.com/p/Dg_EUS-i8o0/"
-        },
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/homenaje-a-manolo-escobar-por-arturo-castillo-20261229"
-        }
-      ],
-      "hypeScore": 51,
-      "urgency": "recommended",
-      "highlights": [
-        "Recinto top · aforo buscado",
-        "En 2 fuentes"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "creditHandle": "@quehacemoshoytenerife",
-      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-16",
       "isNew": false,
       "alerts": []
-    },
-    {
-      "id": "tf-c89d2195deb7",
-      "title": "La Sirenota",
-      "summary": "Espectáculo musical en directo para disfrutar en Santa Cruz de Tenerife.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-29",
-      "venue": "Municipio de Santa Cruz",
-      "city": "Municipio de Santa Cruz",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/leonmariner.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/la-sirenota-concierto-tenerife-2027-diciembre-45086",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/la-sirenota-concierto-tenerife-2027-diciembre-45086"
-        }
-      ],
-      "hypeScore": 51,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-23",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-226aeaf65bf6",
-      "title": "Venezuela habla gaiteando",
-      "summary": "Encuentro musical con ritmos tradicionales venezolanos para disfrutar en La Laguna.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-30",
-      "venue": "La Laguna",
-      "city": "La Laguna",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/66/66fbb2c3413a20ca13ebde45e37fc507c2485a5c6dda7c108d086b52d7402d70.webp",
-      "ticketUrl": "https://tenerife.music/events/venezuela-habla-gaiteando-20261230",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/venezuela-habla-gaiteando-20261230"
-        },
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/iv-venezuela-habla-gaiteando-tenerife-leal-teatro-diciembre-2026-44746"
-        }
-      ],
-      "hypeScore": 51,
-      "urgency": "normal",
-      "highlights": [
-        "En 2 fuentes"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-23",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
     },
     {
       "id": "tf-d4dc090ac410",
@@ -7315,85 +7416,6 @@
       "alerts": []
     },
     {
-      "id": "tf-25d55a607ab4",
-      "title": "The Rock Travellers en La Orotava",
-      "summary": "Concierto de rock en directo para celebrar la víspera de Navidad en la Plaza de la Constitución.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "timeText": "12:00",
-      "venue": "Plaza de la Constitución",
-      "city": "La Orotava",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "/uploads/ig-DhH_OwehLpM.jpg",
-      "ticketUrl": "https://www.instagram.com/p/DhH_OwehLpM/",
-      "sources": [
-        {
-          "id": "instagram-apify",
-          "name": "Instagram @quehacemoshoytenerife",
-          "url": "https://www.instagram.com/p/DhH_OwehLpM/"
-        }
-      ],
-      "hypeScore": 50,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "creditHandle": "@quehacemoshoytenerife",
-      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-19",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-98b558d5a004",
-      "title": "We Are Infinity",
-      "summary": "Concierto en directo en Costa Adeje para vivir una noche única de música.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Costa AdejeTodayDaytime pool partyRuns on",
-      "city": "Costa AdejeTodayDaytime pool partyRuns on",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/b5/b52df0ba69c85fca9eab4276d910fbb4f3c5d5d7cadfc6637a32c913456faab9.webp",
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20261224"
-        }
-      ],
-      "hypeScore": 50,
-      "urgency": "normal",
-      "highlights": [
-        "Música en vivo"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-18",
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-b1f401f27b3d",
       "title": "La Loka",
       "summary": "Edición especial navideña de la popular fiesta La Loka en Arona.",
@@ -7403,8 +7425,8 @@
         "Este finde / Ya"
       ],
       "startDate": "2026-12-25",
-      "venue": "Playa de las AméricasClub nightReggaeton",
-      "city": "Playa de las AméricasClub nightReggaeton",
+      "venue": "Playa de las AméricasTodayClub nightReggaeton",
+      "city": "Playa de las AméricasTodayClub nightReggaeton",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
@@ -7428,10 +7450,8 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-19",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-12845e235580",
@@ -7443,14 +7463,14 @@
         "Este finde / Ya"
       ],
       "startDate": "2026-12-25",
-      "venue": "Playa de las AméricasClub night",
-      "city": "Playa de las AméricasClub night",
+      "venue": "Playa de las AméricasTodayClub night",
+      "city": "Playa de las AméricasTodayClub night",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
       "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/f6/f66eb569b29ffe495a04cfef51de5f35cd3daa1dd4b62fd5bbcccb370681bb30.webp",
-      "ticketUrl": "https://tenerife.music/events/desi-santa-sala-el-nido-20261225",
+      "ticketUrl": "https://papagayotenerife.com/eventos/sala-el-nido-desi-santa-fri-25th-december-2026",
       "sources": [
         {
           "id": "tenerife-music",
@@ -7544,6 +7564,45 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-20",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-c53b0927fcb2",
+      "title": "Navidad en La Orotava 2026",
+      "summary": "La Villa de La Orotava despliega su agenda navideña con belenes, actividades infantiles y ambiente festivo.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-26",
+      "venue": "Tenerife",
+      "city": "Tenerife",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-en-la-orotava-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-orotava-2026-tenerife-diciembre-enero-2027-44874",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-la-orotava-2026-tenerife-diciembre-enero-2027-44874"
+        }
+      ],
+      "hypeScore": 50,
+      "urgency": "normal",
+      "highlights": [
+        "Ruta de belenes y ambiente único"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -7683,41 +7742,6 @@
       "highlights": [
         "Tradición popular en el sur"
       ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-b54a7ca0f7be",
-      "title": "Concierto Santa Cecilia",
-      "summary": "Cita musical en La Orotava con el tradicional concierto en honor a Santa Cecilia, patrona de los músicos.",
-      "category": "musica",
-      "tags": [
-        "Artes escénicas",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-25",
-      "venue": "Villa de La Orotava",
-      "city": "La Orotava",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://www.laorotava.es/sites/default/files/agenda/WhatsApp-Image-2026-11-20-at-13.11.18.jpeg",
-      "ticketUrl": "https://www.laorotava.es/es/agenda/la-escuela-municipal-de-musica-y-danza-de-la-orotava-celebra-un-concierto-especial-de-santa",
-      "sources": [
-        {
-          "id": "laorotava",
-          "name": "Agenda La Orotava (Norte)",
-          "url": "https://www.laorotava.es/es/agenda/la-escuela-municipal-de-musica-y-danza-de-la-orotava-celebra-un-concierto-especial-de-santa"
-        }
-      ],
-      "hypeScore": 49,
-      "urgency": "normal",
-      "highlights": [],
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
@@ -7939,7 +7963,7 @@
       "hypeScore": 48,
       "urgency": "recommended",
       "highlights": [
-        "Preventa · en 16 días"
+        "Preventa · en 15 días"
       ],
       "isFutureRadar": false,
       "isSoldOut": false,
@@ -7987,28 +8011,27 @@
       "alerts": []
     },
     {
-      "id": "tf-a9a2acfd4e6d",
-      "title": "Nochebuena en Playa de las Américas",
-      "summary": "Fiesta y música en directo para celebrar la Nochebuena en el sur de la isla.",
-      "category": "musica",
+      "id": "tf-3171985de836",
+      "title": "Navidad en Garachico 2026",
+      "summary": "Celebración de la Navidad en Garachico con propuestas familiares y encanto tradicional en el norte de la isla.",
+      "category": "familia",
       "tags": [
-        "Música",
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-24",
-      "venue": "Playa de las AméricasTodayClub nightReggaeton",
-      "city": "Playa de las AméricasTodayClub nightReggaeton",
-      "zone": "sur",
+      "startDate": "2026-12-25",
+      "venue": "Garachico",
+      "city": "Garachico",
+      "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/47/47aa16de17e87f0a906e1f06955114d7cea79fba9eb4e6b06c3d68dc35ad63e5.webp",
-      "ticketUrl": "https://papagayotenerife.com/eventos/nochebuena-x-la-loka-2",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/garachico-navidad-2026-tenerife.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-garachico-2026-tenerife-diciembre-enero-45014",
       "sources": [
         {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/nochebuena-20261224"
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-garachico-2026-tenerife-diciembre-enero-45014"
         }
       ],
       "hypeScore": 46,
@@ -8018,45 +8041,11 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-17",
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-4b925ee106b5",
-      "title": "Christmas Special",
-      "summary": "Especial de Navidad con música en directo en Playa de las Américas.",
-      "category": "musica",
-      "tags": [
-        "Música",
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Playa de las AméricasTodayClub night",
-      "city": "Playa de las AméricasTodayClub night",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/83/836b3461b4af204bb706331528ecf59d2d0f93bc3ce3b7ca5e6bbc036d7a48ff.webp",
-      "ticketUrl": "https://www.trampstenerife.com",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/christmas-special-20261224"
-        }
-      ],
-      "hypeScore": 46,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-17",
-      "isNew": false,
-      "alerts": []
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-ae6b6fcd49be",
@@ -8174,6 +8163,41 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-19",
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-d934fc6650d3",
+      "title": "Navidad en Arona 2026 - 2027",
+      "summary": "Actividades navideñas en Arona con espectáculos familiares, talleres y animación en el sur de Tenerife.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-26",
+      "venue": "Arona",
+      "city": "Arona",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-arona-la-magia-de-encontrarnos.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-arona-2026-2027-tenerife-diciembre-enero-44991",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-arona-2026-2027-tenerife-diciembre-enero-44991"
+        }
+      ],
+      "hypeScore": 46,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -8404,27 +8428,27 @@
       "alerts": []
     },
     {
-      "id": "tf-4fce3662aafc",
-      "title": "Feria de Navidad de La Orotava",
-      "summary": "Feria comercial, artesanal y navideña en las calles de La Orotava.",
+      "id": "tf-c49337e9b7eb",
+      "title": "Navidad en Icod de Los Vinos 2026 - 2027",
+      "summary": "Agenda de Navidad en Icod de Los Vinos con actividades infantiles, mercadillos y eventos para toda la familia.",
       "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-24",
-      "venue": "La Orotava",
-      "city": "La Orotava",
+      "startDate": "2026-12-25",
+      "venue": "Icod de Los Vinos",
+      "city": "Icod de Los Vinos",
       "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/feria-de-la-navidad-orotava-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/feria-de-navidad-la-orotava-2026-tenerife-noviembre-diciembre-44634",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-icod-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-icod-de-los-vinos-2026-2027-tenerife-diciembre-45013",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/feria-de-navidad-la-orotava-2026-tenerife-noviembre-diciembre-44634"
+          "url": "https://lagenda.org/programacion/navidad-en-icod-de-los-vinos-2026-2027-tenerife-diciembre-45013"
         }
       ],
       "hypeScore": 45,
@@ -8434,46 +8458,44 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
       ]
     },
     {
-      "id": "tf-398aa8c9c20c",
-      "title": "Navidad en La Laguna",
-      "summary": "Ambiente navideño y actividades culturales para disfrutar en familia en La Laguna.",
+      "id": "tf-df86b4f3b99f",
+      "title": "Navidad en Los Realejos 2026 - 2027",
+      "summary": "Programación navideña en Los Realejos llena de actividades familiares, espectáculos y tradición.",
       "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
       "startDate": "2026-12-25",
-      "venue": "Municipio de San Cristóbal de La Laguna",
-      "city": "Municipio de San Cristóbal de La Laguna",
-      "zone": "area-metro",
+      "venue": "Realejos",
+      "city": "Realejos",
+      "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/la-laguna-tu-hogar-navidad-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-laguna-2026-2027-tenerife-diciembre-enero-45011",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-realejos-2026-2027.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-los-realejos-2026-2027-tenerife-diciembre-enero-45000",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-la-laguna-2026-2027-tenerife-diciembre-enero-45011"
+          "url": "https://lagenda.org/programacion/navidad-en-los-realejos-2026-2027-tenerife-diciembre-enero-45000"
         }
       ],
       "hypeScore": 45,
       "urgency": "normal",
-      "highlights": [
-        "Planes navideños populares"
-      ],
+      "highlights": [],
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -8744,6 +8766,124 @@
       "alerts": []
     },
     {
+      "id": "tf-e9642b9ab17c",
+      "title": "La Ruta de los Deseos en Guaza",
+      "summary": "Recorrido y animación navideña por las calles de Guaza dentro de la agenda cultural de Arona.",
+      "category": "experiencias",
+      "tags": [
+        "Experiencia",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "venue": "Arona · Sur de Tenerife",
+      "city": "Arona",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://www.arona.org/portals/0/agenda/91956_00000.jpg",
+      "ticketUrl": "https://www.arona.org/Agenda/ctl/Ver/mid/429?id=91956",
+      "sources": [
+        {
+          "id": "arona",
+          "name": "Agenda Arona (Sur)",
+          "url": "https://www.arona.org/Agenda/ctl/Ver/mid/429?id=91956"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-23",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-13c3cddb3bc1",
+      "title": "Transformers",
+      "summary": "Animación y encuentro infantil con los personajes de Transformers en La Laguna.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "timeText": "18:00",
+      "venue": "Plaza del Cristo",
+      "city": "San Cristóbal de La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-DhJhiqJNtsj.webp",
+      "ticketUrl": "https://www.instagram.com/p/DhJhiqJNtsj/",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/DhJhiqJNtsj/"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-20",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-ea860746bea0",
+      "title": "Charlas de Cine: El gran showman",
+      "summary": "Proyección especial en VOSE de El gran showman con coloquio posterior en Multicines Tenerife.",
+      "category": "cine-cultura",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "timeText": "19:00",
+      "venue": "Multicines Tenerife",
+      "city": "La Laguna",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "/uploads/ig-DhRCZtEANaY.jpg",
+      "ticketUrl": "https://multicinestenerife.com",
+      "sources": [
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/DhRCZtEANaY/"
+        }
+      ],
+      "hypeScore": 45,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-23",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-f72ebfab467e",
       "title": "Dj Chavez",
       "summary": "Noche de música y sesión de DJ en Playa de las Américas.",
@@ -8890,41 +9030,78 @@
       "alerts": []
     },
     {
-      "id": "tf-199509d772c1",
-      "title": "Música en directo",
-      "summary": "Concierto y música en directo para despedir el año.",
-      "category": "musica",
+      "id": "tf-6eee4eb9b5f6",
+      "title": "Navidad en Guía de Isora 2026 - 2027",
+      "summary": "Programación de Navidad en Guía de Isora con propuestas culturales y de ocio para toda la familia.",
+      "category": "familia",
       "tags": [
-        "Música"
+        "Este finde / Ya"
       ],
-      "startDate": "2026-12-31",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
+      "startDate": "2026-12-26",
+      "venue": "Guía de Isora",
+      "city": "Guía de Isora",
+      "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/guia-isora-navidad-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-guia-de-isora-2026-2027-tenerife-diciembre-enero-44957",
       "sources": [
         {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20261231"
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-guia-de-isora-2026-2027-tenerife-diciembre-enero-44957"
         }
       ],
       "hypeScore": 44,
       "urgency": "normal",
-      "highlights": [
-        "Fin de año"
-      ],
+      "highlights": [],
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-aabaea573fbe",
+      "title": "Navidad en Tacoronte 2026 - 2027",
+      "summary": "Agenda de Navidad en Tacoronte con propuestas familiares, música y actividades tradicionales.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-26",
+      "venue": "Municipio de Tacoronte",
+      "city": "Municipio de Tacoronte",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-tacoronte-2026-2027.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-tacoronte-2026-2027-tenerife-diciembre-enero-45001",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-tacoronte-2026-2027-tenerife-diciembre-enero-45001"
+        }
+      ],
+      "hypeScore": 44,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
       "id": "tf-c60269998aa0",
@@ -9019,7 +9196,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270212",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9057,7 +9234,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270219",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9095,7 +9272,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270226",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9133,7 +9310,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270305",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9171,7 +9348,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270312",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9209,7 +9386,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270319",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9247,7 +9424,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270326",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9285,7 +9462,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270402",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9323,7 +9500,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270409",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9361,7 +9538,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270416",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9399,7 +9576,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270423",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9437,7 +9614,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270430",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9475,7 +9652,7 @@
       "priceText": "Consultar",
       "isFree": false,
       "image": null,
-      "ticketUrl": "https://tenerife.music/events/arrival-20270507",
+      "ticketUrl": "https://www.trampstenerife.com",
       "sources": [
         {
           "id": "tenerife-music",
@@ -9541,8 +9718,8 @@
         "Este finde / Ya"
       ],
       "startDate": "2026-12-25",
-      "venue": "Costa AdejeDaytime pool partyRuns on",
-      "city": "Costa AdejeDaytime pool partyRuns on",
+      "venue": "Costa AdejeTodayDaytime pool partyRuns on",
+      "city": "Costa AdejeTodayDaytime pool partyRuns on",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
@@ -9564,10 +9741,8 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-19",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-bff62780e998",
@@ -9580,8 +9755,8 @@
       ],
       "startDate": "2026-12-25",
       "timeText": "22:00",
-      "venue": "Playa de las AméricasClub nightAfro houseRuns",
-      "city": "Playa de las AméricasClub nightAfro houseRuns",
+      "venue": "Playa de las AméricasTodayClub nightAfro hous",
+      "city": "Playa de las AméricasTodayClub nightAfro hous",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
@@ -9603,10 +9778,8 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-19",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-fc9137389eb7",
@@ -9644,27 +9817,72 @@
       "alerts": []
     },
     {
-      "id": "tf-e9642b9ab17c",
-      "title": "La Ruta de los Deseos en Guaza",
-      "summary": "Recorrido y animación navideña por las calles de Guaza dentro de la agenda cultural de Arona.",
-      "category": "experiencias",
+      "id": "tf-6059c10be9fe",
+      "title": "Al calor de los cuentos",
+      "summary": "Encuentro de narración oral con historias acogedoras para disfrutar de una tarde cultural en La Orotava.",
+      "category": "cine-cultura",
       "tags": [
-        "Experiencia"
+        "Este finde / Ya"
       ],
       "startDate": "2026-12-29",
-      "venue": "Arona · Sur de Tenerife",
-      "city": "Arona",
+      "timeText": "12:00",
+      "venue": "Villa de La Orotava",
+      "city": "La Orotava",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://www.laorotava.es/sites/default/files/agenda/WhatsApp-Image-2026-12-10-at-10.30.46-%282%29.jpeg",
+      "ticketUrl": "https://www.laorotava.es/es/agenda/al-calor-de-los-cuentos",
+      "sources": [
+        {
+          "id": "laorotava",
+          "name": "Agenda La Orotava (Norte)",
+          "url": "https://www.laorotava.es/es/agenda/al-calor-de-los-cuentos"
+        },
+        {
+          "id": "instagram-apify",
+          "name": "Instagram @quehacemoshoytenerife",
+          "url": "https://www.instagram.com/p/DhKk-4VAwRd/"
+        }
+      ],
+      "hypeScore": 43,
+      "urgency": "normal",
+      "highlights": [
+        "En 2 fuentes"
+      ],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "creditHandle": "@quehacemoshoytenerife",
+      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+      "aiCurated": true,
+      "isNew": false,
+      "alerts": []
+    },
+    {
+      "id": "tf-aef8950f9e8c",
+      "title": "Juraj en Playa de las Américas",
+      "summary": "Sesión de música en directo dentro de la oferta de ocio nocturno del sur de la isla.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "venue": "Playa de las AméricasConcert",
+      "city": "Playa de las AméricasConcert",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://www.arona.org/portals/0/agenda/91956_00000.jpg",
-      "ticketUrl": "https://www.arona.org/Agenda/ctl/Ver/mid/429?id=91956",
+      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/66/66fbb2c3413a20ca13ebde45e37fc507c2485a5c6dda7c108d086b52d7402d70.webp",
+      "ticketUrl": "https://tenerife.music/events/juraj-20261229",
       "sources": [
         {
-          "id": "arona",
-          "name": "Agenda Arona (Sur)",
-          "url": "https://www.arona.org/Agenda/ctl/Ver/mid/429?id=91956"
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/juraj-20261229"
         }
       ],
       "hypeScore": 43,
@@ -9681,26 +9899,28 @@
       ]
     },
     {
-      "id": "tf-13c3cddb3bc1",
-      "title": "Transformers",
-      "summary": "Animación y encuentro infantil con los personajes de Transformers en La Laguna.",
-      "category": "familia",
-      "tags": [],
+      "id": "tf-1cd3c75ded16",
+      "title": "Tramps Anthems",
+      "summary": "Noche de grandes éxitos de club y música en directo en el sur de Tenerife.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Este finde / Ya"
+      ],
       "startDate": "2026-12-29",
-      "timeText": "18:00",
-      "venue": "Plaza del Cristo",
-      "city": "San Cristóbal de La Laguna",
-      "zone": "area-metro",
+      "venue": "Playa de las AméricasClub nighthouse",
+      "city": "Playa de las AméricasClub nighthouse",
+      "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "/uploads/ig-DhJhiqJNtsj.webp",
-      "ticketUrl": "https://www.instagram.com/p/DhJhiqJNtsj/",
+      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/32/324eb54c1f7752b9a795b405ab7ac88dfe2bc32d9be70ae27811ab6853182e50.webp",
+      "ticketUrl": "https://tenerife.music/events/tramps-anthems-20261229",
       "sources": [
         {
-          "id": "instagram-apify",
-          "name": "Instagram @quehacemoshoytenerife",
-          "url": "https://www.instagram.com/p/DhJhiqJNtsj/"
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/tramps-anthems-20261229"
         }
       ],
       "hypeScore": 43,
@@ -9709,46 +9929,6 @@
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
-      "creditHandle": "@quehacemoshoytenerife",
-      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-20",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-ea860746bea0",
-      "title": "Charlas de Cine: El gran showman",
-      "summary": "Proyección especial en VOSE de El gran showman con coloquio posterior en Multicines Tenerife.",
-      "category": "cine-cultura",
-      "tags": [],
-      "startDate": "2026-12-29",
-      "timeText": "19:00",
-      "venue": "Multicines Tenerife",
-      "city": "La Laguna",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "/uploads/ig-DhRCZtEANaY.jpg",
-      "ticketUrl": "https://multicinestenerife.com",
-      "sources": [
-        {
-          "id": "instagram-apify",
-          "name": "Instagram @quehacemoshoytenerife",
-          "url": "https://www.instagram.com/p/DhRCZtEANaY/"
-        }
-      ],
-      "hypeScore": 43,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "creditHandle": "@quehacemoshoytenerife",
-      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
       "aiCurated": true,
       "firstSeenAt": "2026-12-23",
       "isNew": true,
@@ -9867,27 +10047,27 @@
       ]
     },
     {
-      "id": "tf-46ed44a655c0",
-      "title": "Navidad en Arona",
-      "summary": "Conjunto de eventos, pasacalles y actividades familiares en Arona.",
+      "id": "tf-c5132e6deabc",
+      "title": "Navidad en La Guancha 2026",
+      "summary": "Programación navideña familiar en La Guancha con actividades tradicionales, talleres y propuestas para todas las edades.",
       "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-24",
-      "venue": "Arona",
-      "city": "Arona",
-      "zone": "sur",
+      "startDate": "2026-12-25",
+      "venue": "Municipio de La Guancha",
+      "city": "Municipio de La Guancha",
+      "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-arona-la-magia-de-encontrarnos.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-arona-2026-2027-tenerife-diciembre-enero-44992",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-guancha-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-guancha-2026-tenerife-diciembre-enero-2027-44943",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-arona-2026-2027-tenerife-diciembre-enero-44992"
+          "url": "https://lagenda.org/programacion/navidad-en-la-guancha-2026-tenerife-diciembre-enero-2027-44943"
         }
       ],
       "hypeScore": 42,
@@ -9897,34 +10077,34 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
       ]
     },
     {
-      "id": "tf-1c0ab5e301b3",
-      "title": "Navidad en Los Realejos",
-      "summary": "Tradiciones, belenes y actividades festivas en Los Realejos.",
+      "id": "tf-5da6c296c3d3",
+      "title": "Navidad en Tegueste 2026",
+      "summary": "Agenda navideña de Tegueste con propuestas culturales y de ocio familiar para disfrutar de las fiestas en el municipio.",
       "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-24",
-      "venue": "Realejos",
-      "city": "Realejos",
-      "zone": "norte",
+      "startDate": "2026-12-25",
+      "venue": "Tegueste",
+      "city": "Tegueste",
+      "zone": "area-metro",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-realejos-2026-2027.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-los-realejos-2026-2027-tenerife-diciembre-enero-45000",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-tegueste-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-tegueste-2026-programa-eventos-diciembre-enero-44759",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-los-realejos-2026-2027-tenerife-diciembre-enero-45000"
+          "url": "https://lagenda.org/programacion/navidad-en-tegueste-2026-programa-eventos-diciembre-enero-44759"
         }
       ],
       "hypeScore": 42,
@@ -9934,34 +10114,34 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
       ]
     },
     {
-      "id": "tf-48845de123e5",
-      "title": "Navidad en Icod de Los Vinos",
-      "summary": "Actividades tradicionales y ocio familiar en Icod de los Vinos.",
+      "id": "tf-82682aad3d0a",
+      "title": "Navidad en El Sauzal 2026 - 2027",
+      "summary": "Propuestas navideñas para disfrutar en familia en El Sauzal con actividades culturales y lúdicas.",
       "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-24",
-      "venue": "Icod de Los Vinos",
-      "city": "Icod de Los Vinos",
+      "startDate": "2026-12-25",
+      "venue": "Municipio de El Sauzal",
+      "city": "Municipio de El Sauzal",
       "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-icod-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-icod-de-los-vinos-2026-2027-tenerife-diciembre-45013",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-sauzal2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-el-sauzal-2026-2027-tenerife-diciembre-enero-44956",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-icod-de-los-vinos-2026-2027-tenerife-diciembre-45013"
+          "url": "https://lagenda.org/programacion/navidad-en-el-sauzal-2026-2027-tenerife-diciembre-enero-44956"
         }
       ],
       "hypeScore": 42,
@@ -9971,44 +10151,7 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-c52de1796d8a",
-      "title": "Navidad en Garachico",
-      "summary": "Ambiente navideño y actos culturales en el casco histórico de Garachico.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Garachico",
-      "city": "Garachico",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/garachico-navidad-2026-tenerife.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-garachico-2026-tenerife-diciembre-enero-45014",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-garachico-2026-tenerife-diciembre-enero-45014"
-        }
-      ],
-      "hypeScore": 42,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -10050,6 +10193,43 @@
       "alerts": []
     },
     {
+      "id": "tf-71e5e53cdf14",
+      "title": "Navidad en Güímar 2026",
+      "summary": "Actividades navideñas en Güímar pensadas para el disfrute de toda la familia durante las fiestas.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-26",
+      "venue": "Municipio de Güímar",
+      "city": "Municipio de Güímar",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-guimar-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-guimar-2026-tenerife-diciembre-enero-2027-44872",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-guimar-2026-tenerife-diciembre-enero-2027-44872"
+        }
+      ],
+      "hypeScore": 42,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-0adde040ec87",
       "title": "Navidad en Adeje",
       "summary": "Eventos, iluminación y actividades familiares en Adeje.",
@@ -10059,18 +10239,18 @@
       ],
       "startDate": "2026-12-26",
       "venue": "Adeje",
-      "city": "Adeje",
+      "city": "Tenerife",
       "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
       "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-adeje-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-adeje-2026-2027-tenerife-noviembre-diciembre-enero-44703",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-adeje-2026-2027-44702",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-adeje-2026-2027-tenerife-noviembre-diciembre-enero-44703"
+          "url": "https://lagenda.org/programacion/navidad-en-adeje-2026-2027-44702"
         }
       ],
       "hypeScore": 42,
@@ -10081,6 +10261,43 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-24",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-770552888d5b",
+      "title": "Navidad en Santa Úrsula 2026 - 2027",
+      "summary": "Agenda navideña de Santa Úrsula con actividades para los más pequeños y eventos comunitarios.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-26",
+      "venue": "Municipio de Santa Úrsula",
+      "city": "Municipio de Santa Úrsula",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-santa-ursula-2026-2027.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-santa-ursula-2026-2027-tenerife-diciembre-enero-45004",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-santa-ursula-2026-2027-tenerife-diciembre-enero-45004"
+        }
+      ],
+      "hypeScore": 42,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -10156,48 +10373,6 @@
       "alerts": []
     },
     {
-      "id": "tf-6059c10be9fe",
-      "title": "Al calor de los cuentos",
-      "summary": "Encuentro de narración oral con historias acogedoras para disfrutar de una tarde cultural en La Orotava.",
-      "category": "cine-cultura",
-      "tags": [],
-      "startDate": "2026-12-29",
-      "timeText": "12:00",
-      "venue": "Villa de La Orotava",
-      "city": "La Orotava",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://www.laorotava.es/sites/default/files/agenda/WhatsApp-Image-2026-12-10-at-10.30.46-%282%29.jpeg",
-      "ticketUrl": "https://www.laorotava.es/es/agenda/al-calor-de-los-cuentos",
-      "sources": [
-        {
-          "id": "laorotava",
-          "name": "Agenda La Orotava (Norte)",
-          "url": "https://www.laorotava.es/es/agenda/al-calor-de-los-cuentos"
-        },
-        {
-          "id": "instagram-apify",
-          "name": "Instagram @quehacemoshoytenerife",
-          "url": "https://www.instagram.com/p/DhKk-4VAwRd/"
-        }
-      ],
-      "hypeScore": 42,
-      "urgency": "normal",
-      "highlights": [
-        "En 2 fuentes"
-      ],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "creditHandle": "@quehacemoshoytenerife",
-      "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
-      "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-65ba260a5c2e",
       "title": "'Exvoto Pirata', de RRD",
       "summary": "Nueva exposición de arte contemporáneo abierta al público en el TEA Tenerife Espacio de las Artes.",
@@ -10264,80 +10439,6 @@
       "aiCurated": true,
       "isNew": false,
       "alerts": []
-    },
-    {
-      "id": "tf-aef8950f9e8c",
-      "title": "Juraj en Playa de las Américas",
-      "summary": "Sesión de música en directo dentro de la oferta de ocio nocturno del sur de la isla.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-29",
-      "venue": "Playa de las AméricasConcert",
-      "city": "Playa de las AméricasConcert",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/66/66fbb2c3413a20ca13ebde45e37fc507c2485a5c6dda7c108d086b52d7402d70.webp",
-      "ticketUrl": "https://tenerife.music/events/juraj-20261229",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/juraj-20261229"
-        }
-      ],
-      "hypeScore": 41,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-23",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-1cd3c75ded16",
-      "title": "Tramps Anthems",
-      "summary": "Noche de grandes éxitos de club y música en directo en el sur de Tenerife.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2026-12-29",
-      "venue": "Playa de las AméricasClub nighthouse",
-      "city": "Playa de las AméricasClub nighthouse",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://media.tenerife.music/cdn-cgi/image/width=2000,format=auto/images/32/324eb54c1f7752b9a795b405ab7ac88dfe2bc32d9be70ae27811ab6853182e50.webp",
-      "ticketUrl": "https://tenerife.music/events/tramps-anthems-20261229",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/tramps-anthems-20261229"
-        }
-      ],
-      "hypeScore": 41,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-23",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
     },
     {
       "id": "tf-0c05d01f4ba3",
@@ -10614,6 +10715,117 @@
       ]
     },
     {
+      "id": "tf-8d30ddd7d973",
+      "title": "Navidad en Arafo 2026 - 2027",
+      "summary": "Programación especial de Navidad en Arafo con eventos familiares, música y actividades tradicionales.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-25",
+      "venue": "Municipio de Arafo",
+      "city": "Municipio de Arafo",
+      "zone": "sur",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-arafo-2026-2027.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-arafo-2026-2027-tenerife-diciembre-enero-45002",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-arafo-2026-2027-tenerife-diciembre-enero-45002"
+        }
+      ],
+      "hypeScore": 40,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-b859bcc705f4",
+      "title": "Navidad en La Matanza 2026",
+      "summary": "Propuestas de ocio familiar y tradicional para celebrar la Navidad en el municipio de La Matanza.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-26",
+      "venue": "Municipio de La Matanza",
+      "city": "Municipio de La Matanza",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-matanza-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-matanza-de-acentejo-2026-tenerife-diciembre-44953",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-la-matanza-de-acentejo-2026-tenerife-diciembre-44953"
+        }
+      ],
+      "hypeScore": 40,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-4932b03b567f",
+      "title": "Navidad en La Victoria de Acentejo 2026 - 2027",
+      "summary": "Celebración navideña en La Victoria de Acentejo con actividades pensadas para el público familiar.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "venue": "La Victoria de Acentejo",
+      "city": "La Victoria de Acentejo",
+      "zone": "norte",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-vicotria-acentejo-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-victoria-de-acentejo-2026-2027-tenerife-diciembre-44937",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-la-victoria-de-acentejo-2026-2027-tenerife-diciembre-44937"
+        }
+      ],
+      "hypeScore": 40,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
       "id": "tf-0d510df29f97",
       "title": "Talleres de creación navideña",
       "summary": "Actividad creativa para elaborar adornos y manualidades propias de la Navidad en La Orotava.",
@@ -10761,76 +10973,6 @@
       "alerts": []
     },
     {
-      "id": "tf-9f954088b860",
-      "title": "Música en directo",
-      "summary": "Sesión de música en directo en Tenerife.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-01-07",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270107"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-96720851a46b",
-      "title": "Música en directo",
-      "summary": "Música en directo en la isla.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-01-14",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270114"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-6726bc081cc4",
       "title": "Pedro González. El nacimiento de una colección",
       "summary": "Repasando la trayectoria y obra del maestro Pedro González.",
@@ -10896,76 +11038,6 @@
       "alerts": []
     },
     {
-      "id": "tf-87f7c3828950",
-      "title": "Música en directo",
-      "summary": "Noche de música en directo.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-01-21",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270121"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-344e950741d5",
-      "title": "Música en directo",
-      "summary": "Actuación musical en directo en Tenerife.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-01-28",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270128"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
-    },
-    {
       "id": "tf-5bb52ebb46fe",
       "title": "Saberes y sabores: vinos y patrimonio gastronómico de Canarias",
       "summary": "Curso de extensión universitaria dedicado a poner en valor los vinos y la gastronomía tradicional canaria.",
@@ -10996,76 +11068,6 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-83a3be2957b6",
-      "title": "Música en directo",
-      "summary": "Música en directo para amenizar la noche.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-02-04",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270204"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-82e1a0484666",
-      "title": "Música en directo",
-      "summary": "Concierto en directo en Tenerife.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-02-11",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270211"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
       "isNew": false,
       "alerts": []
     },
@@ -11102,27 +11104,25 @@
       "alerts": []
     },
     {
-      "id": "tf-048889dd771f",
-      "title": "Música en directo",
-      "summary": "Música en directo en la isla.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-02-18",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
+      "id": "tf-77eda4d1c434",
+      "title": "Campamentos Navidad 2026",
+      "summary": "Campamentos navideños organizados en La Orotava con actividades lúdicas y educativas para los más pequeños durante las vacaciones.",
+      "category": "familia",
+      "tags": [],
+      "startDate": "2027-12-23",
+      "venue": "Villa de La Orotava",
+      "city": "La Orotava",
+      "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
+      "image": "https://www.laorotava.es/sites/default/files/agenda/WhatsApp-Image-2026-11-20-at-14.23.40.jpeg",
+      "ticketUrl": "https://www.laorotava.es/es/agenda/gratuitos-2026",
       "sources": [
         {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270218"
+          "id": "laorotava",
+          "name": "Agenda La Orotava (Norte)",
+          "url": "https://www.laorotava.es/es/agenda/gratuitos-2026"
         }
       ],
       "hypeScore": 40,
@@ -11132,137 +11132,34 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
+      "firstSeenAt": "2026-12-25",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
     },
     {
-      "id": "tf-abb95ee7a3d0",
-      "title": "Música en directo",
-      "summary": "Sesión musical en directo en Tenerife.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-02-25",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270225"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-92a5d8bb3f6a",
-      "title": "Música en directo",
-      "summary": "Música en directo en Tenerife.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-03-04",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270304"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-202e7ea6d377",
-      "title": "Música en directo",
-      "summary": "Noche de música en directo.",
-      "category": "musica",
-      "tags": [
-        "Música"
-      ],
-      "startDate": "2027-03-11",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": null,
-      "ticketUrl": "https://www.kalunabeachclub.com/",
-      "sources": [
-        {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/we-are-infinity-20270311"
-        }
-      ],
-      "hypeScore": 40,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-15",
-      "isNew": false,
-      "alerts": []
-    },
-    {
-      "id": "tf-aeccc725824b",
-      "title": "Navidad en La Victoria de Acentejo",
-      "summary": "Programa de actividades festivas, culturales y familiares en La Victoria de Acentejo.",
+      "id": "tf-f33061c3e20f",
+      "title": "Navidad en El Tanque 2026",
+      "summary": "Actividades navideñas para toda la familia en El Tanque con ambiente festivo y propuestas locales.",
       "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-24",
-      "venue": "La Victoria de Acentejo",
-      "city": "La Victoria de Acentejo",
+      "startDate": "2026-12-25",
+      "venue": "El Tanque",
+      "city": "El Tanque",
       "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-vicotria-acentejo-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-victoria-de-acentejo-2026-2027-tenerife-diciembre-44937",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-el-tanque.2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-el-tanque-2026-tenerife-44870",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-la-victoria-de-acentejo-2026-2027-tenerife-diciembre-44937"
+          "url": "https://lagenda.org/programacion/navidad-en-el-tanque-2026-tenerife-44870"
         }
       ],
       "hypeScore": 39,
@@ -11272,266 +11169,7 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-8b679205df43",
-      "title": "Navidad en Tegueste",
-      "summary": "Agenda de actos tradicionales y familiares para celebrar la Navidad en Tegueste.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Tegueste",
-      "city": "Tegueste",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-tegueste-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-tegueste-2026-programa-eventos-diciembre-enero-44759",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-tegueste-2026-programa-eventos-diciembre-enero-44759"
-        }
-      ],
-      "hypeScore": 39,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-a28ac572caf6",
-      "title": "Navidad en Güímar",
-      "summary": "Programación municipal de actos navideños para toda la familia en Güímar.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Municipio de Güímar",
-      "city": "Municipio de Güímar",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-guimar-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-guimar-2026-tenerife-diciembre-enero-2027-44872",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-guimar-2026-tenerife-diciembre-enero-2027-44872"
-        }
-      ],
-      "hypeScore": 39,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-64e1e009dc16",
-      "title": "Navidad en Tacoronte",
-      "summary": "Agenda navideña con propuestas culturales y de ocio en Tacoronte.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Municipio de Tacoronte",
-      "city": "Municipio de Tacoronte",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-tacoronte-2026-2027.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-tacoronte-2026-2027-tenerife-diciembre-enero-45001",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-tacoronte-2026-2027-tenerife-diciembre-enero-45001"
-        }
-      ],
-      "hypeScore": 39,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-be04368a828a",
-      "title": "Navidad en La Matanza",
-      "summary": "Eventos culturales y familiares programados para la Navidad en La Matanza.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Municipio de La Matanza",
-      "city": "Municipio de La Matanza",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-matanza-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-matanza-de-acentejo-2026-tenerife-diciembre-44953",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-la-matanza-de-acentejo-2026-tenerife-diciembre-44953"
-        }
-      ],
-      "hypeScore": 39,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-1e1c5e7d79fb",
-      "title": "Navidad en El Sauzal",
-      "summary": "Agenda de actividades culturales y familiares para vivir la Navidad en El Sauzal.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Municipio de El Sauzal",
-      "city": "Municipio de El Sauzal",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-sauzal2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-el-sauzal-2026-2027-tenerife-diciembre-enero-44956",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-el-sauzal-2026-2027-tenerife-diciembre-enero-44956"
-        }
-      ],
-      "hypeScore": 39,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-21",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-c96b6e84cc78",
-      "title": "Navidad en Santa Úrsula",
-      "summary": "Propuestas de ocio familiar y actos navideños en Santa Úrsula.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Municipio de Santa Úrsula",
-      "city": "Municipio de Santa Úrsula",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-santa-ursula-2026-2027.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-santa-ursula-2026-2027-tenerife-diciembre-enero-45004",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-santa-ursula-2026-2027-tenerife-diciembre-enero-45004"
-        }
-      ],
-      "hypeScore": 39,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-98dd8d03664e",
-      "title": "Navidad en Guía de Isora",
-      "summary": "Programa de fiestas y actividades navideñas en Guía de Isora.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Guía de Isora",
-      "city": "Guía de Isora",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/guia-isora-navidad-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-guia-de-isora-2026-2027-tenerife-diciembre-enero-44957",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-guia-de-isora-2026-2027-tenerife-diciembre-enero-44957"
-        }
-      ],
-      "hypeScore": 39,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
+      "firstSeenAt": "2026-12-25",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
@@ -11571,9 +11209,44 @@
       "aiCurated": true,
       "firstSeenAt": "2026-12-22",
       "isNew": true,
-      "hasNewDate": true,
       "alerts": [
-        "Nueva fecha",
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-a2dfaf1f2d30",
+      "title": "Diciembre en la Librería del Cabildo",
+      "summary": "Encuentros culturales, presentaciones y actos literarios en la Librería del Cabildo.",
+      "category": "cine-cultura",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-26",
+      "venue": "Librería del Cabildo",
+      "city": "Librería del Cabildo",
+      "zone": "isla",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/images/libreria-cabildo-tenerife-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/diciembre-2026-en-la-libreria-del-cabido-tenerife-santa-cruz-44880",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/diciembre-2026-en-la-libreria-del-cabido-tenerife-santa-cruz-44880"
+        }
+      ],
+      "hypeScore": 39,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-24",
+      "isNew": true,
+      "alerts": [
         "Recién anunciado"
       ]
     },
@@ -11652,27 +11325,27 @@
       ]
     },
     {
-      "id": "tf-a2dfaf1f2d30",
-      "title": "Diciembre en la Librería del Cabildo",
-      "summary": "Encuentros culturales, presentaciones y actos literarios en la Librería del Cabildo.",
-      "category": "cine-cultura",
+      "id": "tf-689f1a0e0767",
+      "title": "Navidad en Santiago del Teide",
+      "summary": "Actividades navideñas para disfrutar en familia en Santiago del Teide.",
+      "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
       "startDate": "2026-12-26",
-      "venue": "Librería del Cabildo",
-      "city": "Librería del Cabildo",
-      "zone": "isla",
+      "venue": "Municipio de Santiago del Teide",
+      "city": "Municipio de Santiago del Teide",
+      "zone": "sur",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/images/libreria-cabildo-tenerife-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/diciembre-2026-en-la-libreria-del-cabido-tenerife-santa-cruz-44880",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-santiago-del-teide-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-santiago-del-teide-2026-2027-tenerife-45015",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/diciembre-2026-en-la-libreria-del-cabido-tenerife-santa-cruz-44880"
+          "url": "https://lagenda.org/programacion/navidad-en-santiago-del-teide-2026-2027-tenerife-45015"
         }
       ],
       "hypeScore": 39,
@@ -11726,27 +11399,29 @@
       ]
     },
     {
-      "id": "tf-689f1a0e0767",
-      "title": "Navidad en Santiago del Teide",
-      "summary": "Actividades navideñas para disfrutar en familia en Santiago del Teide.",
-      "category": "familia",
+      "id": "tf-cf400b4f6fa1",
+      "title": "Música en Directo en Tenerife",
+      "summary": "Sesión de actuaciones en vivo en locales de la isla.",
+      "category": "musica",
       "tags": [
+        "Música",
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-26",
-      "venue": "Municipio de Santiago del Teide",
-      "city": "Municipio de Santiago del Teide",
-      "zone": "sur",
+      "startDate": "2026-12-27",
+      "timeText": "22:30",
+      "venue": "Tenerife",
+      "city": "Tenerife",
+      "zone": "isla",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-santiago-del-teide-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-santiago-del-teide-2026-2027-tenerife-45015",
+      "image": null,
+      "ticketUrl": "https://cafe.hardrock.com/tenerife/event-calendar.aspx?date=12/27/2026&display=event&eventid=2611283",
       "sources": [
         {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-santiago-del-teide-2026-2027-tenerife-45015"
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/dj-session-jacobo-padilla-20261227"
         }
       ],
       "hypeScore": 39,
@@ -11756,11 +11431,9 @@
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
+      "firstSeenAt": "2026-12-18",
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-c507cac4af58",
@@ -11798,43 +11471,6 @@
       "alerts": []
     },
     {
-      "id": "tf-6a1139aaf7f9",
-      "title": "Navidad en El Rosario",
-      "summary": "Programa de actos y eventos navideños para toda la familia en El Rosario.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-27",
-      "venue": "El Rosario",
-      "city": "El Rosario",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-en-el-rosario-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-el-rosario-2026-2027-tenerife-diciembre-enero-45016",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-el-rosario-2026-2027-tenerife-diciembre-enero-45016"
-        }
-      ],
-      "hypeScore": 39,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
       "id": "tf-5b522eca0505",
       "title": "Navidad en Arico",
       "summary": "Celebraciones y propuestas navideñas familiares en el municipio de Arico.",
@@ -11856,6 +11492,43 @@
           "id": "lagenda",
           "name": "Lagenda Tenerife",
           "url": "https://lagenda.org/programacion/navidad-en-arico-2026-2027-tenerife-diciembre-enero-45005"
+        }
+      ],
+      "hypeScore": 39,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-24",
+      "isNew": true,
+      "alerts": [
+        "Recién anunciado"
+      ]
+    },
+    {
+      "id": "tf-6a1139aaf7f9",
+      "title": "Navidad en El Rosario",
+      "summary": "Programa de actos y eventos navideños para toda la familia en El Rosario.",
+      "category": "familia",
+      "tags": [
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-27",
+      "venue": "El Rosario",
+      "city": "El Rosario",
+      "zone": "area-metro",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-en-el-rosario-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-el-rosario-2026-2027-tenerife-diciembre-enero-45016",
+      "sources": [
+        {
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/navidad-en-el-rosario-2026-2027-tenerife-diciembre-enero-45016"
         }
       ],
       "hypeScore": 39,
@@ -11910,6 +11583,43 @@
       "alerts": [
         "Recién anunciado"
       ]
+    },
+    {
+      "id": "tf-dff468612e89",
+      "title": "Música en directo",
+      "summary": "Disfruta de la mejor música en directo en Tenerife con una velada llena de ritmo y buen ambiente.",
+      "category": "musica",
+      "tags": [
+        "Música",
+        "Este finde / Ya"
+      ],
+      "startDate": "2026-12-29",
+      "timeText": "17:00",
+      "venue": "Tenerife",
+      "city": "Tenerife",
+      "zone": "isla",
+      "priceMin": null,
+      "priceText": "Consultar",
+      "isFree": false,
+      "image": null,
+      "ticketUrl": "https://tenerife.music/events/the-phantom-of-the-opera-20261229",
+      "sources": [
+        {
+          "id": "tenerife-music",
+          "name": "Tenerife LIVE",
+          "url": "https://tenerife.music/events/the-phantom-of-the-opera-20261229"
+        }
+      ],
+      "hypeScore": 39,
+      "urgency": "normal",
+      "highlights": [],
+      "isFutureRadar": false,
+      "isSoldOut": false,
+      "isLastTickets": false,
+      "aiCurated": true,
+      "firstSeenAt": "2026-12-15",
+      "isNew": false,
+      "alerts": []
     },
     {
       "id": "tf-d7daf728258c",
@@ -12493,137 +12203,62 @@
       "alerts": []
     },
     {
-      "id": "tf-81ce60ab0924",
-      "title": "Música en Directo",
-      "summary": "Disfruta de la mejor música en directo en un ambiente único en Tenerife.",
-      "category": "musica",
+      "id": "tf-bc069972455f",
+      "title": "Otoño en Distrito Joven Santa Cruz",
+      "summary": "Encuentros y actividades culturales destinadas al público joven en Santa Cruz.",
+      "category": "cine-cultura",
       "tags": [
-        "Música",
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-27",
-      "timeText": "21:30",
-      "venue": "Tenerife",
-      "city": "Tenerife",
-      "zone": "isla",
+      "startDate": "2026-12-26",
+      "venue": "Municipio de Santa Cruz",
+      "city": "Municipio de Santa Cruz",
+      "zone": "area-metro",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": null,
-      "ticketUrl": "https://cafe.hardrock.com/tenerife/event-calendar.aspx?date=12/27/2026&display=event&eventid=2611270",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/distrito-joven-santa-cruz-2026_0.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/otono-en-distrito-joven-santa-cruz-2026-tenerife-43840",
       "sources": [
         {
-          "id": "tenerife-music",
-          "name": "Tenerife LIVE",
-          "url": "https://tenerife.music/events/sumerr-20261227"
+          "id": "lagenda",
+          "name": "Lagenda Tenerife",
+          "url": "https://lagenda.org/programacion/otono-en-distrito-joven-santa-cruz-2026-tenerife-43840"
         }
       ],
-      "hypeScore": 36,
+      "hypeScore": 35,
       "urgency": "normal",
       "highlights": [],
       "isFutureRadar": false,
       "isSoldOut": false,
       "isLastTickets": false,
       "aiCurated": true,
+      "firstSeenAt": "2026-12-19",
       "isNew": false,
       "alerts": []
     },
     {
-      "id": "tf-7f7368ed63c8",
-      "title": "Navidad en La Guancha",
-      "summary": "Programa de actos tradicionales y familiares con motivo de las fiestas navideñas en La Guancha.",
+      "id": "tf-011a4c4606c9",
+      "title": "Navidad en San Juan de la Rambla",
+      "summary": "Actividades tradicionales y encuentros familiares en San Juan de la Rambla.",
       "category": "familia",
       "tags": [
         "Este finde / Ya"
       ],
-      "startDate": "2026-12-24",
-      "venue": "Municipio de La Guancha",
-      "city": "Municipio de La Guancha",
+      "startDate": "2026-12-26",
+      "venue": "San Juan de la Rambla",
+      "city": "San Juan de la Rambla",
       "zone": "norte",
       "priceMin": null,
       "priceText": "Consultar",
       "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-la-guancha-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-la-guancha-2026-tenerife-diciembre-enero-2027-44943",
+      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/images/una-villa-de-navidad-san-juan-de-la-rambla-2026.jpg",
+      "ticketUrl": "https://lagenda.org/programacion/navidad-en-san-juan-de-la-rambla-2026-2027-tenerife-diciembre-enero-44888",
       "sources": [
         {
           "id": "lagenda",
           "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-la-guancha-2026-tenerife-diciembre-enero-2027-44943"
-        }
-      ],
-      "hypeScore": 35,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-23",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-dce11b3df446",
-      "title": "Navidad en El Tanque",
-      "summary": "Actividades culturales y festivas organizadas en El Tanque durante estas fechas.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "El Tanque",
-      "city": "El Tanque",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-el-tanque.2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-el-tanque-2026-tenerife-44870",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-el-tanque-2026-tenerife-44870"
-        }
-      ],
-      "hypeScore": 35,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-547a611d5246",
-      "title": "Navidad en Arafo",
-      "summary": "Actividades festivas y encuentros culturales en el municipio de Arafo.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-24",
-      "venue": "Municipio de Arafo",
-      "city": "Municipio de Arafo",
-      "zone": "sur",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/navidad-arafo-2026-2027.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-arafo-2026-2027-tenerife-diciembre-enero-45002",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-arafo-2026-2027-tenerife-diciembre-enero-45002"
+          "url": "https://lagenda.org/programacion/navidad-en-san-juan-de-la-rambla-2026-2027-tenerife-diciembre-enero-44888"
         }
       ],
       "hypeScore": 35,
@@ -12671,80 +12306,6 @@
       "isLastTickets": false,
       "aiCurated": true,
       "firstSeenAt": "2026-12-20",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-bc069972455f",
-      "title": "Otoño en Distrito Joven Santa Cruz",
-      "summary": "Encuentros y actividades culturales destinadas al público joven en Santa Cruz.",
-      "category": "cine-cultura",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-26",
-      "venue": "Municipio de Santa Cruz",
-      "city": "Municipio de Santa Cruz",
-      "zone": "area-metro",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/programacion/distrito-joven-santa-cruz-2026_0.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/otono-en-distrito-joven-santa-cruz-2026-tenerife-43840",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/otono-en-distrito-joven-santa-cruz-2026-tenerife-43840"
-        }
-      ],
-      "hypeScore": 35,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-19",
-      "isNew": true,
-      "alerts": [
-        "Recién anunciado"
-      ]
-    },
-    {
-      "id": "tf-011a4c4606c9",
-      "title": "Navidad en San Juan de la Rambla",
-      "summary": "Actividades tradicionales y encuentros familiares en San Juan de la Rambla.",
-      "category": "familia",
-      "tags": [
-        "Este finde / Ya"
-      ],
-      "startDate": "2026-12-26",
-      "venue": "San Juan de la Rambla",
-      "city": "San Juan de la Rambla",
-      "zone": "norte",
-      "priceMin": null,
-      "priceText": "Consultar",
-      "isFree": false,
-      "image": "https://s3-eu-west-1.amazonaws.com/beta.lagenda/images/una-villa-de-navidad-san-juan-de-la-rambla-2026.jpg",
-      "ticketUrl": "https://lagenda.org/programacion/navidad-en-san-juan-de-la-rambla-2026-2027-tenerife-diciembre-enero-44888",
-      "sources": [
-        {
-          "id": "lagenda",
-          "name": "Lagenda Tenerife",
-          "url": "https://lagenda.org/programacion/navidad-en-san-juan-de-la-rambla-2026-2027-tenerife-diciembre-enero-44888"
-        }
-      ],
-      "hypeScore": 35,
-      "urgency": "normal",
-      "highlights": [],
-      "isFutureRadar": false,
-      "isSoldOut": false,
-      "isLastTickets": false,
-      "aiCurated": true,
-      "firstSeenAt": "2026-12-24",
       "isNew": true,
       "alerts": [
         "Recién anunciado"
