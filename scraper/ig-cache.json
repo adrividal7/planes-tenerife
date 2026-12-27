@@ -4053,6 +4053,225 @@
           "priority": 8
         }
       ]
+    },
+    "DhbxE5xht5l": {
+      "shortCode": "DhbxE5xht5l",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T01:39:05.000Z",
+      "imagePath": "/uploads/ig-DhbxE5xht5l.jpg",
+      "events": [
+        {
+          "title": "La Sección UrbanMix - Gastro Navidad Market Fest",
+          "description": "Sesión de ritmos urbanos con Beatdem Music, Miller Brown, Emine Noela, Claudia Mena y Akinflow en el Gastro Navidad Market Fest.",
+          "category": "musica",
+          "startDate": "2026-12-27",
+          "timeText": "20:15",
+          "venue": "Plaza de España",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhbxE5xht5l.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhbxE5xht5l/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhbxE5xht5l/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dhcsit-hm4H": {
+      "shortCode": "Dhcsit-hm4H",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T10:18:42.000Z",
+      "imagePath": "/uploads/ig-Dhcsit-hm4H.jpg",
+      "events": [
+        {
+          "title": "Rodando Rodari",
+          "description": "Espectáculo familiar de narración oral con interpretación en lengua de signos y música en directo, basado en cuentos de Gianni Rodari.",
+          "category": "familia",
+          "startDate": "2027-01-02",
+          "timeText": "18:00",
+          "venue": "Auditorio de Adeje",
+          "city": "Adeje",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dhcsit-hm4H.jpg",
+          "ticketUrl": "https://www.auditoriodeadeje.es/programacion/rodando-rodari",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dhcsit-hm4H/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhcvEu6hERy": {
+      "shortCode": "DhcvEu6hERy",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T10:40:50.000Z",
+      "imagePath": "/uploads/ig-DhcvEu6hERy.jpg",
+      "events": [
+        {
+          "title": "Ruta Salsera: 1ª del Año en La Orotava",
+          "description": "Baile social de salsa, bachata y merengue con DJ Fran Gil, animaciones, rueda de casino y conga gigante para celebrar el comienzo de 2027.",
+          "category": "musica",
+          "startDate": "2027-01-03",
+          "timeText": "18:00",
+          "venue": "Plaza de la Constitución",
+          "city": "La Orotava",
+          "zone": "norte",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhcvEu6hERy.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhcvEu6hERy/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhcvEu6hERy/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhbxaFqheoL": {
+      "shortCode": "DhbxaFqheoL",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T01:41:58.000Z",
+      "imagePath": "/uploads/ig-DhbxaFqheoL.jpg",
+      "events": [
+        {
+          "title": "Cinefórum dedicado a Jaqueline Beer",
+          "description": "Proyección de un documental sobre la trayectoria de la actriz Jaqueline Beer y posterior coloquio con su participación.",
+          "category": "cine-cultura",
+          "startDate": "2026-12-29",
+          "timeText": "18:30",
+          "venue": "IEHC (Calle Quintana, 18)",
+          "city": "Puerto de la Cruz",
+          "zone": "norte",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhbxaFqheoL.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhbxaFqheoL/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhbxaFqheoL/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhcrwLohn9B": {
+      "shortCode": "DhcrwLohn9B",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T10:11:48.000Z",
+      "imagePath": "/uploads/ig-DhcrwLohn9B.jpg",
+      "events": [
+        {
+          "title": "La Senda de la Natividad, El Musical",
+          "description": "Musical navideño con funciones el 1 y 2 de enero en la Casa de La Parra en Realejo Bajo. Entrada gratuita.",
+          "category": "teatro",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-02",
+          "timeText": "18:30",
+          "venue": "Casa de La Parra",
+          "city": "Los Realejos",
+          "zone": "norte",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhcrwLohn9B.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhcrwLohn9B/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhcrwLohn9B/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhcuJJjBf17": {
+      "shortCode": "DhcuJJjBf17",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T10:33:22.000Z",
+      "imagePath": "/uploads/ig-DhcuJJjBf17.jpg",
+      "events": [
+        {
+          "title": "Gastro Navidad Market Fest (Semana 3)",
+          "description": "Festival navideño con música, baile, humor, talleres gastronómicos y puestos en Santa Cruz. Incluye actuaciones de Los Rebeldes, Marta Sánchez y campanadas.",
+          "category": "festivales",
+          "startDate": "2026-12-28",
+          "endDate": "2027-01-03",
+          "timeText": "17:00",
+          "venue": "Plaza de España",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhcuJJjBf17.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhcuJJjBf17/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhcuJJjBf17/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhavoTIgLTH": {
+      "shortCode": "DhavoTIgLTH",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-26T16:07:12.000Z",
+      "imagePath": "/uploads/ig-DhavoTIgLTH.jpg",
+      "events": [
+        {
+          "title": "Concierto de Gospel: Gospel Shine Voices",
+          "description": "El primer coro góspel de Tenerife ofrece un concierto extraordinario de Navidad bajo la dirección de Gustavo Campos.",
+          "category": "musica",
+          "startDate": "2026-12-27",
+          "timeText": "19:00",
+          "venue": "Auditorio Municipal Capitol de Tacoronte",
+          "city": "Tacoronte",
+          "zone": "norte",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhavoTIgLTH.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhavoTIgLTH/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhavoTIgLTH/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
