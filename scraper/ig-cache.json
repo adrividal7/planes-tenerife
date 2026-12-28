@@ -4272,6 +4272,130 @@
           "priority": 8
         }
       ]
+    },
+    "DhdYAMmuRrQ": {
+      "shortCode": "DhdYAMmuRrQ",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T16:38:28.000Z",
+      "imagePath": "/uploads/ig-DhdYAMmuRrQ.jpg",
+      "events": [
+        {
+          "title": "Concierto de Escuela de Calor",
+          "description": "Escuela de Calor finaliza el año con un concierto en directo en Los Realejos.",
+          "category": "musica",
+          "startDate": "2026-12-30",
+          "timeText": "19:00",
+          "venue": "Plaza San Agustín",
+          "city": "Los Realejos",
+          "zone": "norte",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhdYAMmuRrQ.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhdYAMmuRrQ/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhdYAMmuRrQ/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhdXu57uhjl": {
+      "shortCode": "DhdXu57uhjl",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T16:36:06.000Z",
+      "imagePath": "/uploads/ig-DhdXu57uhjl.jpg",
+      "events": [
+        {
+          "title": "El Conjuro de Malleya",
+          "description": "Disfruta de una obra de teatro familiar llena de misterio, magia y mucho humor de la mano de Teatro Tragaluz en el Auditorio de Adeje.",
+          "category": "teatro",
+          "startDate": "2026-12-28",
+          "timeText": "18:00",
+          "venue": "Auditorio de Adeje",
+          "city": "Adeje",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhdXu57uhjl.jpg",
+          "ticketUrl": "https://auditoriodeadeje.es",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhdXu57uhjl/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dhd6Q9Ghm7G": {
+      "shortCode": "Dhd6Q9Ghm7G",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T21:37:51.000Z",
+      "imagePath": "/uploads/ig-Dhd6Q9Ghm7G.jpg",
+      "events": [
+        {
+          "title": "Concierto de Los Rebeldes en el Gastro Navidad Market Fest",
+          "description": "Disfruta del rock & roll de Los Rebeldes en la Plaza de España de Santa Cruz de Tenerife dentro del Gastro Navidad Market Fest.",
+          "category": "musica",
+          "startDate": "2027-01-02",
+          "timeText": "22:00",
+          "venue": "Plaza de España",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-Dhd6Q9Ghm7G.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dhd6Q9Ghm7G/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dhd6Q9Ghm7G/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dhd6wGlBajh": {
+      "shortCode": "Dhd6wGlBajh",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-27T21:42:06.000Z",
+      "imagePath": "/uploads/ig-Dhd6wGlBajh.jpg",
+      "events": [
+        {
+          "title": "Bajo La Estrella - Camerata Lacunensis",
+          "description": "Concierto de Navidad a cargo de la Camerata Lacunensis dentro del ciclo Bajo La Estrella en la Catedral de La Laguna.",
+          "category": "musica",
+          "startDate": "2026-12-28",
+          "timeText": "20:00",
+          "venue": "Catedral de La Laguna",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dhd6wGlBajh.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dhd6wGlBajh/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dhd6wGlBajh/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
