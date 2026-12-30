@@ -4557,6 +4557,401 @@
           "priority": 8
         }
       ]
+    },
+    "DhjEqpEOMLM": {
+      "shortCode": "DhjEqpEOMLM",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T21:44:56.000Z",
+      "imagePath": "/uploads/ig-DhjEqpEOMLM.jpg",
+      "events": [
+        {
+          "title": "Concierto de Año Nuevo: Tigaray",
+          "description": "Concierto tradicional de Año Nuevo del grupo tinerfeño Tigaray en la Plaza Central del Mercado Municipal de Puerto de la Cruz.",
+          "category": "musica",
+          "startDate": "2027-01-03",
+          "timeText": "12:00",
+          "venue": "Plaza Central del Mercado Municipal",
+          "city": "Puerto de la Cruz",
+          "zone": "norte",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhjEqpEOMLM.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhjEqpEOMLM/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhjEqpEOMLM/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhjE_2ouOQh": {
+      "shortCode": "DhjE_2ouOQh",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T21:47:50.000Z",
+      "imagePath": "/uploads/ig-DhjE_2ouOQh.jpg",
+      "events": [
+        {
+          "title": "VI Edición de Tesoros a la luz de las velas",
+          "description": "Representación del auto sacramental de la Adoración de los Pastores y actuación de la Agrupación Folclórica Oroval a la luz de las velas en La Orotava.",
+          "category": "cine-cultura",
+          "startDate": "2027-01-03",
+          "timeText": "20:00",
+          "venue": "Parroquia de la Concepción",
+          "city": "La Orotava",
+          "zone": "norte",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhjE_2ouOQh.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhjE_2ouOQh/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhjE_2ouOQh/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhjEPY8uM3t": {
+      "shortCode": "DhjEPY8uM3t",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T21:41:13.000Z",
+      "imagePath": "/uploads/ig-DhjEPY8uM3t.jpg",
+      "events": [
+        {
+          "title": "Reyes Magos y Gran Cabalgata en La Laguna",
+          "description": "La Laguna recibe a los Reyes Magos con el recibimiento oficial a las 10:30 h, adoración a las 16:00 h y la Gran Cabalgata a las 18:30 h.",
+          "category": "familia",
+          "startDate": "2027-01-05",
+          "timeText": "10:30",
+          "venue": "Ayuntamiento de La Laguna y calles del centro",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhjEPY8uM3t.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhjEPY8uM3t/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhjEPY8uM3t/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhkW8PBBI1r": {
+      "shortCode": "DhkW8PBBI1r",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T09:43:53.000Z",
+      "imagePath": "/uploads/ig-DhkW8PBBI1r.jpg",
+      "events": [
+        {
+          "title": "Improntu: Un Cuento de Navidad",
+          "description": "El Cuarteto de Saxofones Improntu ofrece un concierto de Navidad con la colaboración de Sonia Hernández de Armas.",
+          "category": "musica",
+          "startDate": "2027-01-02",
+          "timeText": "20:00",
+          "venue": "Parroquia de Nuestra Señora del Rosario",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhkW8PBBI1r.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhkW8PBBI1r/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhkW8PBBI1r/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhkWaM6hC6n": {
+      "shortCode": "DhkWaM6hC6n",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T09:39:24.000Z",
+      "imagePath": "/uploads/ig-DhkWaM6hC6n.jpg",
+      "events": [
+        {
+          "title": "Gran Roscón de Reyes Solidario",
+          "description": "Disfruta de un roscón con chocolate en La Laguna y colabora para ayudar a los Reyes Magos a llevar regalos a niños y mayores.",
+          "category": "familia",
+          "startDate": "2027-01-03",
+          "timeText": "11:00",
+          "venue": "Fuente de la Plaza de la Concepción",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhkWaM6hC6n.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhkWaM6hC6n/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhkWaM6hC6n/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhkXNbzGj_4": {
+      "shortCode": "DhkXNbzGj_4",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T09:46:10.000Z",
+      "imagePath": "/uploads/ig-DhkXNbzGj_4.jpg",
+      "events": [
+        {
+          "title": "Cine TEA: La libertad doble",
+          "description": "Proyección de 'La libertad doble', la nueva película de Lisandro Alonso, en TEA Tenerife Espacio de las Artes los días 2, 3 y 5 de enero.",
+          "category": "cine-cultura",
+          "startDate": "2027-01-02",
+          "endDate": "2027-01-05",
+          "timeText": "19:00",
+          "venue": "TEA Tenerife Espacio de las Artes",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhkXNbzGj_4.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhkXNbzGj_4/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhkXNbzGj_4/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhjFWNtOWmE": {
+      "shortCode": "DhjFWNtOWmE",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T21:50:53.000Z",
+      "imagePath": "/uploads/ig-DhjFWNtOWmE.jpg",
+      "events": [
+        {
+          "title": "Gran Fiesta de Fin de Año Infantil",
+          "description": "Fiesta familiar para dar la bienvenida al 2027 con Kanti-Komba, personajes animados, cotillón, chocolate y actuación de Escuela de Calor a las 19:00.",
+          "category": "familia",
+          "startDate": "2026-12-30",
+          "timeText": "17:00",
+          "venue": "Plaza de San Agustín",
+          "city": "Los Realejos",
+          "zone": "norte",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhjFWNtOWmE.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhjFWNtOWmE/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhjFWNtOWmE/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhikDjHgiD_": {
+      "shortCode": "DhikDjHgiD_",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T16:59:58.000Z",
+      "imagePath": "/uploads/ig-DhikDjHgiD_.jpg",
+      "events": [
+        {
+          "title": "Distrito Guimerá: Títeres en concierto",
+          "description": "Espectáculo infantil y familiar de Teatrapa Plus que combina música clásica, mímica y humor con muñecos y objetos escénicos.",
+          "category": "familia",
+          "startDate": "2027-01-02",
+          "timeText": "18:00",
+          "venue": "Centro Comunitario Nuevo Obrero (Ofra)",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhikDjHgiD_.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhikDjHgiD_/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhikDjHgiD_/"
+          },
+          "priority": 8
+        },
+        {
+          "title": "Distrito Guimerá: Títeres en concierto",
+          "description": "Espectáculo infantil y familiar de Teatrapa Plus que combina música clásica, mímica y humor con muñecos y objetos escénicos.",
+          "category": "familia",
+          "startDate": "2027-01-09",
+          "venue": "Centro Comunitario de El Sobradillo",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-DhikDjHgiD_.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhikDjHgiD_/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhikDjHgiD_/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhjGJ_JOjWZ": {
+      "shortCode": "DhjGJ_JOjWZ",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T21:57:57.000Z",
+      "imagePath": "/uploads/ig-DhjGJ_JOjWZ.jpg",
+      "events": [
+        {
+          "title": "Un juguete, un truco, una ilusión",
+          "description": "Recogida solidaria de juguetes con actuaciones de magia y cierre musical de la Parranda El Gofio Lo Divino en la Escalinata del Orfeón La Paz.",
+          "category": "familia",
+          "startDate": "2027-01-04",
+          "timeText": "11:00",
+          "venue": "Escalinata del Orfeón La Paz",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhjGJ_JOjWZ.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhjGJ_JOjWZ/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhjGJ_JOjWZ/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhjEfgKOzPy": {
+      "shortCode": "DhjEfgKOzPy",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T21:43:25.000Z",
+      "imagePath": null,
+      "events": [
+        {
+          "title": "Yo soy RAFF! en Gastro Navidad Market Fest",
+          "description": "Show dinámico e interactivo con éxitos de los 80, 90, 2000 y actuales para cantar y bailar en la Plaza de España.",
+          "category": "musica",
+          "startDate": "2027-01-01",
+          "timeText": "21:00",
+          "venue": "Plaza de España",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": null,
+          "ticketUrl": "https://www.instagram.com/p/DhjEfgKOzPy/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhjEfgKOzPy/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhikbfbAumV": {
+      "shortCode": "DhikbfbAumV",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T17:03:14.000Z",
+      "imagePath": "/uploads/ig-DhikbfbAumV.jpg",
+      "events": [
+        {
+          "title": "Gran Cabalgata de Reyes Magos en Valle de Guerra",
+          "description": "Gran Cabalgata de Reyes Magos en Valle de Guerra, con recorrido desde el puente hasta la plaza para disfrutar en familia.",
+          "category": "familia",
+          "startDate": "2027-01-05",
+          "timeText": "18:00",
+          "venue": "Desde el puente hasta la Plaza de Valle de Guerra",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhikbfbAumV.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhikbfbAumV/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhikbfbAumV/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhjFzouuWH8": {
+      "shortCode": "DhjFzouuWH8",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-29T21:54:54.000Z",
+      "imagePath": "/uploads/ig-DhjFzouuWH8.jpg",
+      "events": [
+        {
+          "title": "Fin de Año Infantil Fiestukids",
+          "description": "Fin de Año Infantil con la actuación de Cantajuego, cotillón, atracciones hinchables, entretenimiento y simulación de campanadas con uvas y golosinas.",
+          "category": "familia",
+          "startDate": "2026-12-30",
+          "timeText": "18:00",
+          "venue": "Plaza del Cristo",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhjFzouuWH8.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhjFzouuWH8/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhjFzouuWH8/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
