@@ -4952,6 +4952,215 @@
           "priority": 8
         }
       ]
+    },
+    "Dhlp8P-hNd3": {
+      "shortCode": "Dhlp8P-hNd3",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T21:49:08.000Z",
+      "imagePath": "/uploads/ig-Dhlp8P-hNd3.jpg",
+      "events": [
+        {
+          "title": "Sofía Povedano en Gastro Navidad Market Fest",
+          "description": "Concierto de Sofía Povedano con un repertorio de pop, soul y grandes baladas en la Plaza de España.",
+          "category": "musica",
+          "startDate": "2027-01-02",
+          "timeText": "20:00",
+          "venue": "Plaza de España",
+          "city": "Santa Cruz de Tenerife",
+          "zone": "area-metro",
+          "priceMin": 0,
+          "priceText": "Gratis",
+          "isFree": true,
+          "image": "/uploads/ig-Dhlp8P-hNd3.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dhlp8P-hNd3/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dhlp8P-hNd3/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhlqeFKBqia": {
+      "shortCode": "DhlqeFKBqia",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T21:53:45.000Z",
+      "imagePath": "/uploads/ig-DhlqeFKBqia.jpg",
+      "events": [
+        {
+          "title": "Festival Sonríe",
+          "description": "Jornada infantil y solidaria con barcas, castillos hinchables, talleres, actuaciones, zona juvenil y entrega de cartas a los Reyes Magos.",
+          "category": "familia",
+          "startDate": "2027-01-04",
+          "timeText": "10:00",
+          "venue": "Parque Natural El Montillo",
+          "city": "La Matanza de Acentejo",
+          "zone": "norte",
+          "priceMin": null,
+          "priceText": "Alimentos no perecederos",
+          "isFree": false,
+          "image": "/uploads/ig-DhlqeFKBqia.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhlqeFKBqia/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhlqeFKBqia/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhlrZDCBsZg": {
+      "shortCode": "DhlrZDCBsZg",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T22:01:49.000Z",
+      "imagePath": "/uploads/ig-DhlrZDCBsZg.jpg",
+      "events": [
+        {
+          "title": "Concierto Navideño de Órgano: Valentino Ermacora",
+          "description": "El organista Valentino Ermacora ofrece un concierto navideño para comenzar el año en la Parroquia de Nuestra Señora de las Mercedes de Roja.",
+          "category": "musica",
+          "startDate": "2027-01-02",
+          "timeText": "20:00",
+          "venue": "Parroquia de Nuestra Señora de las Mercedes de Roja",
+          "city": "El Médano, Granadilla de Abona",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhlrZDCBsZg.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhlrZDCBsZg/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhlrZDCBsZg/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dhlq-TpB25x": {
+      "shortCode": "Dhlq-TpB25x",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T21:58:20.000Z",
+      "imagePath": "/uploads/ig-Dhlq-TpB25x.jpg",
+      "events": [
+        {
+          "title": "Gran Baile de Fin de Año en El Médano",
+          "description": "Fiesta de Fin de Año con música en directo de Los Ideales, Maracaibo, Pasión Gomera, Tropin y DJ Javi Plasencia, además de transporte gratuito.",
+          "category": "musica",
+          "startDate": "2026-12-31",
+          "timeText": "22:00",
+          "venue": "Plaza de El Médano",
+          "city": "Granadilla de Abona",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dhlq-TpB25x.jpg",
+          "ticketUrl": "https://www.granadilladeabona.org",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dhlq-TpB25x/"
+          },
+          "priority": 8
+        },
+        {
+          "title": "Fiesta de Fin de Año en Los Abrigos",
+          "description": "Celebración de Fin de Año con las actuaciones en directo de la Orquesta Nueva Ilusión y Fernandito Martín 'El Ferna', con transporte gratuito.",
+          "category": "musica",
+          "startDate": "2026-12-31",
+          "timeText": "23:00",
+          "venue": "Plaza de Los Abrigos",
+          "city": "Granadilla de Abona",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dhlq-TpB25x.jpg",
+          "ticketUrl": "https://www.granadilladeabona.org",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dhlq-TpB25x/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "DhlsEQDhHhx": {
+      "shortCode": "DhlsEQDhHhx",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T22:07:42.000Z",
+      "imagePath": "/uploads/ig-DhlsEQDhHhx.jpg",
+      "events": [
+        {
+          "title": "Recogida de Juguetes Solidaria de Rumberos FM",
+          "description": "Evento solidario de recogida de juguetes con transmisión en directo de Rumberos FM para que ningún niño se quede sin regalo el Día de Reyes.",
+          "category": "familia",
+          "startDate": "2027-01-03",
+          "timeText": "13:00",
+          "venue": "Plaza del Cristo",
+          "city": "San Cristóbal de La Laguna",
+          "zone": "area-metro",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-DhlsEQDhHhx.jpg",
+          "ticketUrl": "https://www.instagram.com/p/DhlsEQDhHhx/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/DhlsEQDhHhx/"
+          },
+          "priority": 8
+        }
+      ]
+    },
+    "Dhlr0bHhceM": {
+      "shortCode": "Dhlr0bHhceM",
+      "owner": "quehacemoshoytenerife",
+      "timestamp": "2026-12-30T22:05:33.000Z",
+      "imagePath": "/uploads/ig-Dhlr0bHhceM.jpg",
+      "events": [
+        {
+          "title": "Concierto de Año Nuevo: Novae Vocal Group",
+          "description": "El coro Novae Vocal Group ofrece el Concierto de Año Nuevo en el Salón de Actos del Convento de Granadilla de Abona.",
+          "category": "musica",
+          "startDate": "2027-01-01",
+          "timeText": "19:00",
+          "venue": "Salón de Actos del Convento Franciscano de San Luis Obispo",
+          "city": "Granadilla de Abona",
+          "zone": "sur",
+          "priceMin": null,
+          "priceText": "Consultar",
+          "isFree": false,
+          "image": "/uploads/ig-Dhlr0bHhceM.jpg",
+          "ticketUrl": "https://www.instagram.com/p/Dhlr0bHhceM/",
+          "creditHandle": "@quehacemoshoytenerife",
+          "creditUrl": "https://www.instagram.com/quehacemoshoytenerife/",
+          "source": {
+            "id": "instagram-apify",
+            "name": "Instagram @quehacemoshoytenerife",
+            "url": "https://www.instagram.com/p/Dhlr0bHhceM/"
+          },
+          "priority": 8
+        }
+      ]
     }
   }
 }
